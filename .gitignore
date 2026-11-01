@@ -1,0 +1,11 @@
+﻿.venv/
+__pycache__/
+.pytest_cache/
+*.log
+hs_err_pid*
+replay_pid*
+
+data/*
+!data/geo/
+data/geo/*
+!data/geo/bangladesh_districts_simplified.geojson
