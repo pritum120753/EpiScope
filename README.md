@@ -106,9 +106,9 @@ python generator/generate.py --output data/raw/encounters.csv --rows 100000 --se
 ### Run the PySpark pipeline and analytics
 
 ```bash
-# Set a private, persistent salt before processing any records.
-# Keep this value secret and never commit it to Git.
-export EPISCOPE_HASH_SALT="$(python -c 'import secrets; print(secrets.token_hex(32))')"
+# Set a strong, private salt once and reuse the same value for later batches.
+# Keep it outside Git; never commit it or publish it.
+export EPISCOPE_HASH_SALT="replace-with-a-long-random-secret"
 
 python pipeline/run_pipeline.py --input data/raw/encounters.csv --output data/lake --batch-id demo-001
 python analytics/run_analytics.py --gold data/lake/gold --output data/analytics-local
