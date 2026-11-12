@@ -1,87 +1,165 @@
 # EpiScope
-**A Big Data Surveillance, Forecasting and Response-Planning Platform for Bangladesh**
+
+**A Big Data Disease Surveillance, Forecasting and Response-Planning Academic Prototype for Bangladesh**
 
 Course: CSE 4345 — Big Data Analytics | Spring 2026  
 Institution: Department of CSE, Premier University, Chittagong
 
 ## Group
+
 | Name | Student ID | Primary responsibility |
 |---|---|---|
 | Pritum Kumar Shill |  | Data generator, PySpark ingestion, lakehouse, data quality, and end-to-end live system deployment/integration |
 | Rajesh Das Joy |  | Outbreak detection, forecasting and resource allocation |
 | Sajid Bin Kamal |  | D3 dashboard, testing and documentation |
 
-## Live dashboard
+## Live application
 
-- **Website:** https://episcope.pages.dev/
-- **API:** https://episcope-63hk.onrender.com/
+- **Dashboard:** https://episcope.pages.dev/
+- **API base URL:** https://episcope-63hk.onrender.com/
 - **Health check:** https://episcope-63hk.onrender.com/health
+- **API status:** https://episcope-63hk.onrender.com/api/v1/status
+- **Interactive API docs:** https://episcope-63hk.onrender.com/docs
 
-The hosted dashboard is served from `site/index.html` and retrieves its analytics from the API. The current deployment uses synthetic, aggregated demonstration data. It is an academic prototype—not an official Bangladesh public-health surveillance service.
+The deployed website is served from `site/index.html` by Cloudflare Pages. It retrieves precomputed analytics JSON through the FastAPI service. The Render API serves these published artifacts; it does **not** run the full PySpark generator-to-lakehouse pipeline on every web request or continuously ingest new surveillance records.
 
-**End-to-end live deployment:** The complete EpiScope academic workflow is published as a live web application, connecting the hosted dashboard to the API and its analytics outputs. The deployed experience brings together the data-generation and processing work, lakehouse/analytics pipeline, and dashboard visualizations in one accessible project.
+### Deployment architecture
 
-**Availability note:** The API is hosted on a free service tier and may take time to respond after periods of inactivity. A delayed first response does not necessarily mean the dashboard is broken.
+```text
+Synthetic data generator
+        |
+        v
+PySpark batch pipeline
+(Bronze -> Silver -> Gold + quarantine)
+        |
+        v
+Analytics batch jobs
+(alerts, forecasts, weekly trends, allocation)
+        |
+        v
+Published analytics JSON artifacts
+        |
+        v
+FastAPI on Render <---- Cloudflare Pages dashboard
+```
 
-## What this repository contains
-- Deterministic, configurable synthetic Bangladesh encounter-data generator.
-- PySpark batch pipeline with Bronze, Silver, Gold and quarantine outputs.
-- Data-quality checks, pseudonymization and small-cell suppression helper.
-- District/disease weekly surveillance analytics, EARS-style alerting and seasonal-naive forecast baseline.
-- A transparent resource-allocation baseline with budget and equity constraints.
-- D3.js dashboard with map-like district ranking, weekly trend, seasonal heatmap, resource allocation and alert table.
-- Tests and report/policy-brief templates.
+The data-generation, Spark processing and analytics stages are batch workflows. The hosted dashboard and API are live, but the complete pipeline is not a continuously running or automatically scheduled production ingestion service.
 
-> **Important:** The included data are synthetic. This is an academic prototype, not a clinical or operational public-health system. Do not use it to make real patient-care or emergency-allocation decisions.
+**Hosting note:** The API uses a free Render service tier and may sleep when idle. The first request after inactivity can take longer while the service wakes.
 
-## Quick start (small demo)
-Requires Python 3.10+, Java 11/17 for Spark, and a working internet connection only if installing dependencies for the first time.
+## Features
+
+- Configurable, deterministic synthetic Bangladesh encounter-data generator.
+- PySpark batch processing with Bronze, Silver, Gold and quarantine outputs.
+- Data validation, duplicate handling, patient pseudonymization and age bands.
+- District/disease weekly analytics and EARS-style, CUSUM and Farrington-style alert approximations.
+- Seasonal-naive forecast baseline and rolling one-step backtest metrics.
+- Illustrative district resource-allocation baseline with budget and equity-floor parameters.
+- D3.js dashboard views for district mapping/ranking, weekly trends, seasonal preparedness, alerts and allocation.
+- Automated tests and GitHub Actions continuous integration for the test suite.
+
+## Repository layout
+
+| Path | Purpose |
+|---|---|
+| `generator/` | Synthetic encounter-data generation |
+| `pipeline/` | PySpark Bronze/Silver/Gold and quarantine batch pipeline |
+| `analytics/` | Alert, forecast, backtest, weekly-trend and allocation analytics |
+| `app.py` | FastAPI read-only analytics API |
+| `site/` | Cloudflare Pages deployed website |
+| `dashboard/` | Standalone dashboard copy for local development |
+| `data/analytics/` | Small published synthetic analytics artifacts used by the hosted API |
+| `data/geo/` | Simplified Bangladesh district GeoJSON |
+| `tests/` | Automated tests |
+| `docs/` | Architecture, benchmarks, report and requirement traceability |
+
+## Quick start: run the batch pipeline locally
+
+### Requirements
+
+- Python 3.10 or 3.11 (CI uses Python 3.11)
+- Java 11 or 17 for Apache Spark
+- Dependencies from `requirements.txt`
+
+### Setup
 
 ```bash
 python -m venv .venv
-# Windows: .venv\Scripts\activate
+# Windows PowerShell:
+.venv\\Scripts\\Activate.ps1
 # macOS/Linux:
 source .venv/bin/activate
+
 pip install -r requirements.txt
-
-python generator/generate.py --output data/raw/encounters.csv --rows 100000 --seed 4345
-python pipeline/run_pipeline.py --input data/raw/encounters.csv --output data/lake
-python analytics/run_analytics.py --gold data/lake/gold --output data/analytics
 ```
 
-Open `dashboard/index.html` using a local web server (browser fetch requests generally do not work from `file://`):
+### Generate a small synthetic dataset
+
 ```bash
-python -m http.server 8000
+python generator/generate.py --output data/raw/encounters.csv --rows 100000 --seed 4345
 ```
-Then visit `http://localhost:8000/dashboard/`.
+
+### Run the PySpark pipeline and analytics
+
+```bash
+python pipeline/run_pipeline.py --input data/raw/encounters.csv --output data/lake --batch-id demo-001
+python analytics/run_analytics.py --gold data/lake/gold --output data/analytics-local
+```
+
+The pipeline writes local batch outputs. The API deployment does not automatically execute these commands. Publish reviewed analytics artifacts through the deployment process when updating the hosted demo.
+
+### View a dashboard locally
+
+For the deployed website version, serve `site/` using a local static server:
+
+```bash
+python -m http.server 8000 --directory site
+```
+
+Then open `http://localhost:8000/`. The site uses the hosted API by default. The `dashboard/` directory contains the standalone dashboard copy and may require its data/API paths to be configured for the environment in which it is served.
 
 ## Scale experiments
-The assignment scale factor is supported by the generator:
+
+The generator supports a scale factor; SF=1 targets 25 million rows:
+
 ```bash
 python generator/generate.py --output data/raw/sf025.csv --scale 0.25 --seed 4345
 python generator/generate.py --output data/raw/sf050.csv --scale 0.50 --seed 4345
 python generator/generate.py --output data/raw/sf100.csv --scale 1.00 --seed 4345
 ```
-At SF=1, the target is at least 25 million encounter rows. Start with SF=0.01 or `--rows 100000` to validate the environment. Runtime depends on hardware and has **not** been benchmarked by this repository generator. Record actual elapsed time, RAM, Spark version and machine specs in `docs/experiment-log.md`; do not invent measurements.
 
-## Incremental load / idempotency demonstration
-Generate a second batch with a different seed and a later date window, then run:
+Runtime depends on hardware. See `docs/benchmark_results.md` for the recorded local Windows/Spark measurements and their limitations. Do not interpret local[2] results as distributed-cluster performance.
+
+## Data, privacy and limitations
+
+- **Synthetic data only:** the hosted artifacts are synthetic demonstration data, not observed or official Bangladesh health statistics.
+- **Not operational:** this academic prototype is not a clinical tool, official surveillance service or emergency-response system. Do not use it for patient care or real-world resource allocation.
+- **Incidence rates:** `cases_per_100k` is a placeholder until verified district population denominators are joined.
+- **Forecasting:** the current forecast is a naive persistence/seasonal baseline, not a validated epidemiological model. Weather covariates are synthetic proxies.
+- **Outbreak detection:** EARS-style, CUSUM and Farrington-style outputs are simplified approximations, not validated implementations of the full published methods.
+- **Allocation:** the current allocation is an illustrative greedy baseline, not a validated optimization solver.
+- **Privacy:** synthetic patient identifiers are pseudonymized in Silver. Hashing alone is not a guarantee of anonymity; apply a secret salt and formal privacy review before any real data use.
+- **Batch processing:** Silver/Gold processing is not a streaming pipeline. Kafka/Structured Streaming, production orchestration, authentication and role-based access are not currently deployed.
+- **External data:** live administrative boundaries, population denominators, weather feeds, DHIS2, facility registries and inventory feeds are not integrated.
+
+## Tests and continuous integration
+
+Run the local test suite with:
+
 ```bash
-python pipeline/run_pipeline.py --input data/raw/new_batch.csv --output data/lake --batch-id batch_2026_11_02
+pip install -r requirements.txt
+pytest -q
 ```
-The pipeline writes batch-specific immutable Bronze data. Silver/Gold outputs are overwritten as a recomputed snapshot in this starter implementation. For a production-grade incremental merge, use Delta Lake `MERGE` or Iceberg upserts; see `docs/architecture.md`.
 
-## Data privacy and limitations
-- `patient_id` exists only in synthetic raw Bronze data. Silver stores a salted SHA-256 pseudonym (`patient_hash`) and removes the original identifier.
-- Dashboard aggregates suppress counts from 1 through 4. Suppression alone does not guarantee protection against differencing; combine complementary suppression and role-based access before real deployment.
-- The sample forecast is a seasonal-naive baseline, not a validated epidemiological model. Forecast intervals are simple illustrative ranges.
-- The optimizer is a transparent greedy baseline; use a vetted MILP solver and validate transport/equity constraints before operational use.
-- Geographic boundaries/population/weather inputs are not bundled. Replace synthetic/reference inputs with properly licensed sources and document provenance before claiming integration of S1-S3.
+GitHub Actions runs the test suite on pushes and pull requests to `main`. The CI suite validates repository contracts and helper behavior; it is not a substitute for a full Spark-scale integration or performance run.
 
-## Requirement traceability
-See `docs/requirement-traceability.md` for assignment requirement status and evidence. `docs/experiment-log.md` is intentionally blank until experiments are actually run.
+## Documentation
 
-## Deployment and integration
-The live release connects the deployed dashboard, API endpoints, and analytics data into one end-to-end academic prototype. The weekly disease trend shown online uses the report-aligned analytics output. All displayed data remain synthetic and illustrative; this deployment is not intended for real-world clinical or public-health operational decisions.
-
+- [Architecture](docs/architecture.md)
+- [Requirement traceability](docs/requirement-traceability.md)
+- [Benchmark results](docs/benchmark_results.md)
+- [Experiment log](docs/experiment-log.md)
+- [IEEE final report](docs/EpiScope_IEEE_Final_Report.pdf)
+- [Presentation](docs/EpiScope_Presentation.pptx)
+- [AI usage disclosure](AI_USAGE.md)
 
