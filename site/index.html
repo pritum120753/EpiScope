@@ -1,0 +1,506 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EpiScope | Bangladesh Disease Surveillance</title>
+<script src="https://d3js.org/d3.v7.min.js"></script>
+<script>
+// 6. BANGLADESH DISTRICT CHOROPLETH MAP
+console.log("MAP SCRIPT STARTED");
+Promise.all([
+ d3.json("./data/geo/bangladesh_districts_simplified.geojson"),
+ d3.json("https://episcope-63hk.onrender.com/api/v1/alerts")
+]).then(([geo, alertData]) => {
+ const totals = d3.rollup(
+  alertData,
+  rows => d3.sum(rows, d => Number(d.cases) || 0),
+  d => String(d.district || "").trim().toLowerCase()
+ );
+
+ function key(name) {
+  return String(name || "").trim().toLowerCase();
+}
+
+ const features = geo.features || [];
+ const values = new Map();
+ features.forEach(f => {
+  const name = f.properties.ADM2_EN;
+  values.set(key(name), totals.get(key(name)) || 0);
+ });
+
+ const maxCases = d3.max(Array.from(values.values())) || 1;
+ const color = d3.scaleSequential([0, maxCases], d3.interpolateBlues);
+ const svg = d3.select("#districtMap");
+ svg.selectAll("*").remove();
+
+ const projection = d3.geoMercator()
+  .fitSize([560, 425], geo);
+ const path = d3.geoPath(projection);
+
+ svg.append("g")
+  .attr("transform", "translate(20,8)")
+  .selectAll("path")
+  .data(features)
+  .join("path")
+  .attr("class", "district-shape")
+  .attr("d", path)
+  .attr("fill", f => color(values.get(key(f.properties.ADM2_EN)) || 0))
+  .append("title")
+  .text(f => `${f.properties.ADM2_EN}: ${values.get(key(f.properties.ADM2_EN)) || 0} cases`);
+
+ const legend = svg.append("g").attr("transform", "translate(20,455)");
+ const steps = d3.range(0, 11);
+ legend.selectAll("rect")
+  .data(steps)
+  .join("rect")
+  .attr("x", d => d * 20)
+  .attr("width", 20)
+  .attr("height", 9)
+  .attr("fill", d => d3.interpolateBlues(d / 10));
+
+ legend.append("text").attr("x", 0).attr("y", -4)
+  .attr("font-size", 10).text("Lower cases");
+ legend.append("text").attr("x", 220).attr("y", -4)
+  .attr("font-size", 10).attr("text-anchor", "end")
+  .text("Higher cases");
+
+ d3.select("#mapSummary")
+  .text(`Districts mapped: ${features.length} | Maximum district total: ${maxCases} cases`);
+}).catch(error => {
+ console.error("District map error:", error);
+ d3.select("#mapSummary").attr("class", "error")
+  .text("Could not load district GeoJSON or alert data. Check file paths.");
+});
+
+</script>
+
+<style>
+*{box-sizing:border-box}
+body{font-family:Arial,sans-serif;margin:0;background:#f4f7fb;color:#17243a}
+header{background:#102b46;color:white;padding:20px 4vw}
+header h1{margin:0 0 14px}
+main{padding:18px 4vw;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.card{background:white;border-radius:10px;padding:16px;box-shadow:0 2px 10px #0001;min-width:0}
+.card h2{font-size:18px;margin:0 0 12px}
+.wide{grid-column:1/-1}
+.map-card{grid-column:1/-1}
+#districtMap{width:100%;height:auto;min-height:360px}
+.district-shape{stroke:#fff;stroke-width:1.1;cursor:pointer}
+.district-shape:hover{stroke:#17243a;stroke-width:2}
+svg{width:100%;height:auto;min-height:210px}
+.muted{color:#62748a;font-size:12px;margin-top:8px}
+table{border-collapse:collapse;width:100%;font-size:13px}
+td,th{padding:8px;border-bottom:1px solid #e5ebf1;text-align:left}
+th{font-weight:bold}
+.alert{font-weight:bold;color:#a12a20}
+.ok{color:#176b45}
+.status{font-weight:bold}
+.error{color:#a12a20;padding:10px}
+@media(max-width:750px){
+ main{grid-template-columns:1fr}
+ .wide{grid-column:auto}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>EpiScope</h1>
+<div>Bangladesh disease surveillance • Synthetic academic prototype</div>
+<div class="muted" style="color:#cbd8e4">
+Data freshness: local demo snapshot | No patient-level records displayed
+</div>
+</header>
+
+<main>
+
+<section class="card map-card">
+<h2>Bangladesh District Choropleth Map</h2>
+<svg id="districtMap" viewBox="0 0 600 480" role="img" aria-label="Bangladesh district case map"></svg>
+<div id="mapSummary" class="muted">Loading district map...</div>
+<div class="muted">District shading represents latest synthetic case counts aggregated across diseases.</div>
+</section>
+
+<section class="card">
+<h2>District Case Ranking</h2>
+<svg id="ranking" viewBox="0 0 600 330"></svg>
+<div class="muted">
+District-wise total cases across all diseases.
+</div>
+</section>
+
+<section class="card">
+    <h2>Weekly Disease Trend</h2>
+    <svg id="trend" viewBox="0 0 600 300"></svg>
+    <div class="muted">
+        Historical weekly disease cases from synthetic data (2021–2025).
+    </div>
+</section>
+
+<section class="card">
+<h2>Seasonal Preparedness Heatmap</h2>
+<svg id="heat" viewBox="0 0 600 260"></svg>
+<div class="muted">
+Schematic seasonal preparedness windows; not observed incidence data.
+</div>
+</section>
+
+<section class="card">
+<h2>Resource Allocation</h2>
+<svg id="allocationChart" viewBox="0 0 600 330"></svg>
+<div id="allocationSummary" class="muted">Loading allocation data...</div>
+<div class="muted">
+Illustrative allocation units. Real stock conversion assumptions are required before operational use.
+</div>
+</section>
+
+<section class="card wide">
+<h2>Early Warning Table</h2>
+<table>
+<thead>
+<tr>
+<th>District</th>
+<th>Disease</th>
+<th>Cases</th>
+<th>Alert Score</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody id="alerts">
+<tr><td colspan="5">Loading analytics data...</td></tr>
+</tbody>
+</table>
+</section>
+
+</main>
+
+<script>
+const diseases=["DENGUE","DIARRHOEA","ILI","MALARIA"];
+
+const colors=d3.scaleOrdinal()
+.domain(diseases)
+.range(["#b23a48","#2878a5","#d18b25","#39856b"]);
+
+function showError(selector,message){
+ d3.select(selector)
+ .append("text")
+ .attr("x",15)
+ .attr("y",30)
+ .attr("fill","#a12a20")
+ .text(message);
+}
+
+// Load latest alert data
+d3.json("https://episcope-63hk.onrender.com/api/v1/alerts")
+.then(data=>{
+
+ if(!Array.isArray(data)||data.length===0){
+  throw new Error("No alert records found.");
+ }
+
+ // ---------------------------------
+ // 1. DISTRICT CASE RANKING
+ // ---------------------------------
+
+ const districtData=Array.from(
+  d3.rollup(
+   data,
+   rows=>d3.sum(rows,d=>Number(d.cases)||0),
+   d=>d.district
+  ),
+  ([district,cases])=>({district,cases})
+ )
+ .sort((a,b)=>b.cases-a.cases)
+ .slice(0,12);
+
+ const ranking=d3.select("#ranking");
+ ranking.selectAll("*").remove();
+
+ const rx=d3.scaleLinear()
+ .domain([0,d3.max(districtData,d=>d.cases)||1])
+ .range([0,390]);
+
+ const ry=d3.scaleBand()
+ .domain(districtData.map(d=>d.district))
+ .range([15,310])
+ .padding(.2);
+
+ ranking.selectAll("text.label")
+ .data(districtData)
+ .join("text")
+ .attr("class","label")
+ .attr("x",5)
+ .attr("y",d=>ry(d.district)+ry.bandwidth()/2+4)
+ .attr("font-size",12)
+ .text(d=>d.district);
+
+ ranking.selectAll("rect")
+ .data(districtData)
+ .join("rect")
+ .attr("x",155)
+ .attr("y",d=>ry(d.district))
+ .attr("height",ry.bandwidth())
+ .attr("width",d=>rx(d.cases))
+ .attr("fill","#2878a5");
+
+ ranking.selectAll("rect")
+ .append("title")
+ .text(d=>`${d.district}: ${d.cases} cases`);
+
+ 
+ // ---------------------------------
+ // 2. WEEKLY DISEASE TREND
+ // ---------------------------------
+
+ d3.json("https://episcope-63hk.onrender.com/api/v1/weekly-trend")
+ .then(weeklyData => {
+
+  const parseDate = d3.timeParse("%Y-%m-%d");
+
+  weeklyData.forEach(d => {
+   d.epi_week = parseDate(d.epi_week);
+   d.cases = Number(d.cases) || 0;
+  });
+
+  weeklyData = weeklyData.filter(d => d.epi_week !== null);
+
+  const trend = d3.select("#trend");
+  trend.selectAll("*").remove();
+
+  const margin = {top: 25, right: 100, bottom: 45, left: 55};
+  const width = 600 - margin.left - margin.right;
+  const height = 300 - margin.top - margin.bottom;
+
+  const chart = trend.append("g")
+   .attr("transform", `translate(${margin.left},${margin.top})`);
+
+  const x = d3.scaleTime()
+   .domain(d3.extent(weeklyData, d => d.epi_week))
+   .range([0, width]);
+
+  const y = d3.scaleLinear()
+   .domain([0, (d3.max(weeklyData, d => d.cases) || 1) * 1.15])
+   .nice()
+   .range([height, 0]);
+
+  chart.append("g")
+   .attr("transform", `translate(0,${height})`)
+   .call(d3.axisBottom(x).ticks(6));
+
+  chart.append("g")
+   .call(d3.axisLeft(y).ticks(5));
+
+  const grouped = d3.groups(weeklyData, d => d.disease);
+
+  const line = d3.line()
+   .x(d => x(d.epi_week))
+   .y(d => y(d.cases));
+
+  grouped.forEach(([disease, values]) => {
+
+   values.sort((a,b) => a.epi_week - b.epi_week);
+
+   chart.append("path")
+    .datum(values)
+    .attr("fill", "none")
+    .attr("stroke", colors(disease))
+    .attr("stroke-width", 2)
+    .attr("d", line);
+
+   chart.selectAll(`.point-${disease}`)
+    .data(values)
+    .join("circle")
+    .attr("cx", d => x(d.epi_week))
+    .attr("cy", d => y(d.cases))
+    .attr("r", 2.5)
+    .attr("fill", colors(disease))
+    .append("title")
+    .text(d => `${d.disease} | ${d.epi_week.toLocaleDateString()} | Cases: ${d.cases}`);
+
+  });
+
+  // Disease legend
+  const legend = trend.append("g")
+   .attr("transform", "translate(470,20)");
+
+  diseases.forEach((disease,i) => {
+   legend.append("circle")
+    .attr("cx", 0)
+    .attr("cy", i*20)
+    .attr("r", 5)
+    .attr("fill", colors(disease));
+
+   legend.append("text")
+    .attr("x", 10)
+    .attr("y", i*20+4)
+    .attr("font-size", 10)
+    .text(disease);
+  });
+
+ })
+ .catch(error => {
+  console.error("Weekly trend error:", error);
+  showError("#trend", "Could not load weekly_trend.json");
+ });
+
+
+ // ---------------------------------
+ // 3. EARLY WARNING TABLE
+ // ---------------------------------
+
+ const tableData=[...data].sort((a,b)=>
+  Number(b.alert)-Number(a.alert) ||
+  Number(b.alert_score)-Number(a.alert_score)
+ );
+
+ const tbody=d3.select("#alerts");
+ tbody.selectAll("tr")
+ .data(tableData.slice(0,50))
+ .join("tr")
+ .each(function(d){
+
+  const row=d3.select(this);
+  row.selectAll("*").remove();
+
+  row.append("td").text(d.district);
+  row.append("td").text(d.disease);
+  row.append("td").text(d.cases);
+
+  row.append("td")
+  .text(Number(d.alert_score||0).toFixed(2));
+
+  row.append("td")
+  .attr("class",d.alert?"alert status":"ok status")
+  .text(d.alert?"ALERT":"Normal");
+ });
+
+})
+.catch(error=>{
+ console.error("Alert data error:",error);
+ d3.select("#alerts").html(
+  '<tr><td colspan="5" class="error">Could not load latest_alerts.json. Run analytics first.</td></tr>'
+ );
+});
+
+// ---------------------------------
+// 4. SEASONAL PREPAREDNESS HEATMAP
+// ---------------------------------
+
+const seasonal=[
+ ["DENGUE",7,10],
+ ["DIARRHOEA",4,6],
+ ["ILI",12,2],
+ ["MALARIA",5,8]
+];
+
+const hs=d3.select("#heat");
+const months=d3.range(1,13);
+
+const hx=d3.scaleBand()
+.domain(months)
+.range([110,580])
+.padding(.05);
+
+const hy=d3.scaleBand()
+.domain(diseases)
+.range([25,220])
+.padding(.08);
+
+hs.selectAll("text.month")
+.data(months)
+.join("text")
+.attr("x",d=>hx(d)+hx.bandwidth()/2)
+.attr("y",245)
+.attr("text-anchor","middle")
+.attr("font-size",11)
+.text(d=>d);
+
+hs.selectAll("text.disease")
+.data(diseases)
+.join("text")
+.attr("x",4)
+.attr("y",d=>hy(d)+hy.bandwidth()/2+4)
+.attr("font-size",11)
+.text(d=>d);
+
+hs.selectAll("rect")
+.data(diseases.flatMap(d=>months.map(m=>({d,m}))))
+.join("rect")
+.attr("x",o=>hx(o.m))
+.attr("y",o=>hy(o.d))
+.attr("width",hx.bandwidth())
+.attr("height",hy.bandwidth())
+.attr("fill",o=>{
+ const s=seasonal.find(v=>v[0]===o.d);
+ const active=s&&(s[1]<=s[2]
+  ?o.m>=s[1]&&o.m<=s[2]
+  :o.m>=s[1]||o.m<=s[2]);
+ return active?"#e59a42":"#e8eef4";
+})
+.append("title")
+.text(o=>`${o.d}, month ${o.m}: schematic seasonal window`);
+
+// ---------------------------------
+// 5. RESOURCE ALLOCATION CHART
+// ---------------------------------
+
+d3.json("https://episcope-63hk.onrender.com/api/v1/allocation")
+.then(result=>{
+
+ const entries=Object.entries(result.allocation||{})
+ .map(([district,value])=>({
+  district,
+  value:Number(value)||0
+ }))
+ .sort((a,b)=>b.value-a.value)
+ .slice(0,12);
+
+ const svg=d3.select("#allocationChart");
+ svg.selectAll("*").remove();
+
+ const ax=d3.scaleLinear()
+ .domain([0,d3.max(entries,d=>d.value)||1])
+ .range([0,390]);
+
+ const ay=d3.scaleBand()
+ .domain(entries.map(d=>d.district))
+ .range([10,315])
+ .padding(.2);
+
+ svg.selectAll("text.label")
+ .data(entries)
+ .join("text")
+ .attr("x",5)
+ .attr("y",d=>ay(d.district)+ay.bandwidth()/2+4)
+ .attr("font-size",12)
+ .text(d=>d.district);
+
+ svg.selectAll("rect")
+ .data(entries)
+ .join("rect")
+ .attr("x",155)
+ .attr("y",d=>ay(d.district))
+ .attr("height",ay.bandwidth())
+ .attr("width",d=>ax(d.value))
+ .attr("fill","#39856b");
+
+ svg.selectAll("rect")
+ .append("title")
+ .text(d=>`${d.district}: ${d.value} units`);
+
+ d3.select("#allocationSummary")
+ .text(`Total budget: ${result.budget} | Districts shown: ${entries.length}`);
+
+})
+.catch(error=>{
+ console.error("Allocation data error:",error);
+ d3.select("#allocationSummary")
+ .text("Could not load allocation.json. Run analytics first.");
+});
+
+</script>
+</body>
+</html>
