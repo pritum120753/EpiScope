@@ -7,7 +7,7 @@ Institution: Department of CSE, Premier University, Chittagong
 ## Group
 | Name | Student ID | Primary responsibility |
 |---|---|---|
-| Pritum Kumar Shill |  | Data generator, PySpark ingestion, lakehouse and data quality |
+| Pritum Kumar Shill |  | Data generator, PySpark ingestion, lakehouse, data quality, and end-to-end live system deployment/integration |
 | Rajesh Das Joy |  | Outbreak detection, forecasting and resource allocation |
 | Sajid Bin Kamal |  | D3 dashboard, testing and documentation |
 
