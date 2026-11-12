@@ -1,11 +1,41 @@
-﻿.venv/
+# Python
+.venv/
+venv/
 __pycache__/
 .pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.py[cod]
 *.log
 hs_err_pid*
 replay_pid*
 
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+credentials/
+*_secret*
+*_credentials*
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local data and generated artifacts
 data/*
 !data/geo/
 data/geo/*
 !data/geo/bangladesh_districts_simplified.geojson
+*.parquet
+*.csv
+*.db
+*.sqlite
+*.sqlite3
