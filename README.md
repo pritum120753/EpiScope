@@ -11,6 +11,16 @@ Institution: Department of CSE, Premier University, Chittagong
 | Rajesh Das Joy |  | Outbreak detection, forecasting and resource allocation |
 | Sajid Bin Kamal |  | D3 dashboard, testing and documentation |
 
+## Live dashboard
+
+- **Website:** https://episcope.pages.dev/
+- **API:** https://episcope-63hk.onrender.com/
+- **Health check:** https://episcope-63hk.onrender.com/health
+
+The hosted dashboard is served from `site/index.html` and retrieves its analytics from the API. The current deployment uses synthetic, aggregated demonstration data. It is an academic prototype—not an official Bangladesh public-health surveillance service.
+
+**Availability note:** The API is hosted on a free service tier and may take time to respond after periods of inactivity. A delayed first response does not necessarily mean the dashboard is broken.
+
 ## What this repository contains
 - Deterministic, configurable synthetic Bangladesh encounter-data generator.
 - PySpark batch pipeline with Bronze, Silver, Gold and quarantine outputs.
