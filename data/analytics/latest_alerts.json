@@ -1,44 +1,1794 @@
 [
   {
-    "district": "Dhaka",
+    "district": "Bagerhat",
     "disease": "DENGUE",
-    "cases": 42,
-    "alert_score": 1.35,
-    "alert": true
+    "cases": 289,
+    "alert_score": -25.365065986194537,
+    "alert": false
   },
   {
-    "district": "Chattogram",
+    "district": "Bagerhat",
+    "disease": "DIARRHOEA",
+    "cases": 170,
+    "alert_score": -10.811516990123751,
+    "alert": false
+  },
+  {
+    "district": "Bagerhat",
+    "disease": "ILI",
+    "cases": 117,
+    "alert_score": -19.512512650101506,
+    "alert": false
+  },
+  {
+    "district": "Bagerhat",
+    "disease": "MALARIA",
+    "cases": 18,
+    "alert_score": -2.293890343788564,
+    "alert": false
+  },
+  {
+    "district": "Bandarban",
     "disease": "DENGUE",
-    "cases": 31,
-    "alert_score": 1.12,
-    "alert": true
+    "cases": 286,
+    "alert_score": -20.296784922892417,
+    "alert": false
+  },
+  {
+    "district": "Bandarban",
+    "disease": "DIARRHOEA",
+    "cases": 176,
+    "alert_score": -9.64671044101209,
+    "alert": false
+  },
+  {
+    "district": "Bandarban",
+    "disease": "ILI",
+    "cases": 98,
+    "alert_score": -18.61039623734963,
+    "alert": false
+  },
+  {
+    "district": "Bandarban",
+    "disease": "MALARIA",
+    "cases": 222,
+    "alert_score": -18.439272667861914,
+    "alert": false
+  },
+  {
+    "district": "Barguna",
+    "disease": "DENGUE",
+    "cases": 272,
+    "alert_score": -53.17950635489671,
+    "alert": false
+  },
+  {
+    "district": "Barguna",
+    "disease": "DIARRHOEA",
+    "cases": 148,
+    "alert_score": -11.494640941085187,
+    "alert": false
+  },
+  {
+    "district": "Barguna",
+    "disease": "ILI",
+    "cases": 129,
+    "alert_score": -4.955845534520581,
+    "alert": false
+  },
+  {
+    "district": "Barguna",
+    "disease": "MALARIA",
+    "cases": 20,
+    "alert_score": -5.916309980495317,
+    "alert": false
+  },
+  {
+    "district": "Barisal",
+    "disease": "DENGUE",
+    "cases": 281,
+    "alert_score": -12.953415400535834,
+    "alert": false
+  },
+  {
+    "district": "Barisal",
+    "disease": "DIARRHOEA",
+    "cases": 189,
+    "alert_score": -8.97809677158269,
+    "alert": false
+  },
+  {
+    "district": "Barisal",
+    "disease": "ILI",
+    "cases": 129,
+    "alert_score": -13.472740648677828,
+    "alert": false
+  },
+  {
+    "district": "Barisal",
+    "disease": "MALARIA",
+    "cases": 17,
+    "alert_score": -4.2446425836566055,
+    "alert": false
+  },
+  {
+    "district": "Bhola",
+    "disease": "DENGUE",
+    "cases": 274,
+    "alert_score": -21.22242397352864,
+    "alert": false
+  },
+  {
+    "district": "Bhola",
+    "disease": "DIARRHOEA",
+    "cases": 170,
+    "alert_score": -30.272360455471745,
+    "alert": false
+  },
+  {
+    "district": "Bhola",
+    "disease": "ILI",
+    "cases": 115,
+    "alert_score": -15.373631763994304,
+    "alert": false
+  },
+  {
+    "district": "Bhola",
+    "disease": "MALARIA",
+    "cases": 18,
+    "alert_score": -5.0710678118654755,
+    "alert": false
+  },
+  {
+    "district": "Bogra",
+    "disease": "DENGUE",
+    "cases": 255,
+    "alert_score": -26.158025540006733,
+    "alert": false
+  },
+  {
+    "district": "Bogra",
+    "disease": "DIARRHOEA",
+    "cases": 162,
+    "alert_score": -18.737975716555518,
+    "alert": false
+  },
+  {
+    "district": "Bogra",
+    "disease": "ILI",
+    "cases": 101,
+    "alert_score": -11.282754230936083,
+    "alert": false
+  },
+  {
+    "district": "Bogra",
+    "disease": "MALARIA",
+    "cases": 17,
+    "alert_score": -3.4480467977807447,
+    "alert": false
+  },
+  {
+    "district": "Brahamanbaria",
+    "disease": "DENGUE",
+    "cases": 268,
+    "alert_score": -13.746515450042622,
+    "alert": false
+  },
+  {
+    "district": "Brahamanbaria",
+    "disease": "DIARRHOEA",
+    "cases": 179,
+    "alert_score": -15.913149138246228,
+    "alert": false
+  },
+  {
+    "district": "Brahamanbaria",
+    "disease": "ILI",
+    "cases": 119,
+    "alert_score": -17.97059831426661,
+    "alert": false
+  },
+  {
+    "district": "Brahamanbaria",
+    "disease": "MALARIA",
+    "cases": 19,
+    "alert_score": -4.344235952527164,
+    "alert": false
+  },
+  {
+    "district": "Chandpur",
+    "disease": "DENGUE",
+    "cases": 255,
+    "alert_score": -13.80699721129673,
+    "alert": false
+  },
+  {
+    "district": "Chandpur",
+    "disease": "DIARRHOEA",
+    "cases": 155,
+    "alert_score": -22.80995292375618,
+    "alert": false
+  },
+  {
+    "district": "Chandpur",
+    "disease": "ILI",
+    "cases": 116,
+    "alert_score": -14.160725168372831,
+    "alert": false
+  },
+  {
+    "district": "Chandpur",
+    "disease": "MALARIA",
+    "cases": 16,
+    "alert_score": -5.2818602136341015,
+    "alert": false
+  },
+  {
+    "district": "Chittagong",
+    "disease": "DENGUE",
+    "cases": 297,
+    "alert_score": -14.544485406405181,
+    "alert": false
+  },
+  {
+    "district": "Chittagong",
+    "disease": "DIARRHOEA",
+    "cases": 151,
+    "alert_score": -9.926615419009716,
+    "alert": false
+  },
+  {
+    "district": "Chittagong",
+    "disease": "ILI",
+    "cases": 110,
+    "alert_score": -8.57502099805586,
+    "alert": false
+  },
+  {
+    "district": "Chittagong",
+    "disease": "MALARIA",
+    "cases": 15,
+    "alert_score": -4.28959478383304,
+    "alert": false
+  },
+  {
+    "district": "Chuadanga",
+    "disease": "DENGUE",
+    "cases": 303,
+    "alert_score": -15.202541625970401,
+    "alert": false
+  },
+  {
+    "district": "Chuadanga",
+    "disease": "DIARRHOEA",
+    "cases": 146,
+    "alert_score": -25.3606590553455,
+    "alert": false
+  },
+  {
+    "district": "Chuadanga",
+    "disease": "ILI",
+    "cases": 103,
+    "alert_score": -8.780501269782196,
+    "alert": false
+  },
+  {
+    "district": "Chuadanga",
+    "disease": "MALARIA",
+    "cases": 16,
+    "alert_score": -4.3544292120135095,
+    "alert": false
+  },
+  {
+    "district": "Comilla",
+    "disease": "DENGUE",
+    "cases": 296,
+    "alert_score": -16.87005164021872,
+    "alert": false
+  },
+  {
+    "district": "Comilla",
+    "disease": "DIARRHOEA",
+    "cases": 183,
+    "alert_score": -24.235930638212036,
+    "alert": false
+  },
+  {
+    "district": "Comilla",
+    "disease": "ILI",
+    "cases": 102,
+    "alert_score": -23.82853221422362,
+    "alert": false
+  },
+  {
+    "district": "Comilla",
+    "disease": "MALARIA",
+    "cases": 20,
+    "alert_score": -3.6324779551659168,
+    "alert": false
+  },
+  {
+    "district": "Cox's Bazar",
+    "disease": "DENGUE",
+    "cases": 289,
+    "alert_score": -25.000119253211682,
+    "alert": false
+  },
+  {
+    "district": "Cox's Bazar",
+    "disease": "DIARRHOEA",
+    "cases": 143,
+    "alert_score": -8.978759772457636,
+    "alert": false
+  },
+  {
+    "district": "Cox's Bazar",
+    "disease": "ILI",
+    "cases": 107,
+    "alert_score": -13.723830597280692,
+    "alert": false
   },
   {
     "district": "Cox's Bazar",
     "disease": "MALARIA",
-    "cases": 12,
-    "alert_score": 0.94,
-    "alert": true
-  },
-  {
-    "district": "Sylhet",
-    "disease": "DIARRHOEA",
-    "cases": 18,
-    "alert_score": 0.42,
+    "cases": 15,
+    "alert_score": -8.00943102542602,
     "alert": false
   },
   {
-    "district": "Rajshahi",
+    "district": "Dhaka",
+    "disease": "DENGUE",
+    "cases": 267,
+    "alert_score": -16.149564096946857,
+    "alert": false
+  },
+  {
+    "district": "Dhaka",
+    "disease": "DIARRHOEA",
+    "cases": 166,
+    "alert_score": -13.173396310734748,
+    "alert": false
+  },
+  {
+    "district": "Dhaka",
     "disease": "ILI",
-    "cases": 9,
-    "alert_score": 0.21,
+    "cases": 114,
+    "alert_score": -14.836765689210822,
+    "alert": false
+  },
+  {
+    "district": "Dhaka",
+    "disease": "MALARIA",
+    "cases": 23,
+    "alert_score": -5.980762113533162,
+    "alert": false
+  },
+  {
+    "district": "Dinajpur",
+    "disease": "DENGUE",
+    "cases": 289,
+    "alert_score": -12.130463917333952,
+    "alert": false
+  },
+  {
+    "district": "Dinajpur",
+    "disease": "DIARRHOEA",
+    "cases": 149,
+    "alert_score": -17.5835514526032,
+    "alert": false
+  },
+  {
+    "district": "Dinajpur",
+    "disease": "ILI",
+    "cases": 113,
+    "alert_score": -9.03751841037945,
+    "alert": false
+  },
+  {
+    "district": "Dinajpur",
+    "disease": "MALARIA",
+    "cases": 11,
+    "alert_score": -3.6218978968285134,
+    "alert": false
+  },
+  {
+    "district": "Faridpur",
+    "disease": "DENGUE",
+    "cases": 265,
+    "alert_score": -18.349667959490237,
+    "alert": false
+  },
+  {
+    "district": "Faridpur",
+    "disease": "DIARRHOEA",
+    "cases": 170,
+    "alert_score": -8.368282484264803,
+    "alert": false
+  },
+  {
+    "district": "Faridpur",
+    "disease": "ILI",
+    "cases": 122,
+    "alert_score": -10.271104196101572,
+    "alert": false
+  },
+  {
+    "district": "Faridpur",
+    "disease": "MALARIA",
+    "cases": 23,
+    "alert_score": -2.7221229325539804,
+    "alert": false
+  },
+  {
+    "district": "Feni",
+    "disease": "DENGUE",
+    "cases": 266,
+    "alert_score": -21.912557212725694,
+    "alert": false
+  },
+  {
+    "district": "Feni",
+    "disease": "DIARRHOEA",
+    "cases": 160,
+    "alert_score": -7.712980624408789,
+    "alert": false
+  },
+  {
+    "district": "Feni",
+    "disease": "ILI",
+    "cases": 103,
+    "alert_score": -11.622526934876383,
+    "alert": false
+  },
+  {
+    "district": "Feni",
+    "disease": "MALARIA",
+    "cases": 19,
+    "alert_score": -4.606167434892734,
+    "alert": false
+  },
+  {
+    "district": "Gaibandha",
+    "disease": "DENGUE",
+    "cases": 264,
+    "alert_score": -25.17324432353476,
+    "alert": false
+  },
+  {
+    "district": "Gaibandha",
+    "disease": "DIARRHOEA",
+    "cases": 145,
+    "alert_score": -12.278986783976558,
+    "alert": false
+  },
+  {
+    "district": "Gaibandha",
+    "disease": "ILI",
+    "cases": 99,
+    "alert_score": -10.860259762373643,
+    "alert": false
+  },
+  {
+    "district": "Gaibandha",
+    "disease": "MALARIA",
+    "cases": 28,
+    "alert_score": -5.873184859613598,
+    "alert": false
+  },
+  {
+    "district": "Gazipur",
+    "disease": "DENGUE",
+    "cases": 281,
+    "alert_score": -16.05958534288971,
+    "alert": false
+  },
+  {
+    "district": "Gazipur",
+    "disease": "DIARRHOEA",
+    "cases": 153,
+    "alert_score": -20.00542233020106,
+    "alert": false
+  },
+  {
+    "district": "Gazipur",
+    "disease": "ILI",
+    "cases": 90,
+    "alert_score": -8.206127157028002,
+    "alert": false
+  },
+  {
+    "district": "Gazipur",
+    "disease": "MALARIA",
+    "cases": 19,
+    "alert_score": -5.225576455309726,
+    "alert": false
+  },
+  {
+    "district": "Gopalganj",
+    "disease": "DENGUE",
+    "cases": 296,
+    "alert_score": -9.768992425456316,
+    "alert": false
+  },
+  {
+    "district": "Gopalganj",
+    "disease": "DIARRHOEA",
+    "cases": 128,
+    "alert_score": -17.01603646398387,
+    "alert": false
+  },
+  {
+    "district": "Gopalganj",
+    "disease": "ILI",
+    "cases": 106,
+    "alert_score": -9.357964761267084,
+    "alert": false
+  },
+  {
+    "district": "Gopalganj",
+    "disease": "MALARIA",
+    "cases": 14,
+    "alert_score": -6.954451150103322,
+    "alert": false
+  },
+  {
+    "district": "Habiganj",
+    "disease": "DENGUE",
+    "cases": 295,
+    "alert_score": -9.550820752771479,
+    "alert": false
+  },
+  {
+    "district": "Habiganj",
+    "disease": "DIARRHOEA",
+    "cases": 155,
+    "alert_score": -12.847038647199586,
+    "alert": false
+  },
+  {
+    "district": "Habiganj",
+    "disease": "ILI",
+    "cases": 115,
+    "alert_score": -9.323623725479054,
+    "alert": false
+  },
+  {
+    "district": "Habiganj",
+    "disease": "MALARIA",
+    "cases": 23,
+    "alert_score": -2.8859915878971165,
+    "alert": false
+  },
+  {
+    "district": "Jamalpur",
+    "disease": "DENGUE",
+    "cases": 325,
+    "alert_score": -18.31423692646142,
+    "alert": false
+  },
+  {
+    "district": "Jamalpur",
+    "disease": "DIARRHOEA",
+    "cases": 173,
+    "alert_score": -19.331550001055923,
+    "alert": false
+  },
+  {
+    "district": "Jamalpur",
+    "disease": "ILI",
+    "cases": 131,
+    "alert_score": -17.458579347983303,
+    "alert": false
+  },
+  {
+    "district": "Jamalpur",
+    "disease": "MALARIA",
+    "cases": 13,
+    "alert_score": -4.302665107009554,
+    "alert": false
+  },
+  {
+    "district": "Jessore",
+    "disease": "DENGUE",
+    "cases": 260,
+    "alert_score": -20.400707822639816,
+    "alert": false
+  },
+  {
+    "district": "Jessore",
+    "disease": "DIARRHOEA",
+    "cases": 168,
+    "alert_score": -18.973601198701576,
+    "alert": false
+  },
+  {
+    "district": "Jessore",
+    "disease": "ILI",
+    "cases": 101,
+    "alert_score": -8.699185210441703,
+    "alert": false
+  },
+  {
+    "district": "Jessore",
+    "disease": "MALARIA",
+    "cases": 17,
+    "alert_score": -2.1504653058188294,
+    "alert": false
+  },
+  {
+    "district": "Jhalokati",
+    "disease": "DENGUE",
+    "cases": 271,
+    "alert_score": -21.085821493290084,
+    "alert": false
+  },
+  {
+    "district": "Jhalokati",
+    "disease": "DIARRHOEA",
+    "cases": 162,
+    "alert_score": -10.945945945945944,
+    "alert": false
+  },
+  {
+    "district": "Jhalokati",
+    "disease": "ILI",
+    "cases": 123,
+    "alert_score": -10.790356208769907,
+    "alert": false
+  },
+  {
+    "district": "Jhalokati",
+    "disease": "MALARIA",
+    "cases": 11,
+    "alert_score": -4.322743240340823,
+    "alert": false
+  },
+  {
+    "district": "Jhenaidah",
+    "disease": "DENGUE",
+    "cases": 260,
+    "alert_score": -17.206293721499225,
+    "alert": false
+  },
+  {
+    "district": "Jhenaidah",
+    "disease": "DIARRHOEA",
+    "cases": 181,
+    "alert_score": -16.052151447281982,
+    "alert": false
+  },
+  {
+    "district": "Jhenaidah",
+    "disease": "ILI",
+    "cases": 102,
+    "alert_score": -13.129506298018361,
+    "alert": false
+  },
+  {
+    "district": "Jhenaidah",
+    "disease": "MALARIA",
+    "cases": 23,
+    "alert_score": -1.9295707415068855,
+    "alert": false
+  },
+  {
+    "district": "Joypurhat",
+    "disease": "DENGUE",
+    "cases": 261,
+    "alert_score": -13.620149139138995,
+    "alert": false
+  },
+  {
+    "district": "Joypurhat",
+    "disease": "DIARRHOEA",
+    "cases": 165,
+    "alert_score": -14.14285714285714,
+    "alert": false
+  },
+  {
+    "district": "Joypurhat",
+    "disease": "ILI",
+    "cases": 91,
+    "alert_score": -9.540450416603537,
+    "alert": false
+  },
+  {
+    "district": "Joypurhat",
+    "disease": "MALARIA",
+    "cases": 20,
+    "alert_score": -4.784126139860052,
+    "alert": false
+  },
+  {
+    "district": "Khagrachhari",
+    "disease": "DENGUE",
+    "cases": 279,
+    "alert_score": -52.68718296076434,
+    "alert": false
+  },
+  {
+    "district": "Khagrachhari",
+    "disease": "DIARRHOEA",
+    "cases": 161,
+    "alert_score": -28.155032459463445,
+    "alert": false
+  },
+  {
+    "district": "Khagrachhari",
+    "disease": "ILI",
+    "cases": 105,
+    "alert_score": -12.579047989224565,
+    "alert": false
+  },
+  {
+    "district": "Khagrachhari",
+    "disease": "MALARIA",
+    "cases": 234,
+    "alert_score": -30.905721270504955,
+    "alert": false
+  },
+  {
+    "district": "Khulna",
+    "disease": "DENGUE",
+    "cases": 277,
+    "alert_score": -12.335988445918124,
     "alert": false
   },
   {
     "district": "Khulna",
     "disease": "DIARRHOEA",
+    "cases": 178,
+    "alert_score": -17.307248604073408,
+    "alert": false
+  },
+  {
+    "district": "Khulna",
+    "disease": "ILI",
+    "cases": 119,
+    "alert_score": -7.2924744376241515,
+    "alert": false
+  },
+  {
+    "district": "Khulna",
+    "disease": "MALARIA",
+    "cases": 22,
+    "alert_score": -6.7614971205660765,
+    "alert": false
+  },
+  {
+    "district": "Kishoreganj",
+    "disease": "DENGUE",
+    "cases": 285,
+    "alert_score": -24.005831380670674,
+    "alert": false
+  },
+  {
+    "district": "Kishoreganj",
+    "disease": "DIARRHOEA",
+    "cases": 160,
+    "alert_score": -9.31325241943529,
+    "alert": false
+  },
+  {
+    "district": "Kishoreganj",
+    "disease": "ILI",
+    "cases": 115,
+    "alert_score": -11.919031811039622,
+    "alert": false
+  },
+  {
+    "district": "Kishoreganj",
+    "disease": "MALARIA",
     "cases": 14,
-    "alert_score": 0.63,
+    "alert_score": -3.921405720896669,
+    "alert": false
+  },
+  {
+    "district": "Kurigram",
+    "disease": "DENGUE",
+    "cases": 287,
+    "alert_score": -63.71922193931259,
+    "alert": false
+  },
+  {
+    "district": "Kurigram",
+    "disease": "DIARRHOEA",
+    "cases": 143,
+    "alert_score": -13.357675947625241,
+    "alert": false
+  },
+  {
+    "district": "Kurigram",
+    "disease": "ILI",
+    "cases": 114,
+    "alert_score": -13.985005140773922,
+    "alert": false
+  },
+  {
+    "district": "Kurigram",
+    "disease": "MALARIA",
+    "cases": 21,
+    "alert_score": -5.093222348861455,
+    "alert": false
+  },
+  {
+    "district": "Kushtia",
+    "disease": "DENGUE",
+    "cases": 316,
+    "alert_score": -14.924122667438647,
+    "alert": false
+  },
+  {
+    "district": "Kushtia",
+    "disease": "DIARRHOEA",
+    "cases": 163,
+    "alert_score": -10.840288170437265,
+    "alert": false
+  },
+  {
+    "district": "Kushtia",
+    "disease": "ILI",
+    "cases": 98,
+    "alert_score": -10.29342444998046,
+    "alert": false
+  },
+  {
+    "district": "Kushtia",
+    "disease": "MALARIA",
+    "cases": 19,
+    "alert_score": -3.042869920753663,
+    "alert": false
+  },
+  {
+    "district": "Lakshmipur",
+    "disease": "DENGUE",
+    "cases": 266,
+    "alert_score": -37.47317835239107,
+    "alert": false
+  },
+  {
+    "district": "Lakshmipur",
+    "disease": "DIARRHOEA",
+    "cases": 192,
+    "alert_score": -23.34768392135982,
+    "alert": false
+  },
+  {
+    "district": "Lakshmipur",
+    "disease": "ILI",
+    "cases": 123,
+    "alert_score": -5.860466014163768,
+    "alert": false
+  },
+  {
+    "district": "Lakshmipur",
+    "disease": "MALARIA",
+    "cases": 18,
+    "alert_score": -2.84005471135727,
+    "alert": false
+  },
+  {
+    "district": "Lalmonirhat",
+    "disease": "DENGUE",
+    "cases": 245,
+    "alert_score": -16.71298032065216,
+    "alert": false
+  },
+  {
+    "district": "Lalmonirhat",
+    "disease": "DIARRHOEA",
+    "cases": 154,
+    "alert_score": -22.225338924451766,
+    "alert": false
+  },
+  {
+    "district": "Lalmonirhat",
+    "disease": "ILI",
+    "cases": 106,
+    "alert_score": -9.21836510966945,
+    "alert": false
+  },
+  {
+    "district": "Lalmonirhat",
+    "disease": "MALARIA",
+    "cases": 24,
+    "alert_score": -1.981786955270884,
+    "alert": false
+  },
+  {
+    "district": "Madaripur",
+    "disease": "DENGUE",
+    "cases": 281,
+    "alert_score": -23.437332134918687,
+    "alert": false
+  },
+  {
+    "district": "Madaripur",
+    "disease": "DIARRHOEA",
+    "cases": 183,
+    "alert_score": -8.93850272796886,
+    "alert": false
+  },
+  {
+    "district": "Madaripur",
+    "disease": "ILI",
+    "cases": 115,
+    "alert_score": -6.745308648988213,
+    "alert": false
+  },
+  {
+    "district": "Madaripur",
+    "disease": "MALARIA",
+    "cases": 20,
+    "alert_score": -3.5278498477303044,
+    "alert": false
+  },
+  {
+    "district": "Magura",
+    "disease": "DENGUE",
+    "cases": 265,
+    "alert_score": -7.575973582264391,
+    "alert": false
+  },
+  {
+    "district": "Magura",
+    "disease": "DIARRHOEA",
+    "cases": 162,
+    "alert_score": -8.539345235507948,
+    "alert": false
+  },
+  {
+    "district": "Magura",
+    "disease": "ILI",
+    "cases": 125,
+    "alert_score": -22.456184765790788,
+    "alert": false
+  },
+  {
+    "district": "Magura",
+    "disease": "MALARIA",
+    "cases": 16,
+    "alert_score": -3.723684495210723,
+    "alert": false
+  },
+  {
+    "district": "Manikganj",
+    "disease": "DENGUE",
+    "cases": 276,
+    "alert_score": -18.57881212037817,
+    "alert": false
+  },
+  {
+    "district": "Manikganj",
+    "disease": "DIARRHOEA",
+    "cases": 172,
+    "alert_score": -13.407144670776322,
+    "alert": false
+  },
+  {
+    "district": "Manikganj",
+    "disease": "ILI",
+    "cases": 87,
+    "alert_score": -9.069271084961478,
+    "alert": false
+  },
+  {
+    "district": "Manikganj",
+    "disease": "MALARIA",
+    "cases": 30,
+    "alert_score": -2.7522887163821603,
+    "alert": false
+  },
+  {
+    "district": "Maulvibazar",
+    "disease": "DENGUE",
+    "cases": 265,
+    "alert_score": -15.432096059689215,
+    "alert": false
+  },
+  {
+    "district": "Maulvibazar",
+    "disease": "DIARRHOEA",
+    "cases": 161,
+    "alert_score": -7.769837229363761,
+    "alert": false
+  },
+  {
+    "district": "Maulvibazar",
+    "disease": "ILI",
+    "cases": 108,
+    "alert_score": -8.273694363726555,
+    "alert": false
+  },
+  {
+    "district": "Maulvibazar",
+    "disease": "MALARIA",
+    "cases": 20,
+    "alert_score": -2.854340751992752,
+    "alert": false
+  },
+  {
+    "district": "Meherpur",
+    "disease": "DENGUE",
+    "cases": 266,
+    "alert_score": -14.408768321801755,
+    "alert": false
+  },
+  {
+    "district": "Meherpur",
+    "disease": "DIARRHOEA",
+    "cases": 180,
+    "alert_score": -15.829325981588378,
+    "alert": false
+  },
+  {
+    "district": "Meherpur",
+    "disease": "ILI",
+    "cases": 117,
+    "alert_score": -16.953275833321275,
+    "alert": false
+  },
+  {
+    "district": "Meherpur",
+    "disease": "MALARIA",
+    "cases": 20,
+    "alert_score": -5.691898516273475,
+    "alert": false
+  },
+  {
+    "district": "Munshiganj",
+    "disease": "DENGUE",
+    "cases": 275,
+    "alert_score": -18.59444346221777,
+    "alert": false
+  },
+  {
+    "district": "Munshiganj",
+    "disease": "DIARRHOEA",
+    "cases": 138,
+    "alert_score": -12.611553283339045,
+    "alert": false
+  },
+  {
+    "district": "Munshiganj",
+    "disease": "ILI",
+    "cases": 102,
+    "alert_score": -12.329392535185704,
+    "alert": false
+  },
+  {
+    "district": "Munshiganj",
+    "disease": "MALARIA",
+    "cases": 24,
+    "alert_score": -2.7432847096436137,
+    "alert": false
+  },
+  {
+    "district": "Mymensingh",
+    "disease": "DENGUE",
+    "cases": 258,
+    "alert_score": -39.15005808371813,
+    "alert": false
+  },
+  {
+    "district": "Mymensingh",
+    "disease": "DIARRHOEA",
+    "cases": 181,
+    "alert_score": -15.749999999999998,
+    "alert": false
+  },
+  {
+    "district": "Mymensingh",
+    "disease": "ILI",
+    "cases": 113,
+    "alert_score": -17.79999999999999,
+    "alert": false
+  },
+  {
+    "district": "Mymensingh",
+    "disease": "MALARIA",
+    "cases": 13,
+    "alert_score": -3.1457239003886293,
+    "alert": false
+  },
+  {
+    "district": "Naogaon",
+    "disease": "DENGUE",
+    "cases": 296,
+    "alert_score": -17.196440078213147,
+    "alert": false
+  },
+  {
+    "district": "Naogaon",
+    "disease": "DIARRHOEA",
+    "cases": 143,
+    "alert_score": -12.78729530203046,
+    "alert": false
+  },
+  {
+    "district": "Naogaon",
+    "disease": "ILI",
+    "cases": 109,
+    "alert_score": -6.121456083276454,
+    "alert": false
+  },
+  {
+    "district": "Naogaon",
+    "disease": "MALARIA",
+    "cases": 20,
+    "alert_score": -8.168550654266785,
+    "alert": false
+  },
+  {
+    "district": "Narail",
+    "disease": "DENGUE",
+    "cases": 263,
+    "alert_score": -10.410461534086888,
+    "alert": false
+  },
+  {
+    "district": "Narail",
+    "disease": "DIARRHOEA",
+    "cases": 152,
+    "alert_score": -13.922565733469524,
+    "alert": false
+  },
+  {
+    "district": "Narail",
+    "disease": "ILI",
+    "cases": 103,
+    "alert_score": -8.45531738119263,
+    "alert": false
+  },
+  {
+    "district": "Narail",
+    "disease": "MALARIA",
+    "cases": 18,
+    "alert_score": -2.6989074966878293,
+    "alert": false
+  },
+  {
+    "district": "Narayanganj",
+    "disease": "DENGUE",
+    "cases": 272,
+    "alert_score": -15.11588690099136,
+    "alert": false
+  },
+  {
+    "district": "Narayanganj",
+    "disease": "DIARRHOEA",
+    "cases": 141,
+    "alert_score": -12.945945945945946,
+    "alert": false
+  },
+  {
+    "district": "Narayanganj",
+    "disease": "ILI",
+    "cases": 119,
+    "alert_score": -11.84404198247994,
+    "alert": false
+  },
+  {
+    "district": "Narayanganj",
+    "disease": "MALARIA",
+    "cases": 19,
+    "alert_score": -3.820000953379632,
+    "alert": false
+  },
+  {
+    "district": "Narsingdi",
+    "disease": "DENGUE",
+    "cases": 239,
+    "alert_score": -20.105228910977544,
+    "alert": false
+  },
+  {
+    "district": "Narsingdi",
+    "disease": "DIARRHOEA",
+    "cases": 170,
+    "alert_score": -10.917411988032734,
+    "alert": false
+  },
+  {
+    "district": "Narsingdi",
+    "disease": "ILI",
+    "cases": 109,
+    "alert_score": -6.901724908649971,
+    "alert": false
+  },
+  {
+    "district": "Narsingdi",
+    "disease": "MALARIA",
+    "cases": 20,
+    "alert_score": -1.9666884090699583,
+    "alert": false
+  },
+  {
+    "district": "Natore",
+    "disease": "DENGUE",
+    "cases": 280,
+    "alert_score": -20.109242698355985,
+    "alert": false
+  },
+  {
+    "district": "Natore",
+    "disease": "DIARRHOEA",
+    "cases": 150,
+    "alert_score": -27.98629662096773,
+    "alert": false
+  },
+  {
+    "district": "Natore",
+    "disease": "ILI",
+    "cases": 92,
+    "alert_score": -8.50678076180882,
+    "alert": false
+  },
+  {
+    "district": "Natore",
+    "disease": "MALARIA",
+    "cases": 18,
+    "alert_score": -2.5105407880473547,
+    "alert": false
+  },
+  {
+    "district": "Nawabganj",
+    "disease": "DENGUE",
+    "cases": 278,
+    "alert_score": -21.51987740662134,
+    "alert": false
+  },
+  {
+    "district": "Nawabganj",
+    "disease": "DIARRHOEA",
+    "cases": 162,
+    "alert_score": -18.913250069856716,
+    "alert": false
+  },
+  {
+    "district": "Nawabganj",
+    "disease": "ILI",
+    "cases": 107,
+    "alert_score": -11.94248631187165,
+    "alert": false
+  },
+  {
+    "district": "Nawabganj",
+    "disease": "MALARIA",
+    "cases": 15,
+    "alert_score": -5.056405780810305,
+    "alert": false
+  },
+  {
+    "district": "Netrakona",
+    "disease": "DENGUE",
+    "cases": 267,
+    "alert_score": -12.549517390999421,
+    "alert": false
+  },
+  {
+    "district": "Netrakona",
+    "disease": "DIARRHOEA",
+    "cases": 152,
+    "alert_score": -8.914706031330425,
+    "alert": false
+  },
+  {
+    "district": "Netrakona",
+    "disease": "ILI",
+    "cases": 109,
+    "alert_score": -14.036429656306419,
+    "alert": false
+  },
+  {
+    "district": "Netrakona",
+    "disease": "MALARIA",
+    "cases": 10,
+    "alert_score": -3.495451952439717,
+    "alert": false
+  },
+  {
+    "district": "Nilphamari",
+    "disease": "DENGUE",
+    "cases": 289,
+    "alert_score": -18.457681188743557,
+    "alert": false
+  },
+  {
+    "district": "Nilphamari",
+    "disease": "DIARRHOEA",
+    "cases": 177,
+    "alert_score": -7.356275818613842,
+    "alert": false
+  },
+  {
+    "district": "Nilphamari",
+    "disease": "ILI",
+    "cases": 116,
+    "alert_score": -7.6234705339206075,
+    "alert": false
+  },
+  {
+    "district": "Nilphamari",
+    "disease": "MALARIA",
+    "cases": 16,
+    "alert_score": -3.7587126918295746,
+    "alert": false
+  },
+  {
+    "district": "Noakhali",
+    "disease": "DENGUE",
+    "cases": 263,
+    "alert_score": -15.943815583386343,
+    "alert": false
+  },
+  {
+    "district": "Noakhali",
+    "disease": "DIARRHOEA",
+    "cases": 148,
+    "alert_score": -18.843644468531025,
+    "alert": false
+  },
+  {
+    "district": "Noakhali",
+    "disease": "ILI",
+    "cases": 107,
+    "alert_score": -9.337872655345711,
+    "alert": false
+  },
+  {
+    "district": "Noakhali",
+    "disease": "MALARIA",
+    "cases": 20,
+    "alert_score": -2.777014295660913,
+    "alert": false
+  },
+  {
+    "district": "Pabna",
+    "disease": "DENGUE",
+    "cases": 288,
+    "alert_score": -9.818083853086224,
+    "alert": false
+  },
+  {
+    "district": "Pabna",
+    "disease": "DIARRHOEA",
+    "cases": 160,
+    "alert_score": -23.695885723828827,
+    "alert": false
+  },
+  {
+    "district": "Pabna",
+    "disease": "ILI",
+    "cases": 100,
+    "alert_score": -16.49334482874856,
+    "alert": false
+  },
+  {
+    "district": "Pabna",
+    "disease": "MALARIA",
+    "cases": 29,
+    "alert_score": -1.5080554023444628,
+    "alert": false
+  },
+  {
+    "district": "Panchagarh",
+    "disease": "DENGUE",
+    "cases": 270,
+    "alert_score": -21.808039842647023,
+    "alert": false
+  },
+  {
+    "district": "Panchagarh",
+    "disease": "DIARRHOEA",
+    "cases": 179,
+    "alert_score": -12.61502747982883,
+    "alert": false
+  },
+  {
+    "district": "Panchagarh",
+    "disease": "ILI",
+    "cases": 107,
+    "alert_score": -31.094120691296837,
+    "alert": false
+  },
+  {
+    "district": "Panchagarh",
+    "disease": "MALARIA",
+    "cases": 18,
+    "alert_score": -4.036332288308068,
+    "alert": false
+  },
+  {
+    "district": "Patuakhali",
+    "disease": "DENGUE",
+    "cases": 267,
+    "alert_score": -17.06252574754724,
+    "alert": false
+  },
+  {
+    "district": "Patuakhali",
+    "disease": "DIARRHOEA",
+    "cases": 139,
+    "alert_score": -14.074600846132238,
+    "alert": false
+  },
+  {
+    "district": "Patuakhali",
+    "disease": "ILI",
+    "cases": 117,
+    "alert_score": -8.402766048813634,
+    "alert": false
+  },
+  {
+    "district": "Patuakhali",
+    "disease": "MALARIA",
+    "cases": 21,
+    "alert_score": -3.6195699666889114,
+    "alert": false
+  },
+  {
+    "district": "Pirojpur",
+    "disease": "DENGUE",
+    "cases": 274,
+    "alert_score": -54.9505717652424,
+    "alert": false
+  },
+  {
+    "district": "Pirojpur",
+    "disease": "DIARRHOEA",
+    "cases": 175,
+    "alert_score": -12.076290877072015,
+    "alert": false
+  },
+  {
+    "district": "Pirojpur",
+    "disease": "ILI",
+    "cases": 109,
+    "alert_score": -29.874799706884378,
+    "alert": false
+  },
+  {
+    "district": "Pirojpur",
+    "disease": "MALARIA",
+    "cases": 14,
+    "alert_score": -3.563317517318692,
+    "alert": false
+  },
+  {
+    "district": "Rajbari",
+    "disease": "DENGUE",
+    "cases": 287,
+    "alert_score": -21.224261230539405,
+    "alert": false
+  },
+  {
+    "district": "Rajbari",
+    "disease": "DIARRHOEA",
+    "cases": 145,
+    "alert_score": -9.962709765474878,
+    "alert": false
+  },
+  {
+    "district": "Rajbari",
+    "disease": "ILI",
+    "cases": 111,
+    "alert_score": -7.167581930563231,
+    "alert": false
+  },
+  {
+    "district": "Rajbari",
+    "disease": "MALARIA",
+    "cases": 19,
+    "alert_score": -7.398687420552194,
+    "alert": false
+  },
+  {
+    "district": "Rajshahi",
+    "disease": "DENGUE",
+    "cases": 292,
+    "alert_score": -12.896338365079123,
+    "alert": false
+  },
+  {
+    "district": "Rajshahi",
+    "disease": "DIARRHOEA",
+    "cases": 152,
+    "alert_score": -10.735643181566767,
+    "alert": false
+  },
+  {
+    "district": "Rajshahi",
+    "disease": "ILI",
+    "cases": 106,
+    "alert_score": -10.332698299913345,
+    "alert": false
+  },
+  {
+    "district": "Rajshahi",
+    "disease": "MALARIA",
+    "cases": 15,
+    "alert_score": -4.445853149963716,
+    "alert": false
+  },
+  {
+    "district": "Rangamati",
+    "disease": "DENGUE",
+    "cases": 285,
+    "alert_score": -20.739173326245957,
+    "alert": false
+  },
+  {
+    "district": "Rangamati",
+    "disease": "DIARRHOEA",
+    "cases": 158,
+    "alert_score": -13.281433712593879,
+    "alert": false
+  },
+  {
+    "district": "Rangamati",
+    "disease": "ILI",
+    "cases": 107,
+    "alert_score": -10.391671428597483,
+    "alert": false
+  },
+  {
+    "district": "Rangamati",
+    "disease": "MALARIA",
+    "cases": 229,
+    "alert_score": -14.913974914509229,
+    "alert": false
+  },
+  {
+    "district": "Rangpur",
+    "disease": "DENGUE",
+    "cases": 277,
+    "alert_score": -22.31164937014171,
+    "alert": false
+  },
+  {
+    "district": "Rangpur",
+    "disease": "DIARRHOEA",
+    "cases": 156,
+    "alert_score": -6.032655034734003,
+    "alert": false
+  },
+  {
+    "district": "Rangpur",
+    "disease": "ILI",
+    "cases": 90,
+    "alert_score": -11.420523530112389,
+    "alert": false
+  },
+  {
+    "district": "Rangpur",
+    "disease": "MALARIA",
+    "cases": 25,
+    "alert_score": -5.023456548790484,
+    "alert": false
+  },
+  {
+    "district": "Satkhira",
+    "disease": "DENGUE",
+    "cases": 256,
+    "alert_score": -16.664019111926585,
+    "alert": false
+  },
+  {
+    "district": "Satkhira",
+    "disease": "DIARRHOEA",
+    "cases": 168,
+    "alert_score": -12.015518541698965,
+    "alert": false
+  },
+  {
+    "district": "Satkhira",
+    "disease": "ILI",
+    "cases": 120,
+    "alert_score": -5.7771904131768315,
+    "alert": false
+  },
+  {
+    "district": "Satkhira",
+    "disease": "MALARIA",
+    "cases": 14,
+    "alert_score": -3.529717517494686,
+    "alert": false
+  },
+  {
+    "district": "Shariatpur",
+    "disease": "DENGUE",
+    "cases": 253,
+    "alert_score": -12.259434730571478,
+    "alert": false
+  },
+  {
+    "district": "Shariatpur",
+    "disease": "DIARRHOEA",
+    "cases": 160,
+    "alert_score": -28.75322390842188,
+    "alert": false
+  },
+  {
+    "district": "Shariatpur",
+    "disease": "ILI",
+    "cases": 108,
+    "alert_score": -11.07964509404952,
+    "alert": false
+  },
+  {
+    "district": "Shariatpur",
+    "disease": "MALARIA",
+    "cases": 16,
+    "alert_score": -7.18153685010174,
+    "alert": false
+  },
+  {
+    "district": "Sherpur",
+    "disease": "DENGUE",
+    "cases": 287,
+    "alert_score": -27.382042504997994,
+    "alert": false
+  },
+  {
+    "district": "Sherpur",
+    "disease": "DIARRHOEA",
+    "cases": 146,
+    "alert_score": -21.047974108240542,
+    "alert": false
+  },
+  {
+    "district": "Sherpur",
+    "disease": "ILI",
+    "cases": 116,
+    "alert_score": -6.038918629403731,
+    "alert": false
+  },
+  {
+    "district": "Sherpur",
+    "disease": "MALARIA",
+    "cases": 12,
+    "alert_score": -4.369450778423144,
+    "alert": false
+  },
+  {
+    "district": "Sirajganj",
+    "disease": "DENGUE",
+    "cases": 270,
+    "alert_score": -29.45109952533821,
+    "alert": false
+  },
+  {
+    "district": "Sirajganj",
+    "disease": "DIARRHOEA",
+    "cases": 145,
+    "alert_score": -20.2786324624494,
+    "alert": false
+  },
+  {
+    "district": "Sirajganj",
+    "disease": "ILI",
+    "cases": 109,
+    "alert_score": -6.726349359995485,
+    "alert": false
+  },
+  {
+    "district": "Sirajganj",
+    "disease": "MALARIA",
+    "cases": 32,
+    "alert_score": -0.23229367441560372,
+    "alert": false
+  },
+  {
+    "district": "Sunamganj",
+    "disease": "DENGUE",
+    "cases": 269,
+    "alert_score": -75.07787017951317,
+    "alert": false
+  },
+  {
+    "district": "Sunamganj",
+    "disease": "DIARRHOEA",
+    "cases": 163,
+    "alert_score": -19.42731941751401,
+    "alert": false
+  },
+  {
+    "district": "Sunamganj",
+    "disease": "ILI",
+    "cases": 123,
+    "alert_score": -13.142121246256286,
+    "alert": false
+  },
+  {
+    "district": "Sunamganj",
+    "disease": "MALARIA",
+    "cases": 22,
+    "alert_score": -4.179302398459173,
+    "alert": false
+  },
+  {
+    "district": "Sylhet",
+    "disease": "DENGUE",
+    "cases": 253,
+    "alert_score": -13.951058273140093,
+    "alert": false
+  },
+  {
+    "district": "Sylhet",
+    "disease": "DIARRHOEA",
+    "cases": 141,
+    "alert_score": -8.38652311701794,
+    "alert": false
+  },
+  {
+    "district": "Sylhet",
+    "disease": "ILI",
+    "cases": 112,
+    "alert_score": -24.719104685770358,
+    "alert": false
+  },
+  {
+    "district": "Sylhet",
+    "disease": "MALARIA",
+    "cases": 12,
+    "alert_score": -3.797294587004942,
+    "alert": false
+  },
+  {
+    "district": "Tangail",
+    "disease": "DENGUE",
+    "cases": 264,
+    "alert_score": -73.36627512277605,
+    "alert": false
+  },
+  {
+    "district": "Tangail",
+    "disease": "DIARRHOEA",
+    "cases": 162,
+    "alert_score": -11.597104466191013,
+    "alert": false
+  },
+  {
+    "district": "Tangail",
+    "disease": "ILI",
+    "cases": 106,
+    "alert_score": -12.639968922651395,
+    "alert": false
+  },
+  {
+    "district": "Tangail",
+    "disease": "MALARIA",
+    "cases": 22,
+    "alert_score": -2.9464113547046846,
+    "alert": false
+  },
+  {
+    "district": "Thakurgaon",
+    "disease": "DENGUE",
+    "cases": 270,
+    "alert_score": -15.639115849586869,
+    "alert": false
+  },
+  {
+    "district": "Thakurgaon",
+    "disease": "DIARRHOEA",
+    "cases": 165,
+    "alert_score": -57.85082588874225,
+    "alert": false
+  },
+  {
+    "district": "Thakurgaon",
+    "disease": "ILI",
+    "cases": 102,
+    "alert_score": -10.14777088709834,
+    "alert": false
+  },
+  {
+    "district": "Thakurgaon",
+    "disease": "MALARIA",
+    "cases": 22,
+    "alert_score": -2.512590366140947,
     "alert": false
   }
 ]
