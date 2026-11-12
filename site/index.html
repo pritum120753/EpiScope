@@ -134,7 +134,7 @@ District-wise total cases across all diseases.
 
 <section class="card">
     <h2>Weekly Disease Trend</h2>
-    <svg id="trend" viewBox="0 0 600 300"></svg>
+    <svg id="trend" viewBox="0 0 760 360" preserveAspectRatio="xMidYMid meet"></svg>
     <div class="muted">
         Historical weekly disease cases from synthetic data (2021–2025).
     </div>
@@ -256,90 +256,105 @@ d3.json("https://episcope-63hk.onrender.com/api/v1/alerts")
  // ---------------------------------
 
  d3.json("https://episcope-63hk.onrender.com/api/v1/weekly-trend")
- .then(weeklyData => {
-
+ .then(rawWeeklyData => {
   const parseDate = d3.timeParse("%Y-%m-%d");
+  const validRows = rawWeeklyData
+   .map(d => ({
+    epi_week: parseDate(d.epi_week),
+    disease: String(d.disease || "").toUpperCase(),
+    cases: Number(d.cases) || 0
+   }))
+   .filter(d => d.epi_week && d.disease);
 
-  weeklyData.forEach(d => {
-   d.epi_week = parseDate(d.epi_week);
-   d.cases = Number(d.cases) || 0;
+  // Aggregate duplicate disease/week rows.
+  const weeklyMap = new Map();
+  validRows.forEach(d => {
+   const key = d.disease + "|" + d3.timeFormat("%Y-%m-%d")(d.epi_week);
+   const current = weeklyMap.get(key);
+   if (current) current.cases += d.cases;
+   else weeklyMap.set(key, {...d});
   });
-
-  weeklyData = weeklyData.filter(d => d.epi_week !== null);
+  const weeklyData = Array.from(weeklyMap.values())
+   .sort((a,b) => a.epi_week - b.epi_week);
 
   const trend = d3.select("#trend");
   trend.selectAll("*").remove();
+  if (!weeklyData.length) {
+   showError("#trend", "No valid weekly trend data available.");
+   return;
+  }
 
-  const margin = {top: 25, right: 100, bottom: 45, left: 55};
-  const width = 600 - margin.left - margin.right;
-  const height = 300 - margin.top - margin.bottom;
+  const svgWidth = 760, svgHeight = 360;
+  const margin = {top: 72, right: 28, bottom: 52, left: 72};
+  const width = svgWidth - margin.left - margin.right;
+  const height = svgHeight - margin.top - margin.bottom;
+
+  trend.attr("viewBox", `0 0 ${svgWidth} ${svgHeight}`)
+   .attr("preserveAspectRatio", "xMidYMid meet")
+   .style("display", "block")
+   .style("width", "100%")
+   .style("height", "auto")
+   .style("min-height", "0");
 
   const chart = trend.append("g")
    .attr("transform", `translate(${margin.left},${margin.top})`);
-
   const x = d3.scaleTime()
    .domain(d3.extent(weeklyData, d => d.epi_week))
    .range([0, width]);
-
   const y = d3.scaleLinear()
-   .domain([0, (d3.max(weeklyData, d => d.cases) || 1) * 1.15])
+   .domain([0, (d3.max(weeklyData, d => d.cases) || 1) * 1.12])
    .nice()
    .range([height, 0]);
 
   chart.append("g")
    .attr("transform", `translate(0,${height})`)
-   .call(d3.axisBottom(x).ticks(6));
-
+   .call(d3.axisBottom(x).ticks(6).tickFormat(d3.timeFormat("%Y")));
   chart.append("g")
-   .call(d3.axisLeft(y).ticks(5));
+   .call(d3.axisLeft(y).ticks(5).tickFormat(d3.format(",")));
+  chart.append("g")
+   .call(d3.axisLeft(y).ticks(5).tickSize(-width).tickFormat(""))
+   .call(g => g.select(".domain").remove())
+   .call(g => g.selectAll("line").attr("stroke", "#e8edf3").attr("stroke-dasharray", "3,3"));
 
-  const grouped = d3.groups(weeklyData, d => d.disease);
-
+  const grouped = d3.groups(weeklyData, d => d.disease)
+   .sort((a,b) => a[0].localeCompare(b[0]));
   const line = d3.line()
+   .defined(d => Number.isFinite(d.cases))
    .x(d => x(d.epi_week))
-   .y(d => y(d.cases));
+   .y(d => y(d.cases))
+   .curve(d3.curveMonotoneX);
 
   grouped.forEach(([disease, values]) => {
-
    values.sort((a,b) => a.epi_week - b.epi_week);
-
    chart.append("path")
     .datum(values)
     .attr("fill", "none")
     .attr("stroke", colors(disease))
-    .attr("stroke-width", 2)
+    .attr("stroke-width", 2.4)
+    .attr("stroke-linejoin", "round")
+    .attr("stroke-linecap", "round")
     .attr("d", line);
-
-   chart.selectAll(`.point-${disease}`)
+   chart.selectAll(".point-" + disease.replace(/[^a-z0-9]/gi, ""))
     .data(values)
     .join("circle")
     .attr("cx", d => x(d.epi_week))
     .attr("cy", d => y(d.cases))
-    .attr("r", 2.5)
+    .attr("r", 1.5)
     .attr("fill", colors(disease))
     .append("title")
-    .text(d => `${d.disease} | ${d.epi_week.toLocaleDateString()} | Cases: ${d.cases}`);
-
+    .text(d => `${d.disease} | ${d3.timeFormat("%Y-%m-%d")(d.epi_week)} | Cases: ${d.cases.toLocaleString()}`);
   });
 
-  // Disease legend
+  // Place the legend in one horizontal row above the plot.
   const legend = trend.append("g")
-   .attr("transform", "translate(470,20)");
-
-  diseases.forEach((disease,i) => {
-   legend.append("circle")
-    .attr("cx", 0)
-    .attr("cy", i*20)
-    .attr("r", 5)
-    .attr("fill", colors(disease));
-
-   legend.append("text")
-    .attr("x", 10)
-    .attr("y", i*20+4)
-    .attr("font-size", 10)
-    .text(disease);
+   .attr("transform", "translate(" + margin.left + ",28)");
+  const legendGap = Math.min(165, width / Math.max(grouped.length, 1));
+  grouped.forEach(([disease], i) => {
+   const item = legend.append("g").attr("transform", `translate(${i * legendGap},0)`);
+   item.append("circle").attr("cx", 0).attr("cy", 0).attr("r", 5).attr("fill", colors(disease));
+   item.append("text").attr("x", 10).attr("y", 4)
+    .attr("font-size", 11).attr("fill", "#26384a").text(disease);
   });
-
  })
  .catch(error => {
   console.error("Weekly trend error:", error);
@@ -347,7 +362,6 @@ d3.json("https://episcope-63hk.onrender.com/api/v1/alerts")
  });
 
 
- // ---------------------------------
  // 3. EARLY WARNING TABLE
  // ---------------------------------
 
