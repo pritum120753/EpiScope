@@ -1,0 +1,12 @@
+{
+  "budget": 10000,
+  "equity_floor_fraction": 0.05,
+  "allocation": {
+    "Dhaka": 2600,
+    "Chattogram": 2000,
+    "Cox's Bazar": 1100,
+    "Sylhet": 1600,
+    "Rajshahi": 1200,
+    "Khulna": 1500
+  }
+}
