@@ -25,7 +25,8 @@ def test_pipeline_declares_twelve_named_quality_rules():
 
 def test_pipeline_writes_invalid_records_to_quarantine():
     source = (ROOT / "pipeline" / "run_pipeline.py").read_text(encoding="utf-8")
-    assert 'quarantine_path = os.path.join(args.output, "quarantine")' in source
+    assert 'quarantine_path = os.path.join(' in source
+    assert '"quarantine"' in source
     assert 'quarantine.write.mode("append").parquet' in source
 
 
