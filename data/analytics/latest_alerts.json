@@ -1,0 +1,44 @@
+[
+  {
+    "district": "Dhaka",
+    "disease": "DENGUE",
+    "cases": 42,
+    "alert_score": 1.35,
+    "alert": true
+  },
+  {
+    "district": "Chattogram",
+    "disease": "DENGUE",
+    "cases": 31,
+    "alert_score": 1.12,
+    "alert": true
+  },
+  {
+    "district": "Cox's Bazar",
+    "disease": "MALARIA",
+    "cases": 12,
+    "alert_score": 0.94,
+    "alert": true
+  },
+  {
+    "district": "Sylhet",
+    "disease": "DIARRHOEA",
+    "cases": 18,
+    "alert_score": 0.42,
+    "alert": false
+  },
+  {
+    "district": "Rajshahi",
+    "disease": "ILI",
+    "cases": 9,
+    "alert_score": 0.21,
+    "alert": false
+  },
+  {
+    "district": "Khulna",
+    "disease": "DIARRHOEA",
+    "cases": 14,
+    "alert_score": 0.63,
+    "alert": false
+  }
+]
