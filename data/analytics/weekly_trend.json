@@ -2,5241 +2,5011 @@
   {
     "epi_week": "2020-12-28",
     "disease": "DENGUE",
-    "cases": 18307
+    "cases": 5
   },
   {
     "epi_week": "2020-12-28",
     "disease": "DIARRHOEA",
-    "cases": 10694
+    "cases": 8
   },
   {
     "epi_week": "2020-12-28",
     "disease": "ILI",
-    "cases": 7203
-  },
-  {
-    "epi_week": "2020-12-28",
-    "disease": "MALARIA",
-    "cases": 1978
+    "cases": 2
   },
   {
     "epi_week": "2021-01-04",
     "disease": "DENGUE",
-    "cases": 43141
+    "cases": 22
   },
   {
     "epi_week": "2021-01-04",
     "disease": "DIARRHOEA",
-    "cases": 25077
+    "cases": 11
   },
   {
     "epi_week": "2021-01-04",
     "disease": "ILI",
-    "cases": 16753
+    "cases": 6
   },
   {
     "epi_week": "2021-01-04",
     "disease": "MALARIA",
-    "cases": 4482
+    "cases": 3
   },
   {
     "epi_week": "2021-01-11",
     "disease": "DENGUE",
-    "cases": 43141
+    "cases": 19
   },
   {
     "epi_week": "2021-01-11",
     "disease": "DIARRHOEA",
-    "cases": 24910
+    "cases": 8
   },
   {
     "epi_week": "2021-01-11",
     "disease": "ILI",
-    "cases": 17124
+    "cases": 5
   },
   {
     "epi_week": "2021-01-11",
     "disease": "MALARIA",
-    "cases": 4470
+    "cases": 3
   },
   {
     "epi_week": "2021-01-18",
     "disease": "DENGUE",
-    "cases": 43173
+    "cases": 14
   },
   {
     "epi_week": "2021-01-18",
     "disease": "DIARRHOEA",
-    "cases": 25116
+    "cases": 7
   },
   {
     "epi_week": "2021-01-18",
     "disease": "ILI",
-    "cases": 16883
+    "cases": 6
   },
   {
     "epi_week": "2021-01-18",
     "disease": "MALARIA",
-    "cases": 4530
+    "cases": 3
   },
   {
     "epi_week": "2021-01-25",
     "disease": "DENGUE",
-    "cases": 42755
+    "cases": 16
   },
   {
     "epi_week": "2021-01-25",
     "disease": "DIARRHOEA",
-    "cases": 25066
+    "cases": 8
   },
   {
     "epi_week": "2021-01-25",
     "disease": "ILI",
-    "cases": 16861
+    "cases": 7
   },
   {
     "epi_week": "2021-01-25",
     "disease": "MALARIA",
-    "cases": 4501
+    "cases": 1
   },
   {
     "epi_week": "2021-02-01",
     "disease": "DENGUE",
-    "cases": 43072
+    "cases": 18
   },
   {
     "epi_week": "2021-02-01",
     "disease": "DIARRHOEA",
-    "cases": 25208
+    "cases": 8
   },
   {
     "epi_week": "2021-02-01",
     "disease": "ILI",
-    "cases": 17054
+    "cases": 8
   },
   {
     "epi_week": "2021-02-01",
     "disease": "MALARIA",
-    "cases": 4349
+    "cases": 4
   },
   {
     "epi_week": "2021-02-08",
     "disease": "DENGUE",
-    "cases": 42970
+    "cases": 23
   },
   {
     "epi_week": "2021-02-08",
     "disease": "DIARRHOEA",
-    "cases": 24954
+    "cases": 11
   },
   {
     "epi_week": "2021-02-08",
     "disease": "ILI",
-    "cases": 16883
+    "cases": 5
   },
   {
     "epi_week": "2021-02-08",
     "disease": "MALARIA",
-    "cases": 4418
+    "cases": 4
   },
   {
     "epi_week": "2021-02-15",
     "disease": "DENGUE",
-    "cases": 42794
+    "cases": 15
   },
   {
     "epi_week": "2021-02-15",
     "disease": "DIARRHOEA",
-    "cases": 25259
+    "cases": 8
   },
   {
     "epi_week": "2021-02-15",
     "disease": "ILI",
-    "cases": 17063
+    "cases": 9
   },
   {
     "epi_week": "2021-02-15",
     "disease": "MALARIA",
-    "cases": 4383
+    "cases": 3
   },
   {
     "epi_week": "2021-02-22",
     "disease": "DENGUE",
-    "cases": 42936
+    "cases": 13
   },
   {
     "epi_week": "2021-02-22",
     "disease": "DIARRHOEA",
-    "cases": 25329
+    "cases": 5
   },
   {
     "epi_week": "2021-02-22",
     "disease": "ILI",
-    "cases": 16812
+    "cases": 7
   },
   {
     "epi_week": "2021-02-22",
     "disease": "MALARIA",
-    "cases": 4521
+    "cases": 2
   },
   {
     "epi_week": "2021-03-01",
     "disease": "DENGUE",
-    "cases": 42905
+    "cases": 14
   },
   {
     "epi_week": "2021-03-01",
     "disease": "DIARRHOEA",
-    "cases": 25168
+    "cases": 14
   },
   {
     "epi_week": "2021-03-01",
     "disease": "ILI",
-    "cases": 17042
-  },
-  {
-    "epi_week": "2021-03-01",
-    "disease": "MALARIA",
-    "cases": 4553
+    "cases": 7
   },
   {
     "epi_week": "2021-03-08",
     "disease": "DENGUE",
-    "cases": 43255
+    "cases": 20
   },
   {
     "epi_week": "2021-03-08",
     "disease": "DIARRHOEA",
-    "cases": 24980
+    "cases": 10
   },
   {
     "epi_week": "2021-03-08",
     "disease": "ILI",
-    "cases": 16816
+    "cases": 5
   },
   {
     "epi_week": "2021-03-08",
     "disease": "MALARIA",
-    "cases": 4474
+    "cases": 3
   },
   {
     "epi_week": "2021-03-15",
     "disease": "DENGUE",
-    "cases": 42972
+    "cases": 19
   },
   {
     "epi_week": "2021-03-15",
     "disease": "DIARRHOEA",
-    "cases": 25138
+    "cases": 17
   },
   {
     "epi_week": "2021-03-15",
     "disease": "ILI",
-    "cases": 16915
+    "cases": 4
   },
   {
     "epi_week": "2021-03-15",
     "disease": "MALARIA",
-    "cases": 4521
+    "cases": 1
   },
   {
     "epi_week": "2021-03-22",
     "disease": "DENGUE",
-    "cases": 42961
+    "cases": 26
   },
   {
     "epi_week": "2021-03-22",
     "disease": "DIARRHOEA",
-    "cases": 24833
+    "cases": 12
   },
   {
     "epi_week": "2021-03-22",
     "disease": "ILI",
-    "cases": 17272
-  },
-  {
-    "epi_week": "2021-03-22",
-    "disease": "MALARIA",
-    "cases": 4435
+    "cases": 5
   },
   {
     "epi_week": "2021-03-29",
     "disease": "DENGUE",
-    "cases": 43068
+    "cases": 23
   },
   {
     "epi_week": "2021-03-29",
     "disease": "DIARRHOEA",
-    "cases": 24946
+    "cases": 9
   },
   {
     "epi_week": "2021-03-29",
     "disease": "ILI",
-    "cases": 17044
+    "cases": 8
   },
   {
     "epi_week": "2021-03-29",
     "disease": "MALARIA",
-    "cases": 4510
+    "cases": 2
   },
   {
     "epi_week": "2021-04-05",
     "disease": "DENGUE",
-    "cases": 43131
+    "cases": 14
   },
   {
     "epi_week": "2021-04-05",
     "disease": "DIARRHOEA",
-    "cases": 24970
+    "cases": 10
   },
   {
     "epi_week": "2021-04-05",
     "disease": "ILI",
-    "cases": 17069
+    "cases": 4
   },
   {
     "epi_week": "2021-04-05",
     "disease": "MALARIA",
-    "cases": 4547
+    "cases": 1
   },
   {
     "epi_week": "2021-04-12",
     "disease": "DENGUE",
-    "cases": 42742
+    "cases": 17
   },
   {
     "epi_week": "2021-04-12",
     "disease": "DIARRHOEA",
-    "cases": 24856
+    "cases": 9
   },
   {
     "epi_week": "2021-04-12",
     "disease": "ILI",
-    "cases": 16840
+    "cases": 7
   },
   {
     "epi_week": "2021-04-12",
     "disease": "MALARIA",
-    "cases": 4555
+    "cases": 2
   },
   {
     "epi_week": "2021-04-19",
     "disease": "DENGUE",
-    "cases": 42914
+    "cases": 15
   },
   {
     "epi_week": "2021-04-19",
     "disease": "DIARRHOEA",
-    "cases": 25027
+    "cases": 9
   },
   {
     "epi_week": "2021-04-19",
     "disease": "ILI",
-    "cases": 17036
+    "cases": 6
   },
   {
     "epi_week": "2021-04-19",
     "disease": "MALARIA",
-    "cases": 4348
+    "cases": 1
   },
   {
     "epi_week": "2021-04-26",
     "disease": "DENGUE",
-    "cases": 42475
+    "cases": 13
   },
   {
     "epi_week": "2021-04-26",
     "disease": "DIARRHOEA",
-    "cases": 24841
+    "cases": 12
   },
   {
     "epi_week": "2021-04-26",
     "disease": "ILI",
-    "cases": 16847
+    "cases": 10
   },
   {
     "epi_week": "2021-04-26",
     "disease": "MALARIA",
-    "cases": 4448
+    "cases": 2
   },
   {
     "epi_week": "2021-05-03",
     "disease": "DENGUE",
-    "cases": 43025
+    "cases": 22
   },
   {
     "epi_week": "2021-05-03",
     "disease": "DIARRHOEA",
-    "cases": 24959
+    "cases": 6
   },
   {
     "epi_week": "2021-05-03",
     "disease": "ILI",
-    "cases": 16943
+    "cases": 10
   },
   {
     "epi_week": "2021-05-03",
     "disease": "MALARIA",
-    "cases": 4369
+    "cases": 2
   },
   {
     "epi_week": "2021-05-10",
     "disease": "DENGUE",
-    "cases": 42974
+    "cases": 18
   },
   {
     "epi_week": "2021-05-10",
     "disease": "DIARRHOEA",
-    "cases": 24940
+    "cases": 9
   },
   {
     "epi_week": "2021-05-10",
     "disease": "ILI",
-    "cases": 16968
+    "cases": 8
   },
   {
     "epi_week": "2021-05-10",
     "disease": "MALARIA",
-    "cases": 4381
+    "cases": 5
   },
   {
     "epi_week": "2021-05-17",
     "disease": "DENGUE",
-    "cases": 42939
+    "cases": 15
   },
   {
     "epi_week": "2021-05-17",
     "disease": "DIARRHOEA",
-    "cases": 24936
+    "cases": 7
   },
   {
     "epi_week": "2021-05-17",
     "disease": "ILI",
-    "cases": 16990
+    "cases": 9
   },
   {
     "epi_week": "2021-05-17",
     "disease": "MALARIA",
-    "cases": 4307
+    "cases": 2
   },
   {
     "epi_week": "2021-05-24",
     "disease": "DENGUE",
-    "cases": 43045
+    "cases": 11
   },
   {
     "epi_week": "2021-05-24",
     "disease": "DIARRHOEA",
-    "cases": 25022
+    "cases": 14
   },
   {
     "epi_week": "2021-05-24",
     "disease": "ILI",
-    "cases": 16768
+    "cases": 8
   },
   {
     "epi_week": "2021-05-24",
     "disease": "MALARIA",
-    "cases": 4484
+    "cases": 2
   },
   {
     "epi_week": "2021-05-31",
     "disease": "DENGUE",
-    "cases": 42562
+    "cases": 13
   },
   {
     "epi_week": "2021-05-31",
     "disease": "DIARRHOEA",
-    "cases": 24836
+    "cases": 8
   },
   {
     "epi_week": "2021-05-31",
     "disease": "ILI",
-    "cases": 16840
+    "cases": 4
   },
   {
     "epi_week": "2021-05-31",
     "disease": "MALARIA",
-    "cases": 4576
+    "cases": 2
   },
   {
     "epi_week": "2021-06-07",
     "disease": "DENGUE",
-    "cases": 42646
+    "cases": 17
   },
   {
     "epi_week": "2021-06-07",
     "disease": "DIARRHOEA",
-    "cases": 24760
+    "cases": 16
   },
   {
     "epi_week": "2021-06-07",
     "disease": "ILI",
-    "cases": 16882
+    "cases": 6
   },
   {
     "epi_week": "2021-06-07",
     "disease": "MALARIA",
-    "cases": 4497
+    "cases": 1
   },
   {
     "epi_week": "2021-06-14",
     "disease": "DENGUE",
-    "cases": 42658
+    "cases": 14
   },
   {
     "epi_week": "2021-06-14",
     "disease": "DIARRHOEA",
-    "cases": 24956
+    "cases": 6
   },
   {
     "epi_week": "2021-06-14",
     "disease": "ILI",
-    "cases": 16932
+    "cases": 6
   },
   {
     "epi_week": "2021-06-14",
     "disease": "MALARIA",
-    "cases": 4602
+    "cases": 3
   },
   {
     "epi_week": "2021-06-21",
     "disease": "DENGUE",
-    "cases": 42721
+    "cases": 15
   },
   {
     "epi_week": "2021-06-21",
     "disease": "DIARRHOEA",
-    "cases": 25005
+    "cases": 6
   },
   {
     "epi_week": "2021-06-21",
     "disease": "ILI",
-    "cases": 16873
+    "cases": 7
   },
   {
     "epi_week": "2021-06-21",
     "disease": "MALARIA",
-    "cases": 4448
+    "cases": 2
   },
   {
     "epi_week": "2021-06-28",
     "disease": "DENGUE",
-    "cases": 43180
+    "cases": 12
   },
   {
     "epi_week": "2021-06-28",
     "disease": "DIARRHOEA",
-    "cases": 24804
+    "cases": 9
   },
   {
     "epi_week": "2021-06-28",
     "disease": "ILI",
-    "cases": 16683
+    "cases": 3
   },
   {
     "epi_week": "2021-06-28",
     "disease": "MALARIA",
-    "cases": 4461
+    "cases": 2
   },
   {
     "epi_week": "2021-07-05",
     "disease": "DENGUE",
-    "cases": 42764
+    "cases": 14
   },
   {
     "epi_week": "2021-07-05",
     "disease": "DIARRHOEA",
-    "cases": 25019
+    "cases": 15
   },
   {
     "epi_week": "2021-07-05",
     "disease": "ILI",
-    "cases": 16884
+    "cases": 9
   },
   {
     "epi_week": "2021-07-05",
     "disease": "MALARIA",
-    "cases": 4401
+    "cases": 3
   },
   {
     "epi_week": "2021-07-12",
     "disease": "DENGUE",
-    "cases": 42953
+    "cases": 19
   },
   {
     "epi_week": "2021-07-12",
     "disease": "DIARRHOEA",
-    "cases": 24917
+    "cases": 12
   },
   {
     "epi_week": "2021-07-12",
     "disease": "ILI",
-    "cases": 16965
+    "cases": 4
   },
   {
     "epi_week": "2021-07-12",
     "disease": "MALARIA",
-    "cases": 4331
+    "cases": 2
   },
   {
     "epi_week": "2021-07-19",
     "disease": "DENGUE",
-    "cases": 43114
+    "cases": 23
   },
   {
     "epi_week": "2021-07-19",
     "disease": "DIARRHOEA",
-    "cases": 24866
+    "cases": 8
   },
   {
     "epi_week": "2021-07-19",
     "disease": "ILI",
-    "cases": 17039
+    "cases": 10
   },
   {
     "epi_week": "2021-07-19",
     "disease": "MALARIA",
-    "cases": 4457
+    "cases": 2
   },
   {
     "epi_week": "2021-07-26",
     "disease": "DENGUE",
-    "cases": 42631
+    "cases": 20
   },
   {
     "epi_week": "2021-07-26",
     "disease": "DIARRHOEA",
-    "cases": 24694
+    "cases": 7
   },
   {
     "epi_week": "2021-07-26",
     "disease": "ILI",
-    "cases": 16911
-  },
-  {
-    "epi_week": "2021-07-26",
-    "disease": "MALARIA",
-    "cases": 4447
+    "cases": 8
   },
   {
     "epi_week": "2021-08-02",
     "disease": "DENGUE",
-    "cases": 42390
+    "cases": 25
   },
   {
     "epi_week": "2021-08-02",
     "disease": "DIARRHOEA",
-    "cases": 25047
+    "cases": 11
   },
   {
     "epi_week": "2021-08-02",
     "disease": "ILI",
-    "cases": 17113
+    "cases": 10
   },
   {
     "epi_week": "2021-08-02",
     "disease": "MALARIA",
-    "cases": 4391
+    "cases": 1
   },
   {
     "epi_week": "2021-08-09",
     "disease": "DENGUE",
-    "cases": 42515
+    "cases": 13
   },
   {
     "epi_week": "2021-08-09",
     "disease": "DIARRHOEA",
-    "cases": 24913
+    "cases": 5
   },
   {
     "epi_week": "2021-08-09",
     "disease": "ILI",
-    "cases": 17064
+    "cases": 12
   },
   {
     "epi_week": "2021-08-09",
     "disease": "MALARIA",
-    "cases": 4556
+    "cases": 1
   },
   {
     "epi_week": "2021-08-16",
     "disease": "DENGUE",
-    "cases": 42983
+    "cases": 15
   },
   {
     "epi_week": "2021-08-16",
     "disease": "DIARRHOEA",
-    "cases": 24998
+    "cases": 5
   },
   {
     "epi_week": "2021-08-16",
     "disease": "ILI",
-    "cases": 16659
-  },
-  {
-    "epi_week": "2021-08-16",
-    "disease": "MALARIA",
-    "cases": 4458
+    "cases": 4
   },
   {
     "epi_week": "2021-08-23",
     "disease": "DENGUE",
-    "cases": 42587
+    "cases": 20
   },
   {
     "epi_week": "2021-08-23",
     "disease": "DIARRHOEA",
-    "cases": 25184
+    "cases": 9
   },
   {
     "epi_week": "2021-08-23",
     "disease": "ILI",
-    "cases": 16956
+    "cases": 8
   },
   {
     "epi_week": "2021-08-23",
     "disease": "MALARIA",
-    "cases": 4451
+    "cases": 1
   },
   {
     "epi_week": "2021-08-30",
     "disease": "DENGUE",
-    "cases": 42997
+    "cases": 16
   },
   {
     "epi_week": "2021-08-30",
     "disease": "DIARRHOEA",
-    "cases": 24930
+    "cases": 13
   },
   {
     "epi_week": "2021-08-30",
     "disease": "ILI",
-    "cases": 16968
+    "cases": 7
   },
   {
     "epi_week": "2021-08-30",
     "disease": "MALARIA",
-    "cases": 4462
+    "cases": 2
   },
   {
     "epi_week": "2021-09-06",
     "disease": "DENGUE",
-    "cases": 42709
+    "cases": 14
   },
   {
     "epi_week": "2021-09-06",
     "disease": "DIARRHOEA",
-    "cases": 24811
+    "cases": 15
   },
   {
     "epi_week": "2021-09-06",
     "disease": "ILI",
-    "cases": 16906
+    "cases": 4
   },
   {
     "epi_week": "2021-09-06",
     "disease": "MALARIA",
-    "cases": 4436
+    "cases": 3
   },
   {
     "epi_week": "2021-09-13",
     "disease": "DENGUE",
-    "cases": 42774
+    "cases": 12
   },
   {
     "epi_week": "2021-09-13",
     "disease": "DIARRHOEA",
-    "cases": 25041
+    "cases": 9
   },
   {
     "epi_week": "2021-09-13",
     "disease": "ILI",
-    "cases": 16853
+    "cases": 7
   },
   {
     "epi_week": "2021-09-13",
     "disease": "MALARIA",
-    "cases": 4418
+    "cases": 5
   },
   {
     "epi_week": "2021-09-20",
     "disease": "DENGUE",
-    "cases": 42608
+    "cases": 17
   },
   {
     "epi_week": "2021-09-20",
     "disease": "DIARRHOEA",
-    "cases": 25033
+    "cases": 10
   },
   {
     "epi_week": "2021-09-20",
     "disease": "ILI",
-    "cases": 16637
+    "cases": 4
   },
   {
     "epi_week": "2021-09-20",
     "disease": "MALARIA",
-    "cases": 4441
+    "cases": 2
   },
   {
     "epi_week": "2021-09-27",
     "disease": "DENGUE",
-    "cases": 42689
+    "cases": 21
   },
   {
     "epi_week": "2021-09-27",
     "disease": "DIARRHOEA",
-    "cases": 24718
+    "cases": 12
   },
   {
     "epi_week": "2021-09-27",
     "disease": "ILI",
-    "cases": 16881
+    "cases": 3
   },
   {
     "epi_week": "2021-09-27",
     "disease": "MALARIA",
-    "cases": 4504
+    "cases": 1
   },
   {
     "epi_week": "2021-10-04",
     "disease": "DENGUE",
-    "cases": 42974
+    "cases": 16
   },
   {
     "epi_week": "2021-10-04",
     "disease": "DIARRHOEA",
-    "cases": 24916
+    "cases": 6
   },
   {
     "epi_week": "2021-10-04",
     "disease": "ILI",
-    "cases": 16997
+    "cases": 6
   },
   {
     "epi_week": "2021-10-04",
     "disease": "MALARIA",
-    "cases": 4403
+    "cases": 3
   },
   {
     "epi_week": "2021-10-11",
     "disease": "DENGUE",
-    "cases": 42594
+    "cases": 17
   },
   {
     "epi_week": "2021-10-11",
     "disease": "DIARRHOEA",
-    "cases": 24977
+    "cases": 9
   },
   {
     "epi_week": "2021-10-11",
     "disease": "ILI",
-    "cases": 16843
+    "cases": 8
   },
   {
     "epi_week": "2021-10-11",
     "disease": "MALARIA",
-    "cases": 4467
+    "cases": 4
   },
   {
     "epi_week": "2021-10-18",
     "disease": "DENGUE",
-    "cases": 42757
+    "cases": 18
   },
   {
     "epi_week": "2021-10-18",
     "disease": "DIARRHOEA",
-    "cases": 25168
+    "cases": 9
   },
   {
     "epi_week": "2021-10-18",
     "disease": "ILI",
-    "cases": 16966
+    "cases": 10
   },
   {
     "epi_week": "2021-10-18",
     "disease": "MALARIA",
-    "cases": 4403
+    "cases": 2
   },
   {
     "epi_week": "2021-10-25",
     "disease": "DENGUE",
-    "cases": 42710
+    "cases": 21
   },
   {
     "epi_week": "2021-10-25",
     "disease": "DIARRHOEA",
-    "cases": 24890
+    "cases": 6
   },
   {
     "epi_week": "2021-10-25",
     "disease": "ILI",
-    "cases": 17077
+    "cases": 4
   },
   {
     "epi_week": "2021-10-25",
     "disease": "MALARIA",
-    "cases": 4311
+    "cases": 2
   },
   {
     "epi_week": "2021-11-01",
     "disease": "DENGUE",
-    "cases": 42630
+    "cases": 18
   },
   {
     "epi_week": "2021-11-01",
     "disease": "DIARRHOEA",
-    "cases": 24647
+    "cases": 10
   },
   {
     "epi_week": "2021-11-01",
     "disease": "ILI",
-    "cases": 17028
+    "cases": 4
   },
   {
     "epi_week": "2021-11-01",
     "disease": "MALARIA",
-    "cases": 4492
+    "cases": 4
   },
   {
     "epi_week": "2021-11-08",
     "disease": "DENGUE",
-    "cases": 42771
+    "cases": 23
   },
   {
     "epi_week": "2021-11-08",
     "disease": "DIARRHOEA",
-    "cases": 25051
+    "cases": 10
   },
   {
     "epi_week": "2021-11-08",
     "disease": "ILI",
-    "cases": 17030
+    "cases": 6
   },
   {
     "epi_week": "2021-11-08",
     "disease": "MALARIA",
-    "cases": 4470
+    "cases": 3
   },
   {
     "epi_week": "2021-11-15",
     "disease": "DENGUE",
-    "cases": 42431
+    "cases": 17
   },
   {
     "epi_week": "2021-11-15",
     "disease": "DIARRHOEA",
-    "cases": 25014
+    "cases": 15
   },
   {
     "epi_week": "2021-11-15",
     "disease": "ILI",
-    "cases": 16916
+    "cases": 6
   },
   {
     "epi_week": "2021-11-15",
     "disease": "MALARIA",
-    "cases": 4445
+    "cases": 2
   },
   {
     "epi_week": "2021-11-22",
     "disease": "DENGUE",
-    "cases": 42554
+    "cases": 18
   },
   {
     "epi_week": "2021-11-22",
     "disease": "DIARRHOEA",
-    "cases": 25118
+    "cases": 8
   },
   {
     "epi_week": "2021-11-22",
     "disease": "ILI",
-    "cases": 17071
+    "cases": 9
   },
   {
     "epi_week": "2021-11-22",
     "disease": "MALARIA",
-    "cases": 4457
+    "cases": 1
   },
   {
     "epi_week": "2021-11-29",
     "disease": "DENGUE",
-    "cases": 42819
+    "cases": 17
   },
   {
     "epi_week": "2021-11-29",
     "disease": "DIARRHOEA",
-    "cases": 24855
+    "cases": 11
   },
   {
     "epi_week": "2021-11-29",
     "disease": "ILI",
-    "cases": 16847
+    "cases": 5
   },
   {
     "epi_week": "2021-11-29",
     "disease": "MALARIA",
-    "cases": 4459
+    "cases": 1
   },
   {
     "epi_week": "2021-12-06",
     "disease": "DENGUE",
-    "cases": 42706
+    "cases": 18
   },
   {
     "epi_week": "2021-12-06",
     "disease": "DIARRHOEA",
-    "cases": 25163
+    "cases": 7
   },
   {
     "epi_week": "2021-12-06",
     "disease": "ILI",
-    "cases": 16868
+    "cases": 5
   },
   {
     "epi_week": "2021-12-06",
     "disease": "MALARIA",
-    "cases": 4399
+    "cases": 2
   },
   {
     "epi_week": "2021-12-13",
     "disease": "DENGUE",
-    "cases": 42455
+    "cases": 19
   },
   {
     "epi_week": "2021-12-13",
     "disease": "DIARRHOEA",
-    "cases": 24707
+    "cases": 9
   },
   {
     "epi_week": "2021-12-13",
     "disease": "ILI",
-    "cases": 16840
+    "cases": 8
   },
   {
     "epi_week": "2021-12-13",
     "disease": "MALARIA",
-    "cases": 4489
+    "cases": 1
   },
   {
     "epi_week": "2021-12-20",
     "disease": "DENGUE",
-    "cases": 42469
+    "cases": 20
   },
   {
     "epi_week": "2021-12-20",
     "disease": "DIARRHOEA",
-    "cases": 24853
+    "cases": 6
   },
   {
     "epi_week": "2021-12-20",
     "disease": "ILI",
-    "cases": 16932
+    "cases": 7
   },
   {
     "epi_week": "2021-12-20",
     "disease": "MALARIA",
-    "cases": 4435
+    "cases": 2
   },
   {
     "epi_week": "2021-12-27",
     "disease": "DENGUE",
-    "cases": 42634
+    "cases": 16
   },
   {
     "epi_week": "2021-12-27",
     "disease": "DIARRHOEA",
-    "cases": 24891
+    "cases": 9
   },
   {
     "epi_week": "2021-12-27",
     "disease": "ILI",
-    "cases": 16716
-  },
-  {
-    "epi_week": "2021-12-27",
-    "disease": "MALARIA",
-    "cases": 4492
+    "cases": 8
   },
   {
     "epi_week": "2022-01-03",
     "disease": "DENGUE",
-    "cases": 42686
+    "cases": 15
   },
   {
     "epi_week": "2022-01-03",
     "disease": "DIARRHOEA",
-    "cases": 24746
+    "cases": 11
   },
   {
     "epi_week": "2022-01-03",
     "disease": "ILI",
-    "cases": 16757
+    "cases": 5
   },
   {
     "epi_week": "2022-01-03",
     "disease": "MALARIA",
-    "cases": 4503
+    "cases": 1
   },
   {
     "epi_week": "2022-01-10",
     "disease": "DENGUE",
-    "cases": 42718
+    "cases": 16
   },
   {
     "epi_week": "2022-01-10",
     "disease": "DIARRHOEA",
-    "cases": 25009
+    "cases": 4
   },
   {
     "epi_week": "2022-01-10",
     "disease": "ILI",
-    "cases": 17106
+    "cases": 5
   },
   {
     "epi_week": "2022-01-10",
     "disease": "MALARIA",
-    "cases": 4306
+    "cases": 4
   },
   {
     "epi_week": "2022-01-17",
     "disease": "DENGUE",
-    "cases": 42463
+    "cases": 12
   },
   {
     "epi_week": "2022-01-17",
     "disease": "DIARRHOEA",
-    "cases": 24839
+    "cases": 15
   },
   {
     "epi_week": "2022-01-17",
     "disease": "ILI",
-    "cases": 16699
-  },
-  {
-    "epi_week": "2022-01-17",
-    "disease": "MALARIA",
-    "cases": 4325
+    "cases": 7
   },
   {
     "epi_week": "2022-01-24",
     "disease": "DENGUE",
-    "cases": 42781
+    "cases": 15
   },
   {
     "epi_week": "2022-01-24",
     "disease": "DIARRHOEA",
-    "cases": 24737
+    "cases": 15
   },
   {
     "epi_week": "2022-01-24",
     "disease": "ILI",
-    "cases": 16892
+    "cases": 8
   },
   {
     "epi_week": "2022-01-24",
     "disease": "MALARIA",
-    "cases": 4455
+    "cases": 2
   },
   {
     "epi_week": "2022-01-31",
     "disease": "DENGUE",
-    "cases": 42460
+    "cases": 27
   },
   {
     "epi_week": "2022-01-31",
     "disease": "DIARRHOEA",
-    "cases": 24667
+    "cases": 10
   },
   {
     "epi_week": "2022-01-31",
     "disease": "ILI",
-    "cases": 16781
-  },
-  {
-    "epi_week": "2022-01-31",
-    "disease": "MALARIA",
-    "cases": 4453
+    "cases": 9
   },
   {
     "epi_week": "2022-02-07",
     "disease": "DENGUE",
-    "cases": 43004
+    "cases": 20
   },
   {
     "epi_week": "2022-02-07",
     "disease": "DIARRHOEA",
-    "cases": 24830
+    "cases": 6
   },
   {
     "epi_week": "2022-02-07",
     "disease": "ILI",
-    "cases": 17055
+    "cases": 10
   },
   {
     "epi_week": "2022-02-07",
     "disease": "MALARIA",
-    "cases": 4388
+    "cases": 2
   },
   {
     "epi_week": "2022-02-14",
     "disease": "DENGUE",
-    "cases": 42731
+    "cases": 21
   },
   {
     "epi_week": "2022-02-14",
     "disease": "DIARRHOEA",
-    "cases": 24906
+    "cases": 8
   },
   {
     "epi_week": "2022-02-14",
     "disease": "ILI",
-    "cases": 17100
-  },
-  {
-    "epi_week": "2022-02-14",
-    "disease": "MALARIA",
-    "cases": 4368
+    "cases": 6
   },
   {
     "epi_week": "2022-02-21",
     "disease": "DENGUE",
-    "cases": 43125
+    "cases": 23
   },
   {
     "epi_week": "2022-02-21",
     "disease": "DIARRHOEA",
-    "cases": 24790
+    "cases": 6
   },
   {
     "epi_week": "2022-02-21",
     "disease": "ILI",
-    "cases": 16908
+    "cases": 7
   },
   {
     "epi_week": "2022-02-21",
     "disease": "MALARIA",
-    "cases": 4355
+    "cases": 4
   },
   {
     "epi_week": "2022-02-28",
     "disease": "DENGUE",
-    "cases": 42415
+    "cases": 17
   },
   {
     "epi_week": "2022-02-28",
     "disease": "DIARRHOEA",
-    "cases": 25069
+    "cases": 9
   },
   {
     "epi_week": "2022-02-28",
     "disease": "ILI",
-    "cases": 17059
+    "cases": 11
   },
   {
     "epi_week": "2022-02-28",
     "disease": "MALARIA",
-    "cases": 4493
+    "cases": 1
   },
   {
     "epi_week": "2022-03-07",
     "disease": "DENGUE",
-    "cases": 42580
+    "cases": 12
   },
   {
     "epi_week": "2022-03-07",
     "disease": "DIARRHOEA",
-    "cases": 24619
+    "cases": 15
   },
   {
     "epi_week": "2022-03-07",
     "disease": "ILI",
-    "cases": 16912
+    "cases": 6
   },
   {
     "epi_week": "2022-03-07",
     "disease": "MALARIA",
-    "cases": 4512
+    "cases": 2
   },
   {
     "epi_week": "2022-03-14",
     "disease": "DENGUE",
-    "cases": 42613
+    "cases": 14
   },
   {
     "epi_week": "2022-03-14",
     "disease": "DIARRHOEA",
-    "cases": 24928
+    "cases": 14
   },
   {
     "epi_week": "2022-03-14",
     "disease": "ILI",
-    "cases": 16716
+    "cases": 8
   },
   {
     "epi_week": "2022-03-14",
     "disease": "MALARIA",
-    "cases": 4449
+    "cases": 1
   },
   {
     "epi_week": "2022-03-21",
     "disease": "DENGUE",
-    "cases": 42587
+    "cases": 18
   },
   {
     "epi_week": "2022-03-21",
     "disease": "DIARRHOEA",
-    "cases": 24761
+    "cases": 14
   },
   {
     "epi_week": "2022-03-21",
     "disease": "ILI",
-    "cases": 16642
+    "cases": 10
   },
   {
     "epi_week": "2022-03-21",
     "disease": "MALARIA",
-    "cases": 4605
+    "cases": 8
   },
   {
     "epi_week": "2022-03-28",
     "disease": "DENGUE",
-    "cases": 42611
+    "cases": 13
   },
   {
     "epi_week": "2022-03-28",
     "disease": "DIARRHOEA",
-    "cases": 24673
+    "cases": 7
   },
   {
     "epi_week": "2022-03-28",
     "disease": "ILI",
-    "cases": 16847
+    "cases": 7
   },
   {
     "epi_week": "2022-03-28",
     "disease": "MALARIA",
-    "cases": 4347
+    "cases": 1
   },
   {
     "epi_week": "2022-04-04",
     "disease": "DENGUE",
-    "cases": 42808
+    "cases": 14
   },
   {
     "epi_week": "2022-04-04",
     "disease": "DIARRHOEA",
-    "cases": 24979
+    "cases": 10
   },
   {
     "epi_week": "2022-04-04",
     "disease": "ILI",
-    "cases": 16535
-  },
-  {
-    "epi_week": "2022-04-04",
-    "disease": "MALARIA",
-    "cases": 4521
+    "cases": 5
   },
   {
     "epi_week": "2022-04-11",
     "disease": "DENGUE",
-    "cases": 42430
+    "cases": 14
   },
   {
     "epi_week": "2022-04-11",
     "disease": "DIARRHOEA",
-    "cases": 24385
+    "cases": 11
   },
   {
     "epi_week": "2022-04-11",
     "disease": "ILI",
-    "cases": 17016
-  },
-  {
-    "epi_week": "2022-04-11",
-    "disease": "MALARIA",
-    "cases": 4461
+    "cases": 6
   },
   {
     "epi_week": "2022-04-18",
     "disease": "DENGUE",
-    "cases": 42391
+    "cases": 18
   },
   {
     "epi_week": "2022-04-18",
     "disease": "DIARRHOEA",
-    "cases": 24620
+    "cases": 9
   },
   {
     "epi_week": "2022-04-18",
     "disease": "ILI",
-    "cases": 16807
+    "cases": 6
   },
   {
     "epi_week": "2022-04-18",
     "disease": "MALARIA",
-    "cases": 4440
+    "cases": 2
   },
   {
     "epi_week": "2022-04-25",
     "disease": "DENGUE",
-    "cases": 42431
+    "cases": 17
   },
   {
     "epi_week": "2022-04-25",
     "disease": "DIARRHOEA",
-    "cases": 24659
+    "cases": 13
   },
   {
     "epi_week": "2022-04-25",
     "disease": "ILI",
-    "cases": 16674
-  },
-  {
-    "epi_week": "2022-04-25",
-    "disease": "MALARIA",
-    "cases": 4323
+    "cases": 4
   },
   {
     "epi_week": "2022-05-02",
     "disease": "DENGUE",
-    "cases": 42612
+    "cases": 16
   },
   {
     "epi_week": "2022-05-02",
     "disease": "DIARRHOEA",
-    "cases": 25067
+    "cases": 15
   },
   {
     "epi_week": "2022-05-02",
     "disease": "ILI",
-    "cases": 16752
+    "cases": 6
   },
   {
     "epi_week": "2022-05-02",
     "disease": "MALARIA",
-    "cases": 4418
+    "cases": 2
   },
   {
     "epi_week": "2022-05-09",
     "disease": "DENGUE",
-    "cases": 42705
+    "cases": 19
   },
   {
     "epi_week": "2022-05-09",
     "disease": "DIARRHOEA",
-    "cases": 24868
+    "cases": 11
   },
   {
     "epi_week": "2022-05-09",
     "disease": "ILI",
-    "cases": 16805
-  },
-  {
-    "epi_week": "2022-05-09",
-    "disease": "MALARIA",
-    "cases": 4556
+    "cases": 5
   },
   {
     "epi_week": "2022-05-16",
     "disease": "DENGUE",
-    "cases": 42591
+    "cases": 18
   },
   {
     "epi_week": "2022-05-16",
     "disease": "DIARRHOEA",
-    "cases": 24576
+    "cases": 6
   },
   {
     "epi_week": "2022-05-16",
     "disease": "ILI",
-    "cases": 16697
+    "cases": 8
   },
   {
     "epi_week": "2022-05-16",
     "disease": "MALARIA",
-    "cases": 4474
+    "cases": 3
   },
   {
     "epi_week": "2022-05-23",
     "disease": "DENGUE",
-    "cases": 42411
+    "cases": 22
   },
   {
     "epi_week": "2022-05-23",
     "disease": "DIARRHOEA",
-    "cases": 25019
+    "cases": 9
   },
   {
     "epi_week": "2022-05-23",
     "disease": "ILI",
-    "cases": 16779
+    "cases": 6
   },
   {
     "epi_week": "2022-05-23",
     "disease": "MALARIA",
-    "cases": 4428
+    "cases": 4
   },
   {
     "epi_week": "2022-05-30",
     "disease": "DENGUE",
-    "cases": 42115
+    "cases": 18
   },
   {
     "epi_week": "2022-05-30",
     "disease": "DIARRHOEA",
-    "cases": 24591
+    "cases": 12
   },
   {
     "epi_week": "2022-05-30",
     "disease": "ILI",
-    "cases": 17128
+    "cases": 11
   },
   {
     "epi_week": "2022-05-30",
     "disease": "MALARIA",
-    "cases": 4369
+    "cases": 3
   },
   {
     "epi_week": "2022-06-06",
     "disease": "DENGUE",
-    "cases": 42032
+    "cases": 12
   },
   {
     "epi_week": "2022-06-06",
     "disease": "DIARRHOEA",
-    "cases": 24991
+    "cases": 12
   },
   {
     "epi_week": "2022-06-06",
     "disease": "ILI",
-    "cases": 16889
+    "cases": 9
   },
   {
     "epi_week": "2022-06-06",
     "disease": "MALARIA",
-    "cases": 4488
+    "cases": 5
   },
   {
     "epi_week": "2022-06-13",
     "disease": "DENGUE",
-    "cases": 42705
+    "cases": 20
   },
   {
     "epi_week": "2022-06-13",
     "disease": "DIARRHOEA",
-    "cases": 24987
+    "cases": 9
   },
   {
     "epi_week": "2022-06-13",
     "disease": "ILI",
-    "cases": 16786
-  },
-  {
-    "epi_week": "2022-06-13",
-    "disease": "MALARIA",
-    "cases": 4352
+    "cases": 5
   },
   {
     "epi_week": "2022-06-20",
     "disease": "DENGUE",
-    "cases": 42230
+    "cases": 14
   },
   {
     "epi_week": "2022-06-20",
     "disease": "DIARRHOEA",
-    "cases": 24627
+    "cases": 8
   },
   {
     "epi_week": "2022-06-20",
     "disease": "ILI",
-    "cases": 16816
+    "cases": 11
   },
   {
     "epi_week": "2022-06-20",
     "disease": "MALARIA",
-    "cases": 4474
+    "cases": 1
   },
   {
     "epi_week": "2022-06-27",
     "disease": "DENGUE",
-    "cases": 42169
+    "cases": 16
   },
   {
     "epi_week": "2022-06-27",
     "disease": "DIARRHOEA",
-    "cases": 24538
+    "cases": 10
   },
   {
     "epi_week": "2022-06-27",
     "disease": "ILI",
-    "cases": 16644
+    "cases": 8
   },
   {
     "epi_week": "2022-06-27",
     "disease": "MALARIA",
-    "cases": 4445
+    "cases": 3
   },
   {
     "epi_week": "2022-07-04",
     "disease": "DENGUE",
-    "cases": 42746
+    "cases": 12
   },
   {
     "epi_week": "2022-07-04",
     "disease": "DIARRHOEA",
-    "cases": 24736
+    "cases": 18
   },
   {
     "epi_week": "2022-07-04",
     "disease": "ILI",
-    "cases": 16872
+    "cases": 9
   },
   {
     "epi_week": "2022-07-04",
     "disease": "MALARIA",
-    "cases": 4390
+    "cases": 6
   },
   {
     "epi_week": "2022-07-11",
     "disease": "DENGUE",
-    "cases": 42455
+    "cases": 16
   },
   {
     "epi_week": "2022-07-11",
     "disease": "DIARRHOEA",
-    "cases": 24848
+    "cases": 16
   },
   {
     "epi_week": "2022-07-11",
     "disease": "ILI",
-    "cases": 16759
+    "cases": 5
   },
   {
     "epi_week": "2022-07-11",
     "disease": "MALARIA",
-    "cases": 4377
+    "cases": 2
   },
   {
     "epi_week": "2022-07-18",
     "disease": "DENGUE",
-    "cases": 42460
+    "cases": 13
   },
   {
     "epi_week": "2022-07-18",
     "disease": "DIARRHOEA",
-    "cases": 24680
+    "cases": 4
   },
   {
     "epi_week": "2022-07-18",
     "disease": "ILI",
-    "cases": 16899
+    "cases": 3
   },
   {
     "epi_week": "2022-07-18",
     "disease": "MALARIA",
-    "cases": 4419
+    "cases": 2
   },
   {
     "epi_week": "2022-07-25",
     "disease": "DENGUE",
-    "cases": 42426
+    "cases": 24
   },
   {
     "epi_week": "2022-07-25",
     "disease": "DIARRHOEA",
-    "cases": 24557
+    "cases": 7
   },
   {
     "epi_week": "2022-07-25",
     "disease": "ILI",
-    "cases": 16595
-  },
-  {
-    "epi_week": "2022-07-25",
-    "disease": "MALARIA",
-    "cases": 4436
+    "cases": 3
   },
   {
     "epi_week": "2022-08-01",
     "disease": "DENGUE",
-    "cases": 42552
+    "cases": 16
   },
   {
     "epi_week": "2022-08-01",
     "disease": "DIARRHOEA",
-    "cases": 24877
+    "cases": 6
   },
   {
     "epi_week": "2022-08-01",
     "disease": "ILI",
-    "cases": 16698
+    "cases": 3
   },
   {
     "epi_week": "2022-08-01",
     "disease": "MALARIA",
-    "cases": 4374
+    "cases": 3
   },
   {
     "epi_week": "2022-08-08",
     "disease": "DENGUE",
-    "cases": 42944
+    "cases": 20
   },
   {
     "epi_week": "2022-08-08",
     "disease": "DIARRHOEA",
-    "cases": 24755
+    "cases": 8
   },
   {
     "epi_week": "2022-08-08",
     "disease": "ILI",
-    "cases": 16738
+    "cases": 3
   },
   {
     "epi_week": "2022-08-08",
     "disease": "MALARIA",
-    "cases": 4401
+    "cases": 1
   },
   {
     "epi_week": "2022-08-15",
     "disease": "DENGUE",
-    "cases": 42690
+    "cases": 17
   },
   {
     "epi_week": "2022-08-15",
     "disease": "DIARRHOEA",
-    "cases": 24925
+    "cases": 13
   },
   {
     "epi_week": "2022-08-15",
     "disease": "ILI",
-    "cases": 16813
-  },
-  {
-    "epi_week": "2022-08-15",
-    "disease": "MALARIA",
-    "cases": 4572
+    "cases": 8
   },
   {
     "epi_week": "2022-08-22",
     "disease": "DENGUE",
-    "cases": 42292
+    "cases": 19
   },
   {
     "epi_week": "2022-08-22",
     "disease": "DIARRHOEA",
-    "cases": 24607
+    "cases": 10
   },
   {
     "epi_week": "2022-08-22",
     "disease": "ILI",
-    "cases": 16798
+    "cases": 5
   },
   {
     "epi_week": "2022-08-22",
     "disease": "MALARIA",
-    "cases": 4436
+    "cases": 3
   },
   {
     "epi_week": "2022-08-29",
     "disease": "DENGUE",
-    "cases": 42492
+    "cases": 24
   },
   {
     "epi_week": "2022-08-29",
     "disease": "DIARRHOEA",
-    "cases": 24838
+    "cases": 11
   },
   {
     "epi_week": "2022-08-29",
     "disease": "ILI",
-    "cases": 16859
+    "cases": 9
   },
   {
     "epi_week": "2022-08-29",
     "disease": "MALARIA",
-    "cases": 4442
+    "cases": 1
   },
   {
     "epi_week": "2022-09-05",
     "disease": "DENGUE",
-    "cases": 42431
+    "cases": 21
   },
   {
     "epi_week": "2022-09-05",
     "disease": "DIARRHOEA",
-    "cases": 24550
+    "cases": 13
   },
   {
     "epi_week": "2022-09-05",
     "disease": "ILI",
-    "cases": 16814
-  },
-  {
-    "epi_week": "2022-09-05",
-    "disease": "MALARIA",
-    "cases": 4488
+    "cases": 5
   },
   {
     "epi_week": "2022-09-12",
     "disease": "DENGUE",
-    "cases": 42472
+    "cases": 21
   },
   {
     "epi_week": "2022-09-12",
     "disease": "DIARRHOEA",
-    "cases": 25042
+    "cases": 11
   },
   {
     "epi_week": "2022-09-12",
     "disease": "ILI",
-    "cases": 16770
+    "cases": 5
   },
   {
     "epi_week": "2022-09-12",
     "disease": "MALARIA",
-    "cases": 4514
+    "cases": 1
   },
   {
     "epi_week": "2022-09-19",
     "disease": "DENGUE",
-    "cases": 42346
+    "cases": 18
   },
   {
     "epi_week": "2022-09-19",
     "disease": "DIARRHOEA",
-    "cases": 24814
+    "cases": 14
   },
   {
     "epi_week": "2022-09-19",
     "disease": "ILI",
-    "cases": 16641
+    "cases": 6
   },
   {
     "epi_week": "2022-09-19",
     "disease": "MALARIA",
-    "cases": 4364
+    "cases": 3
   },
   {
     "epi_week": "2022-09-26",
     "disease": "DENGUE",
-    "cases": 42344
+    "cases": 21
   },
   {
     "epi_week": "2022-09-26",
     "disease": "DIARRHOEA",
-    "cases": 24713
+    "cases": 9
   },
   {
     "epi_week": "2022-09-26",
     "disease": "ILI",
-    "cases": 16767
+    "cases": 7
   },
   {
     "epi_week": "2022-09-26",
     "disease": "MALARIA",
-    "cases": 4423
+    "cases": 2
   },
   {
     "epi_week": "2022-10-03",
     "disease": "DENGUE",
-    "cases": 42344
+    "cases": 14
   },
   {
     "epi_week": "2022-10-03",
     "disease": "DIARRHOEA",
-    "cases": 24679
+    "cases": 8
   },
   {
     "epi_week": "2022-10-03",
     "disease": "ILI",
-    "cases": 17064
-  },
-  {
-    "epi_week": "2022-10-03",
-    "disease": "MALARIA",
-    "cases": 4424
+    "cases": 6
   },
   {
     "epi_week": "2022-10-10",
     "disease": "DENGUE",
-    "cases": 42482
+    "cases": 24
   },
   {
     "epi_week": "2022-10-10",
     "disease": "DIARRHOEA",
-    "cases": 24583
+    "cases": 14
   },
   {
     "epi_week": "2022-10-10",
     "disease": "ILI",
-    "cases": 16704
+    "cases": 6
   },
   {
     "epi_week": "2022-10-10",
     "disease": "MALARIA",
-    "cases": 4350
+    "cases": 3
   },
   {
     "epi_week": "2022-10-17",
     "disease": "DENGUE",
-    "cases": 42155
+    "cases": 23
   },
   {
     "epi_week": "2022-10-17",
     "disease": "DIARRHOEA",
-    "cases": 24771
+    "cases": 9
   },
   {
     "epi_week": "2022-10-17",
     "disease": "ILI",
-    "cases": 16727
-  },
-  {
-    "epi_week": "2022-10-17",
-    "disease": "MALARIA",
-    "cases": 4394
+    "cases": 6
   },
   {
     "epi_week": "2022-10-24",
     "disease": "DENGUE",
-    "cases": 42658
+    "cases": 16
   },
   {
     "epi_week": "2022-10-24",
     "disease": "DIARRHOEA",
-    "cases": 25120
+    "cases": 11
   },
   {
     "epi_week": "2022-10-24",
     "disease": "ILI",
-    "cases": 16505
-  },
-  {
-    "epi_week": "2022-10-24",
-    "disease": "MALARIA",
-    "cases": 4372
+    "cases": 5
   },
   {
     "epi_week": "2022-10-31",
     "disease": "DENGUE",
-    "cases": 42285
+    "cases": 9
   },
   {
     "epi_week": "2022-10-31",
     "disease": "DIARRHOEA",
-    "cases": 24665
+    "cases": 11
   },
   {
     "epi_week": "2022-10-31",
     "disease": "ILI",
-    "cases": 16617
-  },
-  {
-    "epi_week": "2022-10-31",
-    "disease": "MALARIA",
-    "cases": 4379
+    "cases": 12
   },
   {
     "epi_week": "2022-11-07",
     "disease": "DENGUE",
-    "cases": 42201
+    "cases": 18
   },
   {
     "epi_week": "2022-11-07",
     "disease": "DIARRHOEA",
-    "cases": 24765
+    "cases": 7
   },
   {
     "epi_week": "2022-11-07",
     "disease": "ILI",
-    "cases": 16772
+    "cases": 5
   },
   {
     "epi_week": "2022-11-07",
     "disease": "MALARIA",
-    "cases": 4420
+    "cases": 1
   },
   {
     "epi_week": "2022-11-14",
     "disease": "DENGUE",
-    "cases": 42490
+    "cases": 15
   },
   {
     "epi_week": "2022-11-14",
     "disease": "DIARRHOEA",
-    "cases": 24989
+    "cases": 22
   },
   {
     "epi_week": "2022-11-14",
     "disease": "ILI",
-    "cases": 17013
+    "cases": 5
   },
   {
     "epi_week": "2022-11-14",
     "disease": "MALARIA",
-    "cases": 4376
+    "cases": 2
   },
   {
     "epi_week": "2022-11-21",
     "disease": "DENGUE",
-    "cases": 42312
+    "cases": 9
   },
   {
     "epi_week": "2022-11-21",
     "disease": "DIARRHOEA",
-    "cases": 24577
+    "cases": 9
   },
   {
     "epi_week": "2022-11-21",
     "disease": "ILI",
-    "cases": 16756
+    "cases": 4
   },
   {
     "epi_week": "2022-11-21",
     "disease": "MALARIA",
-    "cases": 4454
+    "cases": 2
   },
   {
     "epi_week": "2022-11-28",
     "disease": "DENGUE",
-    "cases": 42569
+    "cases": 18
   },
   {
     "epi_week": "2022-11-28",
     "disease": "DIARRHOEA",
-    "cases": 24857
+    "cases": 11
   },
   {
     "epi_week": "2022-11-28",
     "disease": "ILI",
-    "cases": 16784
-  },
-  {
-    "epi_week": "2022-11-28",
-    "disease": "MALARIA",
-    "cases": 4558
+    "cases": 6
   },
   {
     "epi_week": "2022-12-05",
     "disease": "DENGUE",
-    "cases": 42058
+    "cases": 11
   },
   {
     "epi_week": "2022-12-05",
     "disease": "DIARRHOEA",
-    "cases": 24915
+    "cases": 7
   },
   {
     "epi_week": "2022-12-05",
     "disease": "ILI",
-    "cases": 16756
+    "cases": 8
   },
   {
     "epi_week": "2022-12-05",
     "disease": "MALARIA",
-    "cases": 4455
+    "cases": 3
   },
   {
     "epi_week": "2022-12-12",
     "disease": "DENGUE",
-    "cases": 42289
+    "cases": 12
   },
   {
     "epi_week": "2022-12-12",
     "disease": "DIARRHOEA",
-    "cases": 24669
+    "cases": 4
   },
   {
     "epi_week": "2022-12-12",
     "disease": "ILI",
-    "cases": 16713
+    "cases": 10
   },
   {
     "epi_week": "2022-12-12",
     "disease": "MALARIA",
-    "cases": 4406
+    "cases": 1
   },
   {
     "epi_week": "2022-12-19",
     "disease": "DENGUE",
-    "cases": 42354
+    "cases": 16
   },
   {
     "epi_week": "2022-12-19",
     "disease": "DIARRHOEA",
-    "cases": 24833
+    "cases": 7
   },
   {
     "epi_week": "2022-12-19",
     "disease": "ILI",
-    "cases": 16682
+    "cases": 6
   },
   {
     "epi_week": "2022-12-19",
     "disease": "MALARIA",
-    "cases": 4410
+    "cases": 2
   },
   {
     "epi_week": "2022-12-26",
     "disease": "DENGUE",
-    "cases": 42450
+    "cases": 15
   },
   {
     "epi_week": "2022-12-26",
     "disease": "DIARRHOEA",
-    "cases": 24533
+    "cases": 8
   },
   {
     "epi_week": "2022-12-26",
     "disease": "ILI",
-    "cases": 16831
+    "cases": 6
   },
   {
     "epi_week": "2022-12-26",
     "disease": "MALARIA",
-    "cases": 4343
+    "cases": 2
   },
   {
     "epi_week": "2023-01-02",
     "disease": "DENGUE",
-    "cases": 42692
+    "cases": 10
   },
   {
     "epi_week": "2023-01-02",
     "disease": "DIARRHOEA",
-    "cases": 24793
+    "cases": 9
   },
   {
     "epi_week": "2023-01-02",
     "disease": "ILI",
-    "cases": 16696
+    "cases": 7
   },
   {
     "epi_week": "2023-01-02",
     "disease": "MALARIA",
-    "cases": 4496
+    "cases": 2
   },
   {
     "epi_week": "2023-01-09",
     "disease": "DENGUE",
-    "cases": 42417
+    "cases": 14
   },
   {
     "epi_week": "2023-01-09",
     "disease": "DIARRHOEA",
-    "cases": 24711
+    "cases": 7
   },
   {
     "epi_week": "2023-01-09",
     "disease": "ILI",
-    "cases": 16838
+    "cases": 7
   },
   {
     "epi_week": "2023-01-09",
     "disease": "MALARIA",
-    "cases": 4436
+    "cases": 3
   },
   {
     "epi_week": "2023-01-16",
     "disease": "DENGUE",
-    "cases": 42281
+    "cases": 17
   },
   {
     "epi_week": "2023-01-16",
     "disease": "DIARRHOEA",
-    "cases": 24990
+    "cases": 9
   },
   {
     "epi_week": "2023-01-16",
     "disease": "ILI",
-    "cases": 16655
+    "cases": 7
   },
   {
     "epi_week": "2023-01-16",
     "disease": "MALARIA",
-    "cases": 4485
+    "cases": 1
   },
   {
     "epi_week": "2023-01-23",
     "disease": "DENGUE",
-    "cases": 42497
+    "cases": 15
   },
   {
     "epi_week": "2023-01-23",
     "disease": "DIARRHOEA",
-    "cases": 24896
+    "cases": 8
   },
   {
     "epi_week": "2023-01-23",
     "disease": "ILI",
-    "cases": 17009
+    "cases": 6
   },
   {
     "epi_week": "2023-01-23",
     "disease": "MALARIA",
-    "cases": 4384
+    "cases": 1
   },
   {
     "epi_week": "2023-01-30",
     "disease": "DENGUE",
-    "cases": 42404
+    "cases": 17
   },
   {
     "epi_week": "2023-01-30",
     "disease": "DIARRHOEA",
-    "cases": 24691
+    "cases": 11
   },
   {
     "epi_week": "2023-01-30",
     "disease": "ILI",
-    "cases": 16650
+    "cases": 5
   },
   {
     "epi_week": "2023-01-30",
     "disease": "MALARIA",
-    "cases": 4544
+    "cases": 4
   },
   {
     "epi_week": "2023-02-06",
     "disease": "DENGUE",
-    "cases": 41961
+    "cases": 12
   },
   {
     "epi_week": "2023-02-06",
     "disease": "DIARRHOEA",
-    "cases": 24786
+    "cases": 8
   },
   {
     "epi_week": "2023-02-06",
     "disease": "ILI",
-    "cases": 16617
+    "cases": 3
   },
   {
     "epi_week": "2023-02-06",
     "disease": "MALARIA",
-    "cases": 4298
+    "cases": 3
   },
   {
     "epi_week": "2023-02-13",
     "disease": "DENGUE",
-    "cases": 42406
+    "cases": 13
   },
   {
     "epi_week": "2023-02-13",
     "disease": "DIARRHOEA",
-    "cases": 24624
+    "cases": 9
   },
   {
     "epi_week": "2023-02-13",
     "disease": "ILI",
-    "cases": 16800
+    "cases": 8
   },
   {
     "epi_week": "2023-02-13",
     "disease": "MALARIA",
-    "cases": 4449
+    "cases": 1
   },
   {
     "epi_week": "2023-02-20",
     "disease": "DENGUE",
-    "cases": 41726
+    "cases": 13
   },
   {
     "epi_week": "2023-02-20",
     "disease": "DIARRHOEA",
-    "cases": 24519
+    "cases": 10
   },
   {
     "epi_week": "2023-02-20",
     "disease": "ILI",
-    "cases": 16969
+    "cases": 13
   },
   {
     "epi_week": "2023-02-20",
     "disease": "MALARIA",
-    "cases": 4381
+    "cases": 3
   },
   {
     "epi_week": "2023-02-27",
     "disease": "DENGUE",
-    "cases": 42379
+    "cases": 18
   },
   {
     "epi_week": "2023-02-27",
     "disease": "DIARRHOEA",
-    "cases": 24636
+    "cases": 10
   },
   {
     "epi_week": "2023-02-27",
     "disease": "ILI",
-    "cases": 16517
+    "cases": 7
   },
   {
     "epi_week": "2023-02-27",
     "disease": "MALARIA",
-    "cases": 4354
+    "cases": 1
   },
   {
     "epi_week": "2023-03-06",
     "disease": "DENGUE",
-    "cases": 42031
+    "cases": 20
   },
   {
     "epi_week": "2023-03-06",
     "disease": "DIARRHOEA",
-    "cases": 24621
+    "cases": 12
   },
   {
     "epi_week": "2023-03-06",
     "disease": "ILI",
-    "cases": 16603
+    "cases": 4
   },
   {
     "epi_week": "2023-03-06",
     "disease": "MALARIA",
-    "cases": 4480
+    "cases": 1
   },
   {
     "epi_week": "2023-03-13",
     "disease": "DENGUE",
-    "cases": 42043
+    "cases": 14
   },
   {
     "epi_week": "2023-03-13",
     "disease": "DIARRHOEA",
-    "cases": 24650
+    "cases": 4
   },
   {
     "epi_week": "2023-03-13",
     "disease": "ILI",
-    "cases": 16865
+    "cases": 8
   },
   {
     "epi_week": "2023-03-13",
     "disease": "MALARIA",
-    "cases": 4401
+    "cases": 2
   },
   {
     "epi_week": "2023-03-20",
     "disease": "DENGUE",
-    "cases": 42242
+    "cases": 12
   },
   {
     "epi_week": "2023-03-20",
     "disease": "DIARRHOEA",
-    "cases": 24649
+    "cases": 11
   },
   {
     "epi_week": "2023-03-20",
     "disease": "ILI",
-    "cases": 16868
+    "cases": 5
   },
   {
     "epi_week": "2023-03-20",
     "disease": "MALARIA",
-    "cases": 4265
+    "cases": 2
   },
   {
     "epi_week": "2023-03-27",
     "disease": "DENGUE",
-    "cases": 42128
+    "cases": 19
   },
   {
     "epi_week": "2023-03-27",
     "disease": "DIARRHOEA",
-    "cases": 24894
+    "cases": 9
   },
   {
     "epi_week": "2023-03-27",
     "disease": "ILI",
-    "cases": 16786
+    "cases": 5
   },
   {
     "epi_week": "2023-03-27",
     "disease": "MALARIA",
-    "cases": 4368
+    "cases": 2
   },
   {
     "epi_week": "2023-04-03",
     "disease": "DENGUE",
-    "cases": 41799
+    "cases": 11
   },
   {
     "epi_week": "2023-04-03",
     "disease": "DIARRHOEA",
-    "cases": 24660
+    "cases": 10
   },
   {
     "epi_week": "2023-04-03",
     "disease": "ILI",
-    "cases": 16487
+    "cases": 5
   },
   {
     "epi_week": "2023-04-03",
     "disease": "MALARIA",
-    "cases": 4347
+    "cases": 3
   },
   {
     "epi_week": "2023-04-10",
     "disease": "DENGUE",
-    "cases": 42438
+    "cases": 20
   },
   {
     "epi_week": "2023-04-10",
     "disease": "DIARRHOEA",
-    "cases": 24526
+    "cases": 10
   },
   {
     "epi_week": "2023-04-10",
     "disease": "ILI",
-    "cases": 16809
+    "cases": 10
   },
   {
     "epi_week": "2023-04-10",
     "disease": "MALARIA",
-    "cases": 4380
+    "cases": 1
   },
   {
     "epi_week": "2023-04-17",
     "disease": "DENGUE",
-    "cases": 42071
+    "cases": 12
   },
   {
     "epi_week": "2023-04-17",
     "disease": "DIARRHOEA",
-    "cases": 24524
+    "cases": 9
   },
   {
     "epi_week": "2023-04-17",
     "disease": "ILI",
-    "cases": 16724
+    "cases": 8
   },
   {
     "epi_week": "2023-04-17",
     "disease": "MALARIA",
-    "cases": 4266
+    "cases": 2
   },
   {
     "epi_week": "2023-04-24",
     "disease": "DENGUE",
-    "cases": 42348
+    "cases": 14
   },
   {
     "epi_week": "2023-04-24",
     "disease": "DIARRHOEA",
-    "cases": 24727
+    "cases": 10
   },
   {
     "epi_week": "2023-04-24",
     "disease": "ILI",
-    "cases": 16601
-  },
-  {
-    "epi_week": "2023-04-24",
-    "disease": "MALARIA",
-    "cases": 4355
+    "cases": 6
   },
   {
     "epi_week": "2023-05-01",
     "disease": "DENGUE",
-    "cases": 42570
+    "cases": 24
   },
   {
     "epi_week": "2023-05-01",
     "disease": "DIARRHOEA",
-    "cases": 24685
+    "cases": 7
   },
   {
     "epi_week": "2023-05-01",
     "disease": "ILI",
-    "cases": 16721
+    "cases": 9
   },
   {
     "epi_week": "2023-05-01",
     "disease": "MALARIA",
-    "cases": 4446
+    "cases": 3
   },
   {
     "epi_week": "2023-05-08",
     "disease": "DENGUE",
-    "cases": 42511
+    "cases": 11
   },
   {
     "epi_week": "2023-05-08",
     "disease": "DIARRHOEA",
-    "cases": 24752
+    "cases": 10
   },
   {
     "epi_week": "2023-05-08",
     "disease": "ILI",
-    "cases": 16521
+    "cases": 9
   },
   {
     "epi_week": "2023-05-08",
     "disease": "MALARIA",
-    "cases": 4406
+    "cases": 4
   },
   {
     "epi_week": "2023-05-15",
     "disease": "DENGUE",
-    "cases": 41982
+    "cases": 17
   },
   {
     "epi_week": "2023-05-15",
     "disease": "DIARRHOEA",
-    "cases": 24620
+    "cases": 10
   },
   {
     "epi_week": "2023-05-15",
     "disease": "ILI",
-    "cases": 16372
+    "cases": 8
   },
   {
     "epi_week": "2023-05-15",
     "disease": "MALARIA",
-    "cases": 4446
+    "cases": 4
   },
   {
     "epi_week": "2023-05-22",
     "disease": "DENGUE",
-    "cases": 42109
+    "cases": 16
   },
   {
     "epi_week": "2023-05-22",
     "disease": "DIARRHOEA",
-    "cases": 24761
+    "cases": 9
   },
   {
     "epi_week": "2023-05-22",
     "disease": "ILI",
-    "cases": 16946
+    "cases": 14
   },
   {
     "epi_week": "2023-05-22",
     "disease": "MALARIA",
-    "cases": 4347
+    "cases": 1
   },
   {
     "epi_week": "2023-05-29",
     "disease": "DENGUE",
-    "cases": 42302
+    "cases": 18
   },
   {
     "epi_week": "2023-05-29",
     "disease": "DIARRHOEA",
-    "cases": 24584
+    "cases": 6
   },
   {
     "epi_week": "2023-05-29",
     "disease": "ILI",
-    "cases": 16585
+    "cases": 7
   },
   {
     "epi_week": "2023-05-29",
     "disease": "MALARIA",
-    "cases": 4455
+    "cases": 3
   },
   {
     "epi_week": "2023-06-05",
     "disease": "DENGUE",
-    "cases": 41791
+    "cases": 16
   },
   {
     "epi_week": "2023-06-05",
     "disease": "DIARRHOEA",
-    "cases": 24589
+    "cases": 6
   },
   {
     "epi_week": "2023-06-05",
     "disease": "ILI",
-    "cases": 16654
+    "cases": 7
   },
   {
     "epi_week": "2023-06-05",
     "disease": "MALARIA",
-    "cases": 4350
+    "cases": 3
   },
   {
     "epi_week": "2023-06-12",
     "disease": "DENGUE",
-    "cases": 42309
+    "cases": 15
   },
   {
     "epi_week": "2023-06-12",
     "disease": "DIARRHOEA",
-    "cases": 24624
+    "cases": 12
   },
   {
     "epi_week": "2023-06-12",
     "disease": "ILI",
-    "cases": 16786
+    "cases": 8
   },
   {
     "epi_week": "2023-06-12",
     "disease": "MALARIA",
-    "cases": 4297
+    "cases": 3
   },
   {
     "epi_week": "2023-06-19",
     "disease": "DENGUE",
-    "cases": 42235
+    "cases": 17
   },
   {
     "epi_week": "2023-06-19",
     "disease": "DIARRHOEA",
-    "cases": 24438
+    "cases": 8
   },
   {
     "epi_week": "2023-06-19",
     "disease": "ILI",
-    "cases": 16739
+    "cases": 7
   },
   {
     "epi_week": "2023-06-19",
     "disease": "MALARIA",
-    "cases": 4419
+    "cases": 1
   },
   {
     "epi_week": "2023-06-26",
     "disease": "DENGUE",
-    "cases": 42059
+    "cases": 25
   },
   {
     "epi_week": "2023-06-26",
     "disease": "DIARRHOEA",
-    "cases": 24697
+    "cases": 5
   },
   {
     "epi_week": "2023-06-26",
     "disease": "ILI",
-    "cases": 16867
+    "cases": 9
   },
   {
     "epi_week": "2023-06-26",
     "disease": "MALARIA",
-    "cases": 4345
+    "cases": 4
   },
   {
     "epi_week": "2023-07-03",
     "disease": "DENGUE",
-    "cases": 42050
+    "cases": 13
   },
   {
     "epi_week": "2023-07-03",
     "disease": "DIARRHOEA",
-    "cases": 24482
+    "cases": 10
   },
   {
     "epi_week": "2023-07-03",
     "disease": "ILI",
-    "cases": 16525
+    "cases": 7
   },
   {
     "epi_week": "2023-07-03",
     "disease": "MALARIA",
-    "cases": 4404
+    "cases": 4
   },
   {
     "epi_week": "2023-07-10",
     "disease": "DENGUE",
-    "cases": 41964
+    "cases": 10
   },
   {
     "epi_week": "2023-07-10",
     "disease": "DIARRHOEA",
-    "cases": 24512
+    "cases": 6
   },
   {
     "epi_week": "2023-07-10",
     "disease": "ILI",
-    "cases": 16680
+    "cases": 7
   },
   {
     "epi_week": "2023-07-10",
     "disease": "MALARIA",
-    "cases": 4401
+    "cases": 1
   },
   {
     "epi_week": "2023-07-17",
     "disease": "DENGUE",
-    "cases": 41877
+    "cases": 16
   },
   {
     "epi_week": "2023-07-17",
     "disease": "DIARRHOEA",
-    "cases": 24795
+    "cases": 9
   },
   {
     "epi_week": "2023-07-17",
     "disease": "ILI",
-    "cases": 16574
+    "cases": 5
   },
   {
     "epi_week": "2023-07-17",
     "disease": "MALARIA",
-    "cases": 4371
+    "cases": 2
   },
   {
     "epi_week": "2023-07-24",
     "disease": "DENGUE",
-    "cases": 42083
+    "cases": 16
   },
   {
     "epi_week": "2023-07-24",
     "disease": "DIARRHOEA",
-    "cases": 24599
+    "cases": 11
   },
   {
     "epi_week": "2023-07-24",
     "disease": "ILI",
-    "cases": 16644
+    "cases": 7
   },
   {
     "epi_week": "2023-07-24",
     "disease": "MALARIA",
-    "cases": 4440
+    "cases": 2
   },
   {
     "epi_week": "2023-07-31",
     "disease": "DENGUE",
-    "cases": 42286
+    "cases": 15
   },
   {
     "epi_week": "2023-07-31",
     "disease": "DIARRHOEA",
-    "cases": 24637
+    "cases": 8
   },
   {
     "epi_week": "2023-07-31",
     "disease": "ILI",
-    "cases": 16599
-  },
-  {
-    "epi_week": "2023-07-31",
-    "disease": "MALARIA",
-    "cases": 4365
+    "cases": 7
   },
   {
     "epi_week": "2023-08-07",
     "disease": "DENGUE",
-    "cases": 42175
+    "cases": 19
   },
   {
     "epi_week": "2023-08-07",
     "disease": "DIARRHOEA",
-    "cases": 24766
+    "cases": 12
   },
   {
     "epi_week": "2023-08-07",
     "disease": "ILI",
-    "cases": 16687
+    "cases": 5
   },
   {
     "epi_week": "2023-08-07",
     "disease": "MALARIA",
-    "cases": 4368
+    "cases": 5
   },
   {
     "epi_week": "2023-08-14",
     "disease": "DENGUE",
-    "cases": 42225
+    "cases": 13
   },
   {
     "epi_week": "2023-08-14",
     "disease": "DIARRHOEA",
-    "cases": 24697
+    "cases": 10
   },
   {
     "epi_week": "2023-08-14",
     "disease": "ILI",
-    "cases": 16619
+    "cases": 2
   },
   {
     "epi_week": "2023-08-14",
     "disease": "MALARIA",
-    "cases": 4356
+    "cases": 2
   },
   {
     "epi_week": "2023-08-21",
     "disease": "DENGUE",
-    "cases": 42295
+    "cases": 8
   },
   {
     "epi_week": "2023-08-21",
     "disease": "DIARRHOEA",
-    "cases": 24558
+    "cases": 10
   },
   {
     "epi_week": "2023-08-21",
     "disease": "ILI",
-    "cases": 16476
+    "cases": 7
   },
   {
     "epi_week": "2023-08-21",
     "disease": "MALARIA",
-    "cases": 4353
+    "cases": 1
   },
   {
     "epi_week": "2023-08-28",
     "disease": "DENGUE",
-    "cases": 42038
+    "cases": 27
   },
   {
     "epi_week": "2023-08-28",
     "disease": "DIARRHOEA",
-    "cases": 24664
+    "cases": 10
   },
   {
     "epi_week": "2023-08-28",
     "disease": "ILI",
-    "cases": 16708
+    "cases": 11
   },
   {
     "epi_week": "2023-08-28",
     "disease": "MALARIA",
-    "cases": 4430
+    "cases": 1
   },
   {
     "epi_week": "2023-09-04",
     "disease": "DENGUE",
-    "cases": 42134
+    "cases": 28
   },
   {
     "epi_week": "2023-09-04",
     "disease": "DIARRHOEA",
-    "cases": 24629
+    "cases": 7
   },
   {
     "epi_week": "2023-09-04",
     "disease": "ILI",
-    "cases": 16740
+    "cases": 8
   },
   {
     "epi_week": "2023-09-04",
     "disease": "MALARIA",
-    "cases": 4340
+    "cases": 1
   },
   {
     "epi_week": "2023-09-11",
     "disease": "DENGUE",
-    "cases": 42244
+    "cases": 21
   },
   {
     "epi_week": "2023-09-11",
     "disease": "DIARRHOEA",
-    "cases": 24365
+    "cases": 8
   },
   {
     "epi_week": "2023-09-11",
     "disease": "ILI",
-    "cases": 16816
+    "cases": 5
   },
   {
     "epi_week": "2023-09-11",
     "disease": "MALARIA",
-    "cases": 4423
+    "cases": 1
   },
   {
     "epi_week": "2023-09-18",
     "disease": "DENGUE",
-    "cases": 42361
+    "cases": 20
   },
   {
     "epi_week": "2023-09-18",
     "disease": "DIARRHOEA",
-    "cases": 24547
+    "cases": 13
   },
   {
     "epi_week": "2023-09-18",
     "disease": "ILI",
-    "cases": 16807
+    "cases": 10
   },
   {
     "epi_week": "2023-09-18",
     "disease": "MALARIA",
-    "cases": 4316
+    "cases": 1
   },
   {
     "epi_week": "2023-09-25",
     "disease": "DENGUE",
-    "cases": 41761
+    "cases": 16
   },
   {
     "epi_week": "2023-09-25",
     "disease": "DIARRHOEA",
-    "cases": 24579
+    "cases": 9
   },
   {
     "epi_week": "2023-09-25",
     "disease": "ILI",
-    "cases": 16608
+    "cases": 6
   },
   {
     "epi_week": "2023-09-25",
     "disease": "MALARIA",
-    "cases": 4439
+    "cases": 2
   },
   {
     "epi_week": "2023-10-02",
     "disease": "DENGUE",
-    "cases": 42378
+    "cases": 11
   },
   {
     "epi_week": "2023-10-02",
     "disease": "DIARRHOEA",
-    "cases": 24568
+    "cases": 6
   },
   {
     "epi_week": "2023-10-02",
     "disease": "ILI",
-    "cases": 16591
+    "cases": 5
   },
   {
     "epi_week": "2023-10-02",
     "disease": "MALARIA",
-    "cases": 4332
+    "cases": 3
   },
   {
     "epi_week": "2023-10-09",
     "disease": "DENGUE",
-    "cases": 42237
+    "cases": 19
   },
   {
     "epi_week": "2023-10-09",
     "disease": "DIARRHOEA",
-    "cases": 24208
+    "cases": 11
   },
   {
     "epi_week": "2023-10-09",
     "disease": "ILI",
-    "cases": 16781
+    "cases": 6
   },
   {
     "epi_week": "2023-10-09",
     "disease": "MALARIA",
-    "cases": 4353
+    "cases": 1
   },
   {
     "epi_week": "2023-10-16",
     "disease": "DENGUE",
-    "cases": 41811
+    "cases": 18
   },
   {
     "epi_week": "2023-10-16",
     "disease": "DIARRHOEA",
-    "cases": 24591
+    "cases": 15
   },
   {
     "epi_week": "2023-10-16",
     "disease": "ILI",
-    "cases": 16812
+    "cases": 2
   },
   {
     "epi_week": "2023-10-16",
     "disease": "MALARIA",
-    "cases": 4416
+    "cases": 2
   },
   {
     "epi_week": "2023-10-23",
     "disease": "DENGUE",
-    "cases": 41970
+    "cases": 13
   },
   {
     "epi_week": "2023-10-23",
     "disease": "DIARRHOEA",
-    "cases": 24406
+    "cases": 10
   },
   {
     "epi_week": "2023-10-23",
     "disease": "ILI",
-    "cases": 16581
+    "cases": 6
   },
   {
     "epi_week": "2023-10-23",
     "disease": "MALARIA",
-    "cases": 4318
+    "cases": 5
   },
   {
     "epi_week": "2023-10-30",
     "disease": "DENGUE",
-    "cases": 42229
+    "cases": 17
   },
   {
     "epi_week": "2023-10-30",
     "disease": "DIARRHOEA",
-    "cases": 24604
+    "cases": 11
   },
   {
     "epi_week": "2023-10-30",
     "disease": "ILI",
-    "cases": 16646
+    "cases": 6
   },
   {
     "epi_week": "2023-10-30",
     "disease": "MALARIA",
-    "cases": 4370
+    "cases": 2
   },
   {
     "epi_week": "2023-11-06",
     "disease": "DENGUE",
-    "cases": 42427
+    "cases": 17
   },
   {
     "epi_week": "2023-11-06",
     "disease": "DIARRHOEA",
-    "cases": 24404
+    "cases": 14
   },
   {
     "epi_week": "2023-11-06",
     "disease": "ILI",
-    "cases": 16754
+    "cases": 6
   },
   {
     "epi_week": "2023-11-06",
     "disease": "MALARIA",
-    "cases": 4313
+    "cases": 1
   },
   {
     "epi_week": "2023-11-13",
     "disease": "DENGUE",
-    "cases": 41920
+    "cases": 20
   },
   {
     "epi_week": "2023-11-13",
     "disease": "DIARRHOEA",
-    "cases": 24260
+    "cases": 12
   },
   {
     "epi_week": "2023-11-13",
     "disease": "ILI",
-    "cases": 16787
+    "cases": 5
   },
   {
     "epi_week": "2023-11-13",
     "disease": "MALARIA",
-    "cases": 4445
+    "cases": 2
   },
   {
     "epi_week": "2023-11-20",
     "disease": "DENGUE",
-    "cases": 41952
+    "cases": 13
   },
   {
     "epi_week": "2023-11-20",
     "disease": "DIARRHOEA",
-    "cases": 24475
+    "cases": 7
   },
   {
     "epi_week": "2023-11-20",
     "disease": "ILI",
-    "cases": 16648
+    "cases": 6
   },
   {
     "epi_week": "2023-11-20",
     "disease": "MALARIA",
-    "cases": 4392
+    "cases": 1
   },
   {
     "epi_week": "2023-11-27",
     "disease": "DENGUE",
-    "cases": 42147
+    "cases": 26
   },
   {
     "epi_week": "2023-11-27",
     "disease": "DIARRHOEA",
-    "cases": 24539
+    "cases": 10
   },
   {
     "epi_week": "2023-11-27",
     "disease": "ILI",
-    "cases": 16515
+    "cases": 7
   },
   {
     "epi_week": "2023-11-27",
     "disease": "MALARIA",
-    "cases": 4358
+    "cases": 1
   },
   {
     "epi_week": "2023-12-04",
     "disease": "DENGUE",
-    "cases": 42121
+    "cases": 11
   },
   {
     "epi_week": "2023-12-04",
     "disease": "DIARRHOEA",
-    "cases": 24473
+    "cases": 7
   },
   {
     "epi_week": "2023-12-04",
     "disease": "ILI",
-    "cases": 16618
-  },
-  {
-    "epi_week": "2023-12-04",
-    "disease": "MALARIA",
-    "cases": 4419
+    "cases": 9
   },
   {
     "epi_week": "2023-12-11",
     "disease": "DENGUE",
-    "cases": 41960
+    "cases": 20
   },
   {
     "epi_week": "2023-12-11",
     "disease": "DIARRHOEA",
-    "cases": 24606
+    "cases": 7
   },
   {
     "epi_week": "2023-12-11",
     "disease": "ILI",
-    "cases": 16646
+    "cases": 6
   },
   {
     "epi_week": "2023-12-11",
     "disease": "MALARIA",
-    "cases": 4279
+    "cases": 2
   },
   {
     "epi_week": "2023-12-18",
     "disease": "DENGUE",
-    "cases": 41568
+    "cases": 8
   },
   {
     "epi_week": "2023-12-18",
     "disease": "DIARRHOEA",
-    "cases": 24556
+    "cases": 7
   },
   {
     "epi_week": "2023-12-18",
     "disease": "ILI",
-    "cases": 16768
+    "cases": 6
   },
   {
     "epi_week": "2023-12-18",
     "disease": "MALARIA",
-    "cases": 4294
+    "cases": 2
   },
   {
     "epi_week": "2023-12-25",
     "disease": "DENGUE",
-    "cases": 42142
+    "cases": 10
   },
   {
     "epi_week": "2023-12-25",
     "disease": "DIARRHOEA",
-    "cases": 24280
+    "cases": 7
   },
   {
     "epi_week": "2023-12-25",
     "disease": "ILI",
-    "cases": 16613
+    "cases": 10
   },
   {
     "epi_week": "2023-12-25",
     "disease": "MALARIA",
-    "cases": 4460
+    "cases": 1
   },
   {
     "epi_week": "2024-01-01",
     "disease": "DENGUE",
-    "cases": 42229
+    "cases": 23
   },
   {
     "epi_week": "2024-01-01",
     "disease": "DIARRHOEA",
-    "cases": 24713
+    "cases": 9
   },
   {
     "epi_week": "2024-01-01",
     "disease": "ILI",
-    "cases": 16752
+    "cases": 9
   },
   {
     "epi_week": "2024-01-01",
     "disease": "MALARIA",
-    "cases": 4387
+    "cases": 1
   },
   {
     "epi_week": "2024-01-08",
     "disease": "DENGUE",
-    "cases": 41894
+    "cases": 18
   },
   {
     "epi_week": "2024-01-08",
     "disease": "DIARRHOEA",
-    "cases": 24436
+    "cases": 12
   },
   {
     "epi_week": "2024-01-08",
     "disease": "ILI",
-    "cases": 16385
-  },
-  {
-    "epi_week": "2024-01-08",
-    "disease": "MALARIA",
-    "cases": 4421
+    "cases": 8
   },
   {
     "epi_week": "2024-01-15",
     "disease": "DENGUE",
-    "cases": 42127
+    "cases": 20
   },
   {
     "epi_week": "2024-01-15",
     "disease": "DIARRHOEA",
-    "cases": 24726
+    "cases": 9
   },
   {
     "epi_week": "2024-01-15",
     "disease": "ILI",
-    "cases": 16579
+    "cases": 9
   },
   {
     "epi_week": "2024-01-15",
     "disease": "MALARIA",
-    "cases": 4305
+    "cases": 1
   },
   {
     "epi_week": "2024-01-22",
     "disease": "DENGUE",
-    "cases": 42273
+    "cases": 12
   },
   {
     "epi_week": "2024-01-22",
     "disease": "DIARRHOEA",
-    "cases": 24534
+    "cases": 6
   },
   {
     "epi_week": "2024-01-22",
     "disease": "ILI",
-    "cases": 16671
+    "cases": 5
   },
   {
     "epi_week": "2024-01-22",
     "disease": "MALARIA",
-    "cases": 4476
+    "cases": 1
   },
   {
     "epi_week": "2024-01-29",
     "disease": "DENGUE",
-    "cases": 41778
+    "cases": 13
   },
   {
     "epi_week": "2024-01-29",
     "disease": "DIARRHOEA",
-    "cases": 24712
+    "cases": 10
   },
   {
     "epi_week": "2024-01-29",
     "disease": "ILI",
-    "cases": 16868
+    "cases": 7
   },
   {
     "epi_week": "2024-01-29",
     "disease": "MALARIA",
-    "cases": 4406
+    "cases": 5
   },
   {
     "epi_week": "2024-02-05",
     "disease": "DENGUE",
-    "cases": 42158
+    "cases": 21
   },
   {
     "epi_week": "2024-02-05",
     "disease": "DIARRHOEA",
-    "cases": 24477
+    "cases": 10
   },
   {
     "epi_week": "2024-02-05",
     "disease": "ILI",
-    "cases": 16505
+    "cases": 5
   },
   {
     "epi_week": "2024-02-05",
     "disease": "MALARIA",
-    "cases": 4407
+    "cases": 3
   },
   {
     "epi_week": "2024-02-12",
     "disease": "DENGUE",
-    "cases": 42026
+    "cases": 20
   },
   {
     "epi_week": "2024-02-12",
     "disease": "DIARRHOEA",
-    "cases": 24357
+    "cases": 7
   },
   {
     "epi_week": "2024-02-12",
     "disease": "ILI",
-    "cases": 16540
+    "cases": 6
   },
   {
     "epi_week": "2024-02-12",
     "disease": "MALARIA",
-    "cases": 4400
+    "cases": 2
   },
   {
     "epi_week": "2024-02-19",
     "disease": "DENGUE",
-    "cases": 41815
+    "cases": 18
   },
   {
     "epi_week": "2024-02-19",
     "disease": "DIARRHOEA",
-    "cases": 24263
+    "cases": 8
   },
   {
     "epi_week": "2024-02-19",
     "disease": "ILI",
-    "cases": 16564
+    "cases": 9
   },
   {
     "epi_week": "2024-02-19",
     "disease": "MALARIA",
-    "cases": 4409
+    "cases": 4
   },
   {
     "epi_week": "2024-02-26",
     "disease": "DENGUE",
-    "cases": 42055
+    "cases": 19
   },
   {
     "epi_week": "2024-02-26",
     "disease": "DIARRHOEA",
-    "cases": 24604
+    "cases": 5
   },
   {
     "epi_week": "2024-02-26",
     "disease": "ILI",
-    "cases": 16694
-  },
-  {
-    "epi_week": "2024-02-26",
-    "disease": "MALARIA",
-    "cases": 4393
+    "cases": 4
   },
   {
     "epi_week": "2024-03-04",
     "disease": "DENGUE",
-    "cases": 41857
+    "cases": 13
   },
   {
     "epi_week": "2024-03-04",
     "disease": "DIARRHOEA",
-    "cases": 24376
+    "cases": 2
   },
   {
     "epi_week": "2024-03-04",
     "disease": "ILI",
-    "cases": 16505
+    "cases": 6
   },
   {
     "epi_week": "2024-03-04",
     "disease": "MALARIA",
-    "cases": 4357
+    "cases": 2
   },
   {
     "epi_week": "2024-03-11",
     "disease": "DENGUE",
-    "cases": 41669
+    "cases": 10
   },
   {
     "epi_week": "2024-03-11",
     "disease": "DIARRHOEA",
-    "cases": 24536
+    "cases": 10
   },
   {
     "epi_week": "2024-03-11",
     "disease": "ILI",
-    "cases": 16472
+    "cases": 11
   },
   {
     "epi_week": "2024-03-11",
     "disease": "MALARIA",
-    "cases": 4321
+    "cases": 1
   },
   {
     "epi_week": "2024-03-18",
     "disease": "DENGUE",
-    "cases": 42207
+    "cases": 12
   },
   {
     "epi_week": "2024-03-18",
     "disease": "DIARRHOEA",
-    "cases": 24295
+    "cases": 8
   },
   {
     "epi_week": "2024-03-18",
     "disease": "ILI",
-    "cases": 16857
+    "cases": 7
   },
   {
     "epi_week": "2024-03-18",
     "disease": "MALARIA",
-    "cases": 4437
+    "cases": 1
   },
   {
     "epi_week": "2024-03-25",
     "disease": "DENGUE",
-    "cases": 42165
+    "cases": 7
   },
   {
     "epi_week": "2024-03-25",
     "disease": "DIARRHOEA",
-    "cases": 24334
+    "cases": 10
   },
   {
     "epi_week": "2024-03-25",
     "disease": "ILI",
-    "cases": 16848
+    "cases": 5
   },
   {
     "epi_week": "2024-03-25",
     "disease": "MALARIA",
-    "cases": 4350
+    "cases": 1
   },
   {
     "epi_week": "2024-04-01",
     "disease": "DENGUE",
-    "cases": 42167
+    "cases": 11
   },
   {
     "epi_week": "2024-04-01",
     "disease": "DIARRHOEA",
-    "cases": 24536
+    "cases": 11
   },
   {
     "epi_week": "2024-04-01",
     "disease": "ILI",
-    "cases": 16670
+    "cases": 9
   },
   {
     "epi_week": "2024-04-01",
     "disease": "MALARIA",
-    "cases": 4396
+    "cases": 2
   },
   {
     "epi_week": "2024-04-08",
     "disease": "DENGUE",
-    "cases": 41758
+    "cases": 17
   },
   {
     "epi_week": "2024-04-08",
     "disease": "DIARRHOEA",
-    "cases": 24172
+    "cases": 7
   },
   {
     "epi_week": "2024-04-08",
     "disease": "ILI",
-    "cases": 16416
-  },
-  {
-    "epi_week": "2024-04-08",
-    "disease": "MALARIA",
-    "cases": 4490
+    "cases": 5
   },
   {
     "epi_week": "2024-04-15",
     "disease": "DENGUE",
-    "cases": 41930
+    "cases": 20
   },
   {
     "epi_week": "2024-04-15",
     "disease": "DIARRHOEA",
-    "cases": 24618
+    "cases": 10
   },
   {
     "epi_week": "2024-04-15",
     "disease": "ILI",
-    "cases": 16652
+    "cases": 6
   },
   {
     "epi_week": "2024-04-15",
     "disease": "MALARIA",
-    "cases": 4357
+    "cases": 2
   },
   {
     "epi_week": "2024-04-22",
     "disease": "DENGUE",
-    "cases": 41632
+    "cases": 16
   },
   {
     "epi_week": "2024-04-22",
     "disease": "DIARRHOEA",
-    "cases": 24552
+    "cases": 8
   },
   {
     "epi_week": "2024-04-22",
     "disease": "ILI",
-    "cases": 16449
-  },
-  {
-    "epi_week": "2024-04-22",
-    "disease": "MALARIA",
-    "cases": 4371
+    "cases": 3
   },
   {
     "epi_week": "2024-04-29",
     "disease": "DENGUE",
-    "cases": 41778
+    "cases": 18
   },
   {
     "epi_week": "2024-04-29",
     "disease": "DIARRHOEA",
-    "cases": 24421
+    "cases": 8
   },
   {
     "epi_week": "2024-04-29",
     "disease": "ILI",
-    "cases": 16284
+    "cases": 5
   },
   {
     "epi_week": "2024-04-29",
     "disease": "MALARIA",
-    "cases": 4441
+    "cases": 2
   },
   {
     "epi_week": "2024-05-06",
     "disease": "DENGUE",
-    "cases": 41523
+    "cases": 21
   },
   {
     "epi_week": "2024-05-06",
     "disease": "DIARRHOEA",
-    "cases": 24364
+    "cases": 10
   },
   {
     "epi_week": "2024-05-06",
     "disease": "ILI",
-    "cases": 16499
+    "cases": 7
   },
   {
     "epi_week": "2024-05-06",
     "disease": "MALARIA",
-    "cases": 4299
+    "cases": 2
   },
   {
     "epi_week": "2024-05-13",
     "disease": "DENGUE",
-    "cases": 42289
+    "cases": 14
   },
   {
     "epi_week": "2024-05-13",
     "disease": "DIARRHOEA",
-    "cases": 24383
+    "cases": 13
   },
   {
     "epi_week": "2024-05-13",
     "disease": "ILI",
-    "cases": 16534
+    "cases": 11
   },
   {
     "epi_week": "2024-05-13",
     "disease": "MALARIA",
-    "cases": 4422
+    "cases": 2
   },
   {
     "epi_week": "2024-05-20",
     "disease": "DENGUE",
-    "cases": 41775
+    "cases": 10
   },
   {
     "epi_week": "2024-05-20",
     "disease": "DIARRHOEA",
-    "cases": 24530
+    "cases": 5
   },
   {
     "epi_week": "2024-05-20",
     "disease": "ILI",
-    "cases": 16555
+    "cases": 5
   },
   {
     "epi_week": "2024-05-20",
     "disease": "MALARIA",
-    "cases": 4393
+    "cases": 6
   },
   {
     "epi_week": "2024-05-27",
     "disease": "DENGUE",
-    "cases": 41786
+    "cases": 23
   },
   {
     "epi_week": "2024-05-27",
     "disease": "DIARRHOEA",
-    "cases": 24464
+    "cases": 18
   },
   {
     "epi_week": "2024-05-27",
     "disease": "ILI",
-    "cases": 16253
+    "cases": 10
   },
   {
     "epi_week": "2024-05-27",
     "disease": "MALARIA",
-    "cases": 4479
+    "cases": 2
   },
   {
     "epi_week": "2024-06-03",
     "disease": "DENGUE",
-    "cases": 41834
+    "cases": 17
   },
   {
     "epi_week": "2024-06-03",
     "disease": "DIARRHOEA",
-    "cases": 24355
+    "cases": 7
   },
   {
     "epi_week": "2024-06-03",
     "disease": "ILI",
-    "cases": 16700
-  },
-  {
-    "epi_week": "2024-06-03",
-    "disease": "MALARIA",
-    "cases": 4314
+    "cases": 5
   },
   {
     "epi_week": "2024-06-10",
     "disease": "DENGUE",
-    "cases": 42296
+    "cases": 20
   },
   {
     "epi_week": "2024-06-10",
     "disease": "DIARRHOEA",
-    "cases": 24367
+    "cases": 5
   },
   {
     "epi_week": "2024-06-10",
     "disease": "ILI",
-    "cases": 16562
+    "cases": 5
   },
   {
     "epi_week": "2024-06-10",
     "disease": "MALARIA",
-    "cases": 4428
+    "cases": 2
   },
   {
     "epi_week": "2024-06-17",
     "disease": "DENGUE",
-    "cases": 41806
+    "cases": 18
   },
   {
     "epi_week": "2024-06-17",
     "disease": "DIARRHOEA",
-    "cases": 24372
+    "cases": 19
   },
   {
     "epi_week": "2024-06-17",
     "disease": "ILI",
-    "cases": 16437
-  },
-  {
-    "epi_week": "2024-06-17",
-    "disease": "MALARIA",
-    "cases": 4357
+    "cases": 5
   },
   {
     "epi_week": "2024-06-24",
     "disease": "DENGUE",
-    "cases": 41804
+    "cases": 18
   },
   {
     "epi_week": "2024-06-24",
     "disease": "DIARRHOEA",
-    "cases": 24367
+    "cases": 12
   },
   {
     "epi_week": "2024-06-24",
     "disease": "ILI",
-    "cases": 16689
+    "cases": 11
   },
   {
     "epi_week": "2024-06-24",
     "disease": "MALARIA",
-    "cases": 4378
+    "cases": 2
   },
   {
     "epi_week": "2024-07-01",
     "disease": "DENGUE",
-    "cases": 42180
+    "cases": 20
   },
   {
     "epi_week": "2024-07-01",
     "disease": "DIARRHOEA",
-    "cases": 24305
+    "cases": 13
   },
   {
     "epi_week": "2024-07-01",
     "disease": "ILI",
-    "cases": 16739
+    "cases": 5
   },
   {
     "epi_week": "2024-07-01",
     "disease": "MALARIA",
-    "cases": 4320
+    "cases": 4
   },
   {
     "epi_week": "2024-07-08",
     "disease": "DENGUE",
-    "cases": 41942
+    "cases": 10
   },
   {
     "epi_week": "2024-07-08",
     "disease": "DIARRHOEA",
-    "cases": 24442
+    "cases": 9
   },
   {
     "epi_week": "2024-07-08",
     "disease": "ILI",
-    "cases": 16675
+    "cases": 12
   },
   {
     "epi_week": "2024-07-08",
     "disease": "MALARIA",
-    "cases": 4356
+    "cases": 3
   },
   {
     "epi_week": "2024-07-15",
     "disease": "DENGUE",
-    "cases": 41804
+    "cases": 21
   },
   {
     "epi_week": "2024-07-15",
     "disease": "DIARRHOEA",
-    "cases": 24494
+    "cases": 14
   },
   {
     "epi_week": "2024-07-15",
     "disease": "ILI",
-    "cases": 16691
+    "cases": 3
   },
   {
     "epi_week": "2024-07-15",
     "disease": "MALARIA",
-    "cases": 4325
+    "cases": 3
   },
   {
     "epi_week": "2024-07-22",
     "disease": "DENGUE",
-    "cases": 41354
+    "cases": 21
   },
   {
     "epi_week": "2024-07-22",
     "disease": "DIARRHOEA",
-    "cases": 24316
+    "cases": 11
   },
   {
     "epi_week": "2024-07-22",
     "disease": "ILI",
-    "cases": 16522
+    "cases": 3
   },
   {
     "epi_week": "2024-07-22",
     "disease": "MALARIA",
-    "cases": 4308
+    "cases": 1
   },
   {
     "epi_week": "2024-07-29",
     "disease": "DENGUE",
-    "cases": 41683
+    "cases": 15
   },
   {
     "epi_week": "2024-07-29",
     "disease": "DIARRHOEA",
-    "cases": 24504
+    "cases": 10
   },
   {
     "epi_week": "2024-07-29",
     "disease": "ILI",
-    "cases": 16542
+    "cases": 3
   },
   {
     "epi_week": "2024-07-29",
     "disease": "MALARIA",
-    "cases": 4392
+    "cases": 2
   },
   {
     "epi_week": "2024-08-05",
     "disease": "DENGUE",
-    "cases": 41780
+    "cases": 18
   },
   {
     "epi_week": "2024-08-05",
     "disease": "DIARRHOEA",
-    "cases": 24291
+    "cases": 8
   },
   {
     "epi_week": "2024-08-05",
     "disease": "ILI",
-    "cases": 16988
-  },
-  {
-    "epi_week": "2024-08-05",
-    "disease": "MALARIA",
-    "cases": 4317
+    "cases": 8
   },
   {
     "epi_week": "2024-08-12",
     "disease": "DENGUE",
-    "cases": 41738
+    "cases": 17
   },
   {
     "epi_week": "2024-08-12",
     "disease": "DIARRHOEA",
-    "cases": 24533
+    "cases": 10
   },
   {
     "epi_week": "2024-08-12",
     "disease": "ILI",
-    "cases": 16618
-  },
-  {
-    "epi_week": "2024-08-12",
-    "disease": "MALARIA",
-    "cases": 4386
+    "cases": 8
   },
   {
     "epi_week": "2024-08-19",
     "disease": "DENGUE",
-    "cases": 41974
+    "cases": 18
   },
   {
     "epi_week": "2024-08-19",
     "disease": "DIARRHOEA",
-    "cases": 24370
+    "cases": 9
   },
   {
     "epi_week": "2024-08-19",
     "disease": "ILI",
-    "cases": 16503
+    "cases": 8
   },
   {
     "epi_week": "2024-08-19",
     "disease": "MALARIA",
-    "cases": 4465
+    "cases": 4
   },
   {
     "epi_week": "2024-08-26",
     "disease": "DENGUE",
-    "cases": 42096
+    "cases": 17
   },
   {
     "epi_week": "2024-08-26",
     "disease": "DIARRHOEA",
-    "cases": 24679
+    "cases": 12
   },
   {
     "epi_week": "2024-08-26",
     "disease": "ILI",
-    "cases": 16684
+    "cases": 10
   },
   {
     "epi_week": "2024-08-26",
     "disease": "MALARIA",
-    "cases": 4317
+    "cases": 2
   },
   {
     "epi_week": "2024-09-02",
     "disease": "DENGUE",
-    "cases": 41677
+    "cases": 15
   },
   {
     "epi_week": "2024-09-02",
     "disease": "DIARRHOEA",
-    "cases": 24485
+    "cases": 11
   },
   {
     "epi_week": "2024-09-02",
     "disease": "ILI",
-    "cases": 16733
+    "cases": 4
   },
   {
     "epi_week": "2024-09-02",
     "disease": "MALARIA",
-    "cases": 4337
+    "cases": 2
   },
   {
     "epi_week": "2024-09-09",
     "disease": "DENGUE",
-    "cases": 41452
+    "cases": 18
   },
   {
     "epi_week": "2024-09-09",
     "disease": "DIARRHOEA",
-    "cases": 24184
+    "cases": 11
   },
   {
     "epi_week": "2024-09-09",
     "disease": "ILI",
-    "cases": 16489
+    "cases": 10
   },
   {
     "epi_week": "2024-09-09",
     "disease": "MALARIA",
-    "cases": 4306
+    "cases": 5
   },
   {
     "epi_week": "2024-09-16",
     "disease": "DENGUE",
-    "cases": 41895
+    "cases": 16
   },
   {
     "epi_week": "2024-09-16",
     "disease": "DIARRHOEA",
-    "cases": 24415
+    "cases": 7
   },
   {
     "epi_week": "2024-09-16",
     "disease": "ILI",
-    "cases": 16505
+    "cases": 6
   },
   {
     "epi_week": "2024-09-16",
     "disease": "MALARIA",
-    "cases": 4434
+    "cases": 2
   },
   {
     "epi_week": "2024-09-23",
     "disease": "DENGUE",
-    "cases": 41768
+    "cases": 19
   },
   {
     "epi_week": "2024-09-23",
     "disease": "DIARRHOEA",
-    "cases": 24255
+    "cases": 12
   },
   {
     "epi_week": "2024-09-23",
     "disease": "ILI",
-    "cases": 16474
+    "cases": 9
   },
   {
     "epi_week": "2024-09-23",
     "disease": "MALARIA",
-    "cases": 4227
+    "cases": 2
   },
   {
     "epi_week": "2024-09-30",
     "disease": "DENGUE",
-    "cases": 41426
+    "cases": 23
   },
   {
     "epi_week": "2024-09-30",
     "disease": "DIARRHOEA",
-    "cases": 24521
+    "cases": 8
   },
   {
     "epi_week": "2024-09-30",
     "disease": "ILI",
-    "cases": 16486
+    "cases": 9
   },
   {
     "epi_week": "2024-09-30",
     "disease": "MALARIA",
-    "cases": 4390
+    "cases": 1
   },
   {
     "epi_week": "2024-10-07",
     "disease": "DENGUE",
-    "cases": 41685
+    "cases": 18
   },
   {
     "epi_week": "2024-10-07",
     "disease": "DIARRHOEA",
-    "cases": 24749
+    "cases": 10
   },
   {
     "epi_week": "2024-10-07",
     "disease": "ILI",
-    "cases": 16325
+    "cases": 5
   },
   {
     "epi_week": "2024-10-07",
     "disease": "MALARIA",
-    "cases": 4464
+    "cases": 1
   },
   {
     "epi_week": "2024-10-14",
     "disease": "DENGUE",
-    "cases": 41733
+    "cases": 15
   },
   {
     "epi_week": "2024-10-14",
     "disease": "DIARRHOEA",
-    "cases": 24274
+    "cases": 13
   },
   {
     "epi_week": "2024-10-14",
     "disease": "ILI",
-    "cases": 16564
+    "cases": 2
   },
   {
     "epi_week": "2024-10-14",
     "disease": "MALARIA",
-    "cases": 4329
+    "cases": 3
   },
   {
     "epi_week": "2024-10-21",
     "disease": "DENGUE",
-    "cases": 41629
+    "cases": 10
   },
   {
     "epi_week": "2024-10-21",
     "disease": "DIARRHOEA",
-    "cases": 24239
+    "cases": 12
   },
   {
     "epi_week": "2024-10-21",
     "disease": "ILI",
-    "cases": 16456
+    "cases": 4
   },
   {
     "epi_week": "2024-10-21",
     "disease": "MALARIA",
-    "cases": 4354
+    "cases": 2
   },
   {
     "epi_week": "2024-10-28",
     "disease": "DENGUE",
-    "cases": 41661
+    "cases": 23
   },
   {
     "epi_week": "2024-10-28",
     "disease": "DIARRHOEA",
-    "cases": 24419
+    "cases": 14
   },
   {
     "epi_week": "2024-10-28",
     "disease": "ILI",
-    "cases": 16628
+    "cases": 12
   },
   {
     "epi_week": "2024-10-28",
     "disease": "MALARIA",
-    "cases": 4316
+    "cases": 2
   },
   {
     "epi_week": "2024-11-04",
     "disease": "DENGUE",
-    "cases": 41957
+    "cases": 17
   },
   {
     "epi_week": "2024-11-04",
     "disease": "DIARRHOEA",
-    "cases": 24087
+    "cases": 7
   },
   {
     "epi_week": "2024-11-04",
     "disease": "ILI",
-    "cases": 16353
+    "cases": 13
   },
   {
     "epi_week": "2024-11-04",
     "disease": "MALARIA",
-    "cases": 4283
+    "cases": 1
   },
   {
     "epi_week": "2024-11-11",
     "disease": "DENGUE",
-    "cases": 41749
+    "cases": 17
   },
   {
     "epi_week": "2024-11-11",
     "disease": "DIARRHOEA",
-    "cases": 24210
+    "cases": 10
   },
   {
     "epi_week": "2024-11-11",
     "disease": "ILI",
-    "cases": 16274
+    "cases": 6
   },
   {
     "epi_week": "2024-11-11",
     "disease": "MALARIA",
-    "cases": 4366
+    "cases": 4
   },
   {
     "epi_week": "2024-11-18",
     "disease": "DENGUE",
-    "cases": 41669
+    "cases": 22
   },
   {
     "epi_week": "2024-11-18",
     "disease": "DIARRHOEA",
-    "cases": 24277
+    "cases": 12
   },
   {
     "epi_week": "2024-11-18",
     "disease": "ILI",
-    "cases": 16391
+    "cases": 5
   },
   {
     "epi_week": "2024-11-18",
     "disease": "MALARIA",
-    "cases": 4459
+    "cases": 4
   },
   {
     "epi_week": "2024-11-25",
     "disease": "DENGUE",
-    "cases": 41502
+    "cases": 15
   },
   {
     "epi_week": "2024-11-25",
     "disease": "DIARRHOEA",
-    "cases": 24304
+    "cases": 10
   },
   {
     "epi_week": "2024-11-25",
     "disease": "ILI",
-    "cases": 16451
-  },
-  {
-    "epi_week": "2024-11-25",
-    "disease": "MALARIA",
-    "cases": 4326
+    "cases": 7
   },
   {
     "epi_week": "2024-12-02",
     "disease": "DENGUE",
-    "cases": 41495
+    "cases": 21
   },
   {
     "epi_week": "2024-12-02",
     "disease": "DIARRHOEA",
-    "cases": 24449
+    "cases": 9
   },
   {
     "epi_week": "2024-12-02",
     "disease": "ILI",
-    "cases": 16537
+    "cases": 9
   },
   {
     "epi_week": "2024-12-02",
     "disease": "MALARIA",
-    "cases": 4406
+    "cases": 3
   },
   {
     "epi_week": "2024-12-09",
     "disease": "DENGUE",
-    "cases": 41388
+    "cases": 22
   },
   {
     "epi_week": "2024-12-09",
     "disease": "DIARRHOEA",
-    "cases": 24069
+    "cases": 7
   },
   {
     "epi_week": "2024-12-09",
     "disease": "ILI",
-    "cases": 16454
+    "cases": 9
   },
   {
     "epi_week": "2024-12-09",
     "disease": "MALARIA",
-    "cases": 4402
+    "cases": 3
   },
   {
     "epi_week": "2024-12-16",
     "disease": "DENGUE",
-    "cases": 41597
+    "cases": 17
   },
   {
     "epi_week": "2024-12-16",
     "disease": "DIARRHOEA",
-    "cases": 24180
+    "cases": 5
   },
   {
     "epi_week": "2024-12-16",
     "disease": "ILI",
-    "cases": 16338
+    "cases": 12
   },
   {
     "epi_week": "2024-12-16",
     "disease": "MALARIA",
-    "cases": 4405
+    "cases": 2
   },
   {
     "epi_week": "2024-12-23",
     "disease": "DENGUE",
-    "cases": 41478
+    "cases": 14
   },
   {
     "epi_week": "2024-12-23",
     "disease": "DIARRHOEA",
-    "cases": 24189
+    "cases": 15
   },
   {
     "epi_week": "2024-12-23",
     "disease": "ILI",
-    "cases": 16508
+    "cases": 7
   },
   {
     "epi_week": "2024-12-23",
     "disease": "MALARIA",
-    "cases": 4341
+    "cases": 3
   },
   {
     "epi_week": "2024-12-30",
     "disease": "DENGUE",
-    "cases": 41630
+    "cases": 14
   },
   {
     "epi_week": "2024-12-30",
     "disease": "DIARRHOEA",
-    "cases": 24245
+    "cases": 8
   },
   {
     "epi_week": "2024-12-30",
     "disease": "ILI",
-    "cases": 16466
+    "cases": 7
   },
   {
     "epi_week": "2024-12-30",
     "disease": "MALARIA",
-    "cases": 4371
+    "cases": 3
   },
   {
     "epi_week": "2025-01-06",
     "disease": "DENGUE",
-    "cases": 41512
+    "cases": 19
   },
   {
     "epi_week": "2025-01-06",
     "disease": "DIARRHOEA",
-    "cases": 23918
+    "cases": 10
   },
   {
     "epi_week": "2025-01-06",
     "disease": "ILI",
-    "cases": 16472
+    "cases": 7
   },
   {
     "epi_week": "2025-01-06",
     "disease": "MALARIA",
-    "cases": 4246
+    "cases": 4
   },
   {
     "epi_week": "2025-01-13",
     "disease": "DENGUE",
-    "cases": 41415
+    "cases": 16
   },
   {
     "epi_week": "2025-01-13",
     "disease": "DIARRHOEA",
-    "cases": 24376
+    "cases": 12
   },
   {
     "epi_week": "2025-01-13",
     "disease": "ILI",
-    "cases": 16611
+    "cases": 3
   },
   {
     "epi_week": "2025-01-13",
     "disease": "MALARIA",
-    "cases": 4244
+    "cases": 1
   },
   {
     "epi_week": "2025-01-20",
     "disease": "DENGUE",
-    "cases": 41456
+    "cases": 11
   },
   {
     "epi_week": "2025-01-20",
     "disease": "DIARRHOEA",
-    "cases": 24151
+    "cases": 16
   },
   {
     "epi_week": "2025-01-20",
     "disease": "ILI",
-    "cases": 16528
+    "cases": 4
   },
   {
     "epi_week": "2025-01-20",
     "disease": "MALARIA",
-    "cases": 4298
+    "cases": 1
   },
   {
     "epi_week": "2025-01-27",
     "disease": "DENGUE",
-    "cases": 41525
+    "cases": 10
   },
   {
     "epi_week": "2025-01-27",
     "disease": "DIARRHOEA",
-    "cases": 24345
+    "cases": 12
   },
   {
     "epi_week": "2025-01-27",
     "disease": "ILI",
-    "cases": 16702
+    "cases": 10
   },
   {
     "epi_week": "2025-01-27",
     "disease": "MALARIA",
-    "cases": 4357
+    "cases": 2
   },
   {
     "epi_week": "2025-02-03",
     "disease": "DENGUE",
-    "cases": 41780
+    "cases": 19
   },
   {
     "epi_week": "2025-02-03",
     "disease": "DIARRHOEA",
-    "cases": 24434
+    "cases": 8
   },
   {
     "epi_week": "2025-02-03",
     "disease": "ILI",
-    "cases": 16370
+    "cases": 6
   },
   {
     "epi_week": "2025-02-03",
     "disease": "MALARIA",
-    "cases": 4320
+    "cases": 3
   },
   {
     "epi_week": "2025-02-10",
     "disease": "DENGUE",
-    "cases": 41586
+    "cases": 21
   },
   {
     "epi_week": "2025-02-10",
     "disease": "DIARRHOEA",
-    "cases": 24087
+    "cases": 8
   },
   {
     "epi_week": "2025-02-10",
     "disease": "ILI",
-    "cases": 16469
+    "cases": 7
   },
   {
     "epi_week": "2025-02-10",
     "disease": "MALARIA",
-    "cases": 4284
+    "cases": 1
   },
   {
     "epi_week": "2025-02-17",
     "disease": "DENGUE",
-    "cases": 41488
+    "cases": 14
   },
   {
     "epi_week": "2025-02-17",
     "disease": "DIARRHOEA",
-    "cases": 24077
+    "cases": 8
   },
   {
     "epi_week": "2025-02-17",
     "disease": "ILI",
-    "cases": 16517
+    "cases": 8
   },
   {
     "epi_week": "2025-02-17",
     "disease": "MALARIA",
-    "cases": 4374
+    "cases": 1
   },
   {
     "epi_week": "2025-02-24",
     "disease": "DENGUE",
-    "cases": 41839
+    "cases": 20
   },
   {
     "epi_week": "2025-02-24",
     "disease": "DIARRHOEA",
-    "cases": 24300
+    "cases": 11
   },
   {
     "epi_week": "2025-02-24",
     "disease": "ILI",
-    "cases": 16414
+    "cases": 8
   },
   {
     "epi_week": "2025-02-24",
     "disease": "MALARIA",
-    "cases": 4281
+    "cases": 1
   },
   {
     "epi_week": "2025-03-03",
     "disease": "DENGUE",
-    "cases": 41505
+    "cases": 18
   },
   {
     "epi_week": "2025-03-03",
     "disease": "DIARRHOEA",
-    "cases": 24100
+    "cases": 10
   },
   {
     "epi_week": "2025-03-03",
     "disease": "ILI",
-    "cases": 16449
+    "cases": 4
   },
   {
     "epi_week": "2025-03-03",
     "disease": "MALARIA",
-    "cases": 4415
+    "cases": 1
   },
   {
     "epi_week": "2025-03-10",
     "disease": "DENGUE",
-    "cases": 41761
+    "cases": 15
   },
   {
     "epi_week": "2025-03-10",
     "disease": "DIARRHOEA",
-    "cases": 24430
+    "cases": 7
   },
   {
     "epi_week": "2025-03-10",
     "disease": "ILI",
-    "cases": 16434
+    "cases": 7
   },
   {
     "epi_week": "2025-03-10",
     "disease": "MALARIA",
-    "cases": 4217
+    "cases": 4
   },
   {
     "epi_week": "2025-03-17",
     "disease": "DENGUE",
-    "cases": 41930
+    "cases": 16
   },
   {
     "epi_week": "2025-03-17",
     "disease": "DIARRHOEA",
-    "cases": 24384
+    "cases": 8
   },
   {
     "epi_week": "2025-03-17",
     "disease": "ILI",
-    "cases": 16521
+    "cases": 8
   },
   {
     "epi_week": "2025-03-17",
     "disease": "MALARIA",
-    "cases": 4361
+    "cases": 2
   },
   {
     "epi_week": "2025-03-24",
     "disease": "DENGUE",
-    "cases": 41630
+    "cases": 27
   },
   {
     "epi_week": "2025-03-24",
     "disease": "DIARRHOEA",
-    "cases": 24065
+    "cases": 6
   },
   {
     "epi_week": "2025-03-24",
     "disease": "ILI",
-    "cases": 16397
+    "cases": 6
   },
   {
     "epi_week": "2025-03-24",
     "disease": "MALARIA",
-    "cases": 4288
+    "cases": 2
   },
   {
     "epi_week": "2025-03-31",
     "disease": "DENGUE",
-    "cases": 41214
+    "cases": 11
   },
   {
     "epi_week": "2025-03-31",
     "disease": "DIARRHOEA",
-    "cases": 24449
+    "cases": 10
   },
   {
     "epi_week": "2025-03-31",
     "disease": "ILI",
-    "cases": 16502
+    "cases": 4
   },
   {
     "epi_week": "2025-03-31",
     "disease": "MALARIA",
-    "cases": 4329
+    "cases": 2
   },
   {
     "epi_week": "2025-04-07",
     "disease": "DENGUE",
-    "cases": 41433
+    "cases": 18
   },
   {
     "epi_week": "2025-04-07",
     "disease": "DIARRHOEA",
-    "cases": 24457
+    "cases": 12
   },
   {
     "epi_week": "2025-04-07",
     "disease": "ILI",
-    "cases": 16651
+    "cases": 7
   },
   {
     "epi_week": "2025-04-07",
     "disease": "MALARIA",
-    "cases": 4292
+    "cases": 1
   },
   {
     "epi_week": "2025-04-14",
     "disease": "DENGUE",
-    "cases": 41748
+    "cases": 24
   },
   {
     "epi_week": "2025-04-14",
     "disease": "DIARRHOEA",
-    "cases": 24537
+    "cases": 11
   },
   {
     "epi_week": "2025-04-14",
     "disease": "ILI",
-    "cases": 16447
-  },
-  {
-    "epi_week": "2025-04-14",
-    "disease": "MALARIA",
-    "cases": 4363
+    "cases": 6
   },
   {
     "epi_week": "2025-04-21",
     "disease": "DENGUE",
-    "cases": 41520
+    "cases": 19
   },
   {
     "epi_week": "2025-04-21",
     "disease": "DIARRHOEA",
-    "cases": 24341
+    "cases": 4
   },
   {
     "epi_week": "2025-04-21",
     "disease": "ILI",
-    "cases": 16536
+    "cases": 9
   },
   {
     "epi_week": "2025-04-21",
     "disease": "MALARIA",
-    "cases": 4310
+    "cases": 4
   },
   {
     "epi_week": "2025-04-28",
     "disease": "DENGUE",
-    "cases": 41628
+    "cases": 23
   },
   {
     "epi_week": "2025-04-28",
     "disease": "DIARRHOEA",
-    "cases": 24506
+    "cases": 6
   },
   {
     "epi_week": "2025-04-28",
     "disease": "ILI",
-    "cases": 16543
+    "cases": 5
   },
   {
     "epi_week": "2025-04-28",
     "disease": "MALARIA",
-    "cases": 4223
+    "cases": 2
   },
   {
     "epi_week": "2025-05-05",
     "disease": "DENGUE",
-    "cases": 41553
+    "cases": 21
   },
   {
     "epi_week": "2025-05-05",
     "disease": "DIARRHOEA",
-    "cases": 23991
+    "cases": 5
   },
   {
     "epi_week": "2025-05-05",
     "disease": "ILI",
-    "cases": 16311
+    "cases": 9
   },
   {
     "epi_week": "2025-05-05",
     "disease": "MALARIA",
-    "cases": 4244
+    "cases": 4
   },
   {
     "epi_week": "2025-05-12",
     "disease": "DENGUE",
-    "cases": 41798
+    "cases": 12
   },
   {
     "epi_week": "2025-05-12",
     "disease": "DIARRHOEA",
-    "cases": 24433
+    "cases": 17
   },
   {
     "epi_week": "2025-05-12",
     "disease": "ILI",
-    "cases": 16356
-  },
-  {
-    "epi_week": "2025-05-12",
-    "disease": "MALARIA",
-    "cases": 4384
+    "cases": 9
   },
   {
     "epi_week": "2025-05-19",
     "disease": "DENGUE",
-    "cases": 41320
+    "cases": 21
   },
   {
     "epi_week": "2025-05-19",
     "disease": "DIARRHOEA",
-    "cases": 23881
+    "cases": 10
   },
   {
     "epi_week": "2025-05-19",
     "disease": "ILI",
-    "cases": 16516
-  },
-  {
-    "epi_week": "2025-05-19",
-    "disease": "MALARIA",
-    "cases": 4277
+    "cases": 8
   },
   {
     "epi_week": "2025-05-26",
     "disease": "DENGUE",
-    "cases": 41087
+    "cases": 16
   },
   {
     "epi_week": "2025-05-26",
     "disease": "DIARRHOEA",
-    "cases": 24299
+    "cases": 7
   },
   {
     "epi_week": "2025-05-26",
     "disease": "ILI",
-    "cases": 16409
+    "cases": 6
   },
   {
     "epi_week": "2025-05-26",
     "disease": "MALARIA",
-    "cases": 4312
+    "cases": 2
   },
   {
     "epi_week": "2025-06-02",
     "disease": "DENGUE",
-    "cases": 41333
+    "cases": 17
   },
   {
     "epi_week": "2025-06-02",
     "disease": "DIARRHOEA",
-    "cases": 24111
+    "cases": 16
   },
   {
     "epi_week": "2025-06-02",
     "disease": "ILI",
-    "cases": 16396
+    "cases": 6
   },
   {
     "epi_week": "2025-06-02",
     "disease": "MALARIA",
-    "cases": 4388
+    "cases": 2
   },
   {
     "epi_week": "2025-06-09",
     "disease": "DENGUE",
-    "cases": 41635
+    "cases": 15
   },
   {
     "epi_week": "2025-06-09",
     "disease": "DIARRHOEA",
-    "cases": 24443
+    "cases": 13
   },
   {
     "epi_week": "2025-06-09",
     "disease": "ILI",
-    "cases": 16276
-  },
-  {
-    "epi_week": "2025-06-09",
-    "disease": "MALARIA",
-    "cases": 4474
+    "cases": 8
   },
   {
     "epi_week": "2025-06-16",
     "disease": "DENGUE",
-    "cases": 41451
+    "cases": 14
   },
   {
     "epi_week": "2025-06-16",
     "disease": "DIARRHOEA",
-    "cases": 24286
+    "cases": 12
   },
   {
     "epi_week": "2025-06-16",
     "disease": "ILI",
-    "cases": 16531
+    "cases": 6
   },
   {
     "epi_week": "2025-06-16",
     "disease": "MALARIA",
-    "cases": 4270
+    "cases": 3
   },
   {
     "epi_week": "2025-06-23",
     "disease": "DENGUE",
-    "cases": 41435
+    "cases": 16
   },
   {
     "epi_week": "2025-06-23",
     "disease": "DIARRHOEA",
-    "cases": 23861
+    "cases": 10
   },
   {
     "epi_week": "2025-06-23",
     "disease": "ILI",
-    "cases": 16506
+    "cases": 7
   },
   {
     "epi_week": "2025-06-23",
     "disease": "MALARIA",
-    "cases": 4360
+    "cases": 3
   },
   {
     "epi_week": "2025-06-30",
     "disease": "DENGUE",
-    "cases": 41303
+    "cases": 18
   },
   {
     "epi_week": "2025-06-30",
     "disease": "DIARRHOEA",
-    "cases": 24550
+    "cases": 13
   },
   {
     "epi_week": "2025-06-30",
     "disease": "ILI",
-    "cases": 16312
-  },
-  {
-    "epi_week": "2025-06-30",
-    "disease": "MALARIA",
-    "cases": 4237
+    "cases": 6
   },
   {
     "epi_week": "2025-07-07",
     "disease": "DENGUE",
-    "cases": 41438
+    "cases": 17
   },
   {
     "epi_week": "2025-07-07",
     "disease": "DIARRHOEA",
-    "cases": 24236
+    "cases": 13
   },
   {
     "epi_week": "2025-07-07",
     "disease": "ILI",
-    "cases": 16436
-  },
-  {
-    "epi_week": "2025-07-07",
-    "disease": "MALARIA",
-    "cases": 4346
+    "cases": 5
   },
   {
     "epi_week": "2025-07-14",
     "disease": "DENGUE",
-    "cases": 41618
+    "cases": 20
   },
   {
     "epi_week": "2025-07-14",
     "disease": "DIARRHOEA",
-    "cases": 24202
+    "cases": 10
   },
   {
     "epi_week": "2025-07-14",
     "disease": "ILI",
-    "cases": 16339
+    "cases": 6
   },
   {
     "epi_week": "2025-07-14",
     "disease": "MALARIA",
-    "cases": 4297
+    "cases": 4
   },
   {
     "epi_week": "2025-07-21",
     "disease": "DENGUE",
-    "cases": 41641
+    "cases": 15
   },
   {
     "epi_week": "2025-07-21",
     "disease": "DIARRHOEA",
-    "cases": 23942
+    "cases": 7
   },
   {
     "epi_week": "2025-07-21",
     "disease": "ILI",
-    "cases": 16390
-  },
-  {
-    "epi_week": "2025-07-21",
-    "disease": "MALARIA",
-    "cases": 4352
+    "cases": 9
   },
   {
     "epi_week": "2025-07-28",
     "disease": "DENGUE",
-    "cases": 41659
+    "cases": 10
   },
   {
     "epi_week": "2025-07-28",
     "disease": "DIARRHOEA",
-    "cases": 24410
+    "cases": 9
   },
   {
     "epi_week": "2025-07-28",
     "disease": "ILI",
-    "cases": 16500
+    "cases": 6
   },
   {
     "epi_week": "2025-07-28",
     "disease": "MALARIA",
-    "cases": 4266
+    "cases": 1
   },
   {
     "epi_week": "2025-08-04",
     "disease": "DENGUE",
-    "cases": 41428
+    "cases": 15
   },
   {
     "epi_week": "2025-08-04",
     "disease": "DIARRHOEA",
-    "cases": 23980
+    "cases": 8
   },
   {
     "epi_week": "2025-08-04",
     "disease": "ILI",
-    "cases": 16262
-  },
-  {
-    "epi_week": "2025-08-04",
-    "disease": "MALARIA",
-    "cases": 4331
+    "cases": 8
   },
   {
     "epi_week": "2025-08-11",
     "disease": "DENGUE",
-    "cases": 41685
+    "cases": 13
   },
   {
     "epi_week": "2025-08-11",
     "disease": "DIARRHOEA",
-    "cases": 24119
+    "cases": 7
   },
   {
     "epi_week": "2025-08-11",
     "disease": "ILI",
-    "cases": 16369
-  },
-  {
-    "epi_week": "2025-08-11",
-    "disease": "MALARIA",
-    "cases": 4134
+    "cases": 13
   },
   {
     "epi_week": "2025-08-18",
     "disease": "DENGUE",
-    "cases": 41322
+    "cases": 17
   },
   {
     "epi_week": "2025-08-18",
     "disease": "DIARRHOEA",
-    "cases": 24227
+    "cases": 6
   },
   {
     "epi_week": "2025-08-18",
     "disease": "ILI",
-    "cases": 16473
+    "cases": 8
   },
   {
     "epi_week": "2025-08-18",
     "disease": "MALARIA",
-    "cases": 4194
+    "cases": 1
   },
   {
     "epi_week": "2025-08-25",
     "disease": "DENGUE",
-    "cases": 41543
+    "cases": 17
   },
   {
     "epi_week": "2025-08-25",
     "disease": "DIARRHOEA",
-    "cases": 24610
+    "cases": 12
   },
   {
     "epi_week": "2025-08-25",
     "disease": "ILI",
-    "cases": 16505
+    "cases": 5
   },
   {
     "epi_week": "2025-08-25",
     "disease": "MALARIA",
-    "cases": 4255
+    "cases": 3
   },
   {
     "epi_week": "2025-09-01",
     "disease": "DENGUE",
-    "cases": 41460
+    "cases": 13
   },
   {
     "epi_week": "2025-09-01",
     "disease": "DIARRHOEA",
-    "cases": 24351
+    "cases": 6
   },
   {
     "epi_week": "2025-09-01",
     "disease": "ILI",
-    "cases": 16208
+    "cases": 8
   },
   {
     "epi_week": "2025-09-01",
     "disease": "MALARIA",
-    "cases": 4405
+    "cases": 1
   },
   {
     "epi_week": "2025-09-08",
     "disease": "DENGUE",
-    "cases": 41340
+    "cases": 14
   },
   {
     "epi_week": "2025-09-08",
     "disease": "DIARRHOEA",
-    "cases": 24157
+    "cases": 11
   },
   {
     "epi_week": "2025-09-08",
     "disease": "ILI",
-    "cases": 16470
-  },
-  {
-    "epi_week": "2025-09-08",
-    "disease": "MALARIA",
-    "cases": 4374
+    "cases": 7
   },
   {
     "epi_week": "2025-09-15",
     "disease": "DENGUE",
-    "cases": 41268
+    "cases": 18
   },
   {
     "epi_week": "2025-09-15",
     "disease": "DIARRHOEA",
-    "cases": 24207
+    "cases": 10
   },
   {
     "epi_week": "2025-09-15",
     "disease": "ILI",
-    "cases": 16571
+    "cases": 10
   },
   {
     "epi_week": "2025-09-15",
     "disease": "MALARIA",
-    "cases": 4390
+    "cases": 3
   },
   {
     "epi_week": "2025-09-22",
     "disease": "DENGUE",
-    "cases": 41576
+    "cases": 18
   },
   {
     "epi_week": "2025-09-22",
     "disease": "DIARRHOEA",
-    "cases": 24070
+    "cases": 9
   },
   {
     "epi_week": "2025-09-22",
     "disease": "ILI",
-    "cases": 16525
-  },
-  {
-    "epi_week": "2025-09-22",
-    "disease": "MALARIA",
-    "cases": 4271
+    "cases": 4
   },
   {
     "epi_week": "2025-09-29",
     "disease": "DENGUE",
-    "cases": 41469
+    "cases": 15
   },
   {
     "epi_week": "2025-09-29",
     "disease": "DIARRHOEA",
-    "cases": 24118
+    "cases": 14
   },
   {
     "epi_week": "2025-09-29",
     "disease": "ILI",
-    "cases": 16292
+    "cases": 8
   },
   {
     "epi_week": "2025-09-29",
     "disease": "MALARIA",
-    "cases": 4352
+    "cases": 1
   },
   {
     "epi_week": "2025-10-06",
     "disease": "DENGUE",
-    "cases": 41392
+    "cases": 20
   },
   {
     "epi_week": "2025-10-06",
     "disease": "DIARRHOEA",
-    "cases": 24138
+    "cases": 13
   },
   {
     "epi_week": "2025-10-06",
     "disease": "ILI",
-    "cases": 16238
+    "cases": 4
   },
   {
     "epi_week": "2025-10-06",
     "disease": "MALARIA",
-    "cases": 4445
+    "cases": 1
   },
   {
     "epi_week": "2025-10-13",
     "disease": "DENGUE",
-    "cases": 41588
+    "cases": 16
   },
   {
     "epi_week": "2025-10-13",
     "disease": "DIARRHOEA",
-    "cases": 24212
+    "cases": 12
   },
   {
     "epi_week": "2025-10-13",
     "disease": "ILI",
-    "cases": 16394
+    "cases": 8
   },
   {
     "epi_week": "2025-10-13",
     "disease": "MALARIA",
-    "cases": 4367
+    "cases": 2
   },
   {
     "epi_week": "2025-10-20",
     "disease": "DENGUE",
-    "cases": 41428
+    "cases": 16
   },
   {
     "epi_week": "2025-10-20",
     "disease": "DIARRHOEA",
-    "cases": 24043
+    "cases": 8
   },
   {
     "epi_week": "2025-10-20",
     "disease": "ILI",
-    "cases": 16435
+    "cases": 6
   },
   {
     "epi_week": "2025-10-20",
     "disease": "MALARIA",
-    "cases": 4196
+    "cases": 2
   },
   {
     "epi_week": "2025-10-27",
     "disease": "DENGUE",
-    "cases": 41524
+    "cases": 19
   },
   {
     "epi_week": "2025-10-27",
     "disease": "DIARRHOEA",
-    "cases": 24180
+    "cases": 9
   },
   {
     "epi_week": "2025-10-27",
     "disease": "ILI",
-    "cases": 16417
+    "cases": 9
   },
   {
     "epi_week": "2025-10-27",
     "disease": "MALARIA",
-    "cases": 4266
+    "cases": 3
   },
   {
     "epi_week": "2025-11-03",
     "disease": "DENGUE",
-    "cases": 41599
+    "cases": 12
   },
   {
     "epi_week": "2025-11-03",
     "disease": "DIARRHOEA",
-    "cases": 24072
+    "cases": 10
   },
   {
     "epi_week": "2025-11-03",
     "disease": "ILI",
-    "cases": 16279
+    "cases": 6
   },
   {
     "epi_week": "2025-11-03",
     "disease": "MALARIA",
-    "cases": 4351
+    "cases": 1
   },
   {
     "epi_week": "2025-11-10",
     "disease": "DENGUE",
-    "cases": 41389
+    "cases": 17
   },
   {
     "epi_week": "2025-11-10",
     "disease": "DIARRHOEA",
-    "cases": 24173
+    "cases": 6
   },
   {
     "epi_week": "2025-11-10",
     "disease": "ILI",
-    "cases": 16171
+    "cases": 12
   },
   {
     "epi_week": "2025-11-10",
     "disease": "MALARIA",
-    "cases": 4348
+    "cases": 2
   },
   {
     "epi_week": "2025-11-17",
     "disease": "DENGUE",
-    "cases": 41428
+    "cases": 25
   },
   {
     "epi_week": "2025-11-17",
     "disease": "DIARRHOEA",
-    "cases": 24086
+    "cases": 5
   },
   {
     "epi_week": "2025-11-17",
     "disease": "ILI",
-    "cases": 16484
+    "cases": 8
   },
   {
     "epi_week": "2025-11-17",
     "disease": "MALARIA",
-    "cases": 4341
+    "cases": 1
   },
   {
     "epi_week": "2025-11-24",
     "disease": "DENGUE",
-    "cases": 41545
+    "cases": 7
   },
   {
     "epi_week": "2025-11-24",
     "disease": "DIARRHOEA",
-    "cases": 23893
+    "cases": 9
   },
   {
     "epi_week": "2025-11-24",
     "disease": "ILI",
-    "cases": 16314
+    "cases": 2
   },
   {
     "epi_week": "2025-11-24",
     "disease": "MALARIA",
-    "cases": 4376
+    "cases": 2
   },
   {
     "epi_week": "2025-12-01",
     "disease": "DENGUE",
-    "cases": 41364
+    "cases": 19
   },
   {
     "epi_week": "2025-12-01",
     "disease": "DIARRHOEA",
-    "cases": 24296
+    "cases": 14
   },
   {
     "epi_week": "2025-12-01",
     "disease": "ILI",
-    "cases": 16440
+    "cases": 5
   },
   {
     "epi_week": "2025-12-01",
     "disease": "MALARIA",
-    "cases": 4433
+    "cases": 2
   },
   {
     "epi_week": "2025-12-08",
     "disease": "DENGUE",
-    "cases": 41653
+    "cases": 11
   },
   {
     "epi_week": "2025-12-08",
     "disease": "DIARRHOEA",
-    "cases": 23952
+    "cases": 13
   },
   {
     "epi_week": "2025-12-08",
     "disease": "ILI",
-    "cases": 16314
+    "cases": 3
   },
   {
     "epi_week": "2025-12-08",
     "disease": "MALARIA",
-    "cases": 4224
+    "cases": 2
   },
   {
     "epi_week": "2025-12-15",
     "disease": "DENGUE",
-    "cases": 41422
+    "cases": 16
   },
   {
     "epi_week": "2025-12-15",
     "disease": "DIARRHOEA",
-    "cases": 24232
+    "cases": 11
   },
   {
     "epi_week": "2025-12-15",
     "disease": "ILI",
-    "cases": 16138
+    "cases": 7
   },
   {
     "epi_week": "2025-12-15",
     "disease": "MALARIA",
-    "cases": 4341
+    "cases": 1
   },
   {
     "epi_week": "2025-12-22",
     "disease": "DENGUE",
-    "cases": 41558
+    "cases": 16
   },
   {
     "epi_week": "2025-12-22",
     "disease": "DIARRHOEA",
-    "cases": 23777
+    "cases": 10
   },
   {
     "epi_week": "2025-12-22",
     "disease": "ILI",
-    "cases": 16522
-  },
-  {
-    "epi_week": "2025-12-22",
-    "disease": "MALARIA",
-    "cases": 4337
+    "cases": 5
   },
   {
     "epi_week": "2025-12-29",
     "disease": "DENGUE",
-    "cases": 17615
+    "cases": 5
   },
   {
     "epi_week": "2025-12-29",
     "disease": "DIARRHOEA",
-    "cases": 10284
+    "cases": 2
   },
   {
     "epi_week": "2025-12-29",
     "disease": "ILI",
-    "cases": 7017
+    "cases": 6
   },
   {
     "epi_week": "2025-12-29",
     "disease": "MALARIA",
-    "cases": 1830
+    "cases": 1
   }
 ]
