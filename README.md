@@ -5,13 +5,17 @@
 Course: CSE 4345 — Big Data Analytics | Spring 2026  
 Institution: Department of CSE, Premier University, Chittagong
 
-## Group
+## Collaborators
 
-| Name | Student ID | Primary responsibility |
+| Name | GitHub profile | Primary responsibility |
 |---|---|---|
-| Pritum Kumar Shill |  | Data generator, PySpark ingestion, lakehouse, data quality, and end-to-end live system deployment/integration |
-| Rajesh Das Joy |  | Outbreak detection, forecasting and resource allocation |
-| Sajid Bin Kamal |  | D3 dashboard, testing and documentation |
+| Pritum Kumar Shill | [@pritum120753](https://github.com/pritum120753) | Data generator, PySpark ingestion, lakehouse, data quality, and end-to-end live system deployment/integration |
+| Rajesh Das Joy | [@RajeshDas57](https://github.com/RajeshDas57) | Outbreak detection, forecasting and resource allocation |
+| Mohammad Sajid Bin Kamal | [@mdsajidbin](https://github.com/mdsajidbin) | D3 dashboard, testing and documentation |
+
+## Course Advisor
+
+[Rokan Uddin Faruqui](https://github.com/rufaruqui)
 
 ## Live application
 
@@ -162,4 +166,3 @@ GitHub Actions runs the test suite on pushes and pull requests to `main`. The CI
 - [IEEE final report](docs/EpiScope_IEEE_Final_Report.pdf)
 - [Presentation](docs/EpiScope_Presentation.pptx)
 - [AI usage disclosure](AI_USAGE.md)
-
