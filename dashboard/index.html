@@ -10,8 +10,8 @@
 // 6. BANGLADESH DISTRICT CHOROPLETH MAP
 console.log("MAP SCRIPT STARTED");
 Promise.all([
- d3.json("../data/geo/bangladesh_districts_simplified.geojson"),
- d3.json("../data/analytics/latest_alerts.json")
+ d3.json("/data/geo/bangladesh_districts_simplified.geojson"),
+ d3.json("https://episcope-63hk.onrender.com/api/v1/alerts")
 ]).then(([geo, alertData]) => {
  const totals = d3.rollup(
   alertData,
@@ -194,7 +194,7 @@ function showError(selector,message){
 }
 
 // Load latest alert data
-d3.json("../data/analytics/latest_alerts.json")
+d3.json("https://episcope-63hk.onrender.com/api/v1/alerts")
 .then(data=>{
 
  if(!Array.isArray(data)||data.length===0){
@@ -255,7 +255,7 @@ d3.json("../data/analytics/latest_alerts.json")
  // 2. WEEKLY DISEASE TREND
  // ---------------------------------
 
- d3.json("../data/analytics/weekly_trend.json")
+ d3.json("https://episcope-63hk.onrender.com/api/v1/weekly-trend")
  .then(weeklyData => {
 
   const parseDate = d3.timeParse("%Y-%m-%d");
@@ -447,7 +447,7 @@ hs.selectAll("rect")
 // 5. RESOURCE ALLOCATION CHART
 // ---------------------------------
 
-d3.json("../data/analytics/allocation.json")
+d3.json("https://episcope-63hk.onrender.com/api/v1/allocation")
 .then(result=>{
 
  const entries=Object.entries(result.allocation||{})
