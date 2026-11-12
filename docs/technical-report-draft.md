@@ -1,7 +1,7 @@
 # EpiScope: A Big Data Surveillance, Forecasting and Response-Planning Platform for Bangladesh
 
 **CSE 4345 — Big Data Analytics, Spring 2026**  
-**Group members:** Pritum Kumar Shill (); Rajesh Das Joy (); Sajid Bin Kamal ()
+**Group members:** Pritum Kumar Shill; Rajesh Das Joy; Sajid Bin Kamal
 
 ## Abstract
 EpiScope is proposed as a district-level disease surveillance and response-planning platform for Bangladesh. It is designed to organize synthetic or appropriately licensed surveillance data into a Bronze/Silver/Gold lake, detect unusual disease activity, produce short-horizon forecasts and support transparent allocation of constrained response resources. The prototype demonstrates a configurable synthetic encounter generator, a PySpark batch pipeline, an explainable alert baseline, a seasonal-naive forecast baseline and a D3.js dashboard. All results must be populated from actual executions before submission. This is an academic prototype and is not suitable for clinical or operational decisions.
