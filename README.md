@@ -84,5 +84,4 @@ See `docs/requirement-traceability.md` for assignment requirement status and evi
 ## Deployment and integration
 The live release connects the deployed dashboard, API endpoints, and analytics data into one end-to-end academic prototype. The weekly disease trend shown online uses the report-aligned analytics output. All displayed data remain synthetic and illustrative; this deployment is not intended for real-world clinical or public-health operational decisions.
 
-## AI use disclosure
-Complete `AI_USAGE.md` with the tools, prompts, generated sections, and human review performed by each member. Verify every generated code path before submission.
+
