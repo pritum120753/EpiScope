@@ -19,6 +19,8 @@ Institution: Department of CSE, Premier University, Chittagong
 
 The hosted dashboard is served from `site/index.html` and retrieves its analytics from the API. The current deployment uses synthetic, aggregated demonstration data. It is an academic prototype—not an official Bangladesh public-health surveillance service.
 
+**End-to-end live deployment:** The complete EpiScope academic workflow is published as a live web application, connecting the hosted dashboard to the API and its analytics outputs. The deployed experience brings together the data-generation and processing work, lakehouse/analytics pipeline, and dashboard visualizations in one accessible project.
+
 **Availability note:** The API is hosted on a free service tier and may take time to respond after periods of inactivity. A delayed first response does not necessarily mean the dashboard is broken.
 
 ## What this repository contains
@@ -79,8 +81,8 @@ The pipeline writes batch-specific immutable Bronze data. Silver/Gold outputs ar
 ## Requirement traceability
 See `docs/requirement-traceability.md` for assignment requirement status and evidence. `docs/experiment-log.md` is intentionally blank until experiments are actually run.
 
-## Team workflow
-Each member should commit meaningful work under their assigned area, review another member's work, and be able to explain the whole pipeline. Add actual contribution dates and evidence to `docs/contribution-matrix.md`.
+## Deployment and integration
+The live release connects the deployed dashboard, API endpoints, and analytics data into one end-to-end academic prototype. The weekly disease trend shown online uses the report-aligned analytics output. All displayed data remain synthetic and illustrative; this deployment is not intended for real-world clinical or public-health operational decisions.
 
 ## AI use disclosure
 Complete `AI_USAGE.md` with the tools, prompts, generated sections, and human review performed by each member. Verify every generated code path before submission.
