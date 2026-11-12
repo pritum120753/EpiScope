@@ -15,10 +15,16 @@ def main():
     parser.add_argument("--batch-id", default="batch_demo")
     parser.add_argument(
         "--salt",
-        default=os.environ.get("EPISCOPE_HASH_SALT", "change-this-demo-salt")
+        default=os.environ.get("EPISCOPE_HASH_SALT")
     )
     args = parser.parse_args()
-        # Track processed batches to prevent duplicate processing
+    if not args.salt:
+        raise SystemExit(
+            "A non-empty EPISCOPE_HASH_SALT environment variable or --salt argument is required. "
+            "Do not use a predictable default salt, especially with real records."
+        )
+
+    # Track processed batches to prevent duplicate processing
     os.makedirs(args.output, exist_ok=True)
 
     manifest_path = os.path.join(
