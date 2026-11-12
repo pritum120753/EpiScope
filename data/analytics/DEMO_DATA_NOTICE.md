@@ -1,1 +1,9 @@
-These JSON files are illustrative synthetic demo fixtures added only to make the hosted dashboard render while the full PySpark pipeline has not yet been run for deployment. They are not outputs from analytics/run_analytics.py, are not observed public-health data, and must not be used for clinical, public-health operational, or real resource-allocation decisions. Replace these files with the actual outputs of the EpiScope generator, Spark pipeline, and analytics job when those are run.
+# Synthetic demo data notice
+
+The JSON files in this directory are precomputed, synthetic demonstration artifacts used by the hosted EpiScope API so that the live dashboard can display example analytics.
+
+The weekly trend artifact was selected from the report-aligned synthetic analytics output for consistency with the project report. These files are static published artifacts: the hosted API reads and serves them; it does not generate new data or run the full PySpark pipeline for each request.
+
+They are not observed, official, or live public-health records from Bangladesh. They must not be used for clinical decisions, public-health operations, outbreak response, or real resource allocation.
+
+To refresh the hosted demo, run and validate the local generator, PySpark pipeline and analytics jobs, review the resulting outputs, then publish the intended synthetic analytics artifacts through the repository deployment workflow. Document the source, generation parameters and commit for each refresh.
