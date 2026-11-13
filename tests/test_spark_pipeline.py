@@ -251,6 +251,7 @@ def test_pipeline_requires_a_strong_hash_salt(tmp_path, monkeypatch, capsys):
 def test_pipeline_rejects_unsafe_batch_id_before_creating_output(
     tmp_path,
     monkeypatch,
+    capsys,
 ):
     output_path = tmp_path / "lake"
     monkeypatch.setattr(
