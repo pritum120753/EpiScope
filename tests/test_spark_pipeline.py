@@ -197,6 +197,7 @@ def test_pipeline_creates_and_validates_all_lakehouse_layers(
 def test_pipeline_refuses_to_process_the_same_batch_twice(
     tmp_path,
     monkeypatch,
+    capsys,
 ):
     output_path = tmp_path / "lake"
     output_path.mkdir()
@@ -225,7 +226,7 @@ def test_pipeline_refuses_to_process_the_same_batch_twice(
 
 
 
-def test_pipeline_requires_a_strong_hash_salt(tmp_path, monkeypatch):
+def test_pipeline_requires_a_strong_hash_salt(tmp_path, monkeypatch, capsys):
     monkeypatch.delenv("EPISCOPE_HASH_SALT", raising=False)
     monkeypatch.setattr(
         sys,
@@ -241,8 +242,10 @@ def test_pipeline_requires_a_strong_hash_salt(tmp_path, monkeypatch):
         ],
     )
 
-    with pytest.raises(SystemExit, match="EPISCOPE_HASH_SALT"):
+    with pytest.raises(SystemExit):
         run_pipeline.main()
+
+    assert "EPISCOPE_HASH_SALT" in capsys.readouterr().err
 
 
 def test_pipeline_rejects_unsafe_batch_id_before_creating_output(
@@ -264,14 +267,16 @@ def test_pipeline_rejects_unsafe_batch_id_before_creating_output(
         ],
     )
 
-    with pytest.raises(SystemExit, match="safe letters"):
+    with pytest.raises(SystemExit):
         run_pipeline.main()
+
+    assert "safe letters" in capsys.readouterr().err
 
     assert not output_path.exists()
 
 
 
-def test_pipeline_rejects_example_placeholder_salt(tmp_path, monkeypatch):
+def test_pipeline_rejects_example_placeholder_salt(tmp_path, monkeypatch, capsys):
     monkeypatch.setenv(
         "EPISCOPE_HASH_SALT",
         "replace-with-a-long-random-secret",
@@ -290,5 +295,7 @@ def test_pipeline_rejects_example_placeholder_salt(tmp_path, monkeypatch):
         ],
     )
 
-    with pytest.raises(SystemExit, match="EPISCOPE_HASH_SALT"):
+    with pytest.raises(SystemExit):
         run_pipeline.main()
+
+    assert "EPISCOPE_HASH_SALT" in capsys.readouterr().err
