@@ -42,7 +42,11 @@ def main():
             f"Batch '{args.batch_id}' already processed. Skipping."
         )
 
-    if not args.salt or len(args.salt) < 32:
+    if (
+        not args.salt
+        or len(args.salt) < 32
+        or args.salt in {"replace-with-a-long-random-secret", "change-this-demo-salt"}
+    ):
         parser.error(
             "Set EPISCOPE_HASH_SALT to a unique secret of at least 32 characters "
             "or pass --salt; the insecure demo fallback has been removed."
