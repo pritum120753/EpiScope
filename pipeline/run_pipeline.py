@@ -4,6 +4,7 @@
 import argparse
 import os
 import json
+import re
 
 from pyspark.sql import SparkSession, functions as F
 
@@ -15,10 +16,15 @@ def main():
     parser.add_argument("--batch-id", default="batch_demo")
     parser.add_argument(
         "--salt",
-        default=os.environ.get("EPISCOPE_HASH_SALT", "change-this-demo-salt")
+        default=os.environ.get("EPISCOPE_HASH_SALT")
     )
     args = parser.parse_args()
-        # Track processed batches to prevent duplicate processing
+
+    # Batch IDs become directory names; reject traversal and ambiguous paths.
+    if not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9._-]{0,127}", args.batch_id):
+        parser.error("--batch-id must be 1-128 safe letters, numbers, dots, underscores, or hyphens")
+
+    # Track processed batches to prevent duplicate processing.
     os.makedirs(args.output, exist_ok=True)
 
     manifest_path = os.path.join(
@@ -35,6 +41,14 @@ def main():
         raise SystemExit(
             f"Batch '{args.batch_id}' already processed. Skipping."
         )
+
+    if not args.salt or len(args.salt) < 32:
+        parser.error(
+            "Set EPISCOPE_HASH_SALT to a unique secret of at least 32 characters "
+            "or pass --salt; the insecure demo fallback has been removed."
+        )
+    if not os.path.isfile(args.input):
+        parser.error(f"Input file does not exist or is not a file: {args.input}")
 
     spark = (
     SparkSession.builder
