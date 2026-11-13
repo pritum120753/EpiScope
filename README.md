@@ -116,6 +116,8 @@ python pipeline/run_pipeline.py --input data/raw/encounters.csv --output data/la
 python analytics/run_analytics.py --gold data/lake/gold --output data/analytics-local
 ```
 
+Both Spark commands accept `--master` to select a Spark deployment target. You can also set `SPARK_MASTER` in the shell or hosting environment; the defaults remain local mode for reproducible development. For example, use `--master 'local[*]'` to use all local CPU cores, or provide your cluster's Spark master URL when running in an appropriately configured environment.
+
 The pipeline writes local batch outputs. The API deployment does not automatically execute these commands. Publish reviewed analytics artifacts through the deployment process when updating the hosted demo.
 
 ### View a dashboard locally
