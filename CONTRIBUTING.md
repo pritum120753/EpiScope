@@ -42,6 +42,7 @@ Then check `/health`, `/api/v1/status`, and the relevant API route. Changes to S
 ## Pull request guidelines
 
 - Use a focused branch and keep each pull request limited to one logical change.
+- Use a concise, specific pull request title that follows the commit-message convention below.
 - Explain the problem, the approach, and any trade-offs in the pull request description.
 - Add or update tests for changed behavior.
 - Update the README or documentation when setup, behavior, data assumptions, or limitations change.
@@ -58,11 +59,39 @@ Hashing or pseudonymization alone does not guarantee anonymity. Do not weaken ex
 
 ## Commit messages
 
-Use clear, imperative commit messages, for example:
+Use the Conventional Commits format:
 
-- `Add API endpoint tests`
-- `Document pipeline batch recovery behavior`
-- `Fix district normalization in synthetic generator`
+```text
+<type>(optional-scope): <imperative summary>
+```
+
+Choose a type that describes the change:
+
+- `feat`: add or change user-facing functionality.
+- `fix`: correct a defect.
+- `docs`: change documentation.
+- `test`: add or update tests.
+- `ci`: change continuous-integration workflows.
+- `build`: change dependencies or build configuration.
+- `security`: make a security-related change.
+- `deploy`: change deployment configuration.
+- `refactor`: restructure code without changing behavior.
+- `perf`: improve performance.
+- `chore`: perform maintenance that does not fit another type.
+
+Examples for EpiScope:
+
+- `feat(api): add the weekly trend endpoint`
+- `fix(pipeline): quarantine rows with null data-quality results`
+- `test(spark): cover the Bronze-to-Gold pipeline`
+- `ci: run Ruff, compileall, and pytest`
+- `security: audit pinned Python dependencies`
+- `deploy: support HEAD health checks on Render`
+- `docs: clarify synthetic demo data limitations`
+
+Keep the summary specific, use the imperative mood, and aim for 72 characters or fewer. Avoid vague titles such as `Update README.md`, repeated generic titles, and messages that describe only a filename. Add a commit body when reviewers need more context about the reason, implementation, or validation.
+
+For squash merges, use the same format in the pull request title so the resulting commit message remains descriptive.
 
 ## Review and merge
 
