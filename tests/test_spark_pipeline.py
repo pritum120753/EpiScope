@@ -1,0 +1,201 @@
+import csv
+import hashlib
+import json
+import sys
+from pathlib import Path
+
+import pytest
+from pyspark.sql import SparkSession
+
+from pipeline import run_pipeline
+
+
+CSV_COLUMNS = [
+    "encounter_id",
+    "patient_id",
+    "district",
+    "facility_id",
+    "disease",
+    "icd10",
+    "onset_date",
+    "report_date",
+    "age",
+    "sex",
+    "lab_confirmed",
+    "admitted",
+    "outcome",
+    "batch_id",
+]
+
+
+def write_test_input(path: Path) -> None:
+    valid_record = {
+        "encounter_id": "ENC000000000001",
+        "patient_id": "patient-001",
+        "district": "Dhaka",
+        "facility_id": "FAC0001",
+        "disease": "DENGUE",
+        "icd10": "A90",
+        "onset_date": "2025-01-01",
+        "report_date": "2025-01-03",
+        "age": "35",
+        "sex": "F",
+        "lab_confirmed": "true",
+        "admitted": "false",
+        "outcome": "RECOVERED",
+        "batch_id": "integration-test",
+    }
+    duplicate_record = {
+        **valid_record,
+        "patient_id": "patient-duplicate",
+        "report_date": "2025-01-04",
+    }
+    invalid_record = {
+        **valid_record,
+        "encounter_id": "ENC000000000002",
+        "patient_id": "patient-invalid",
+        "age": "130",
+    }
+
+    with path.open("w", newline="", encoding="utf-8") as csv_file:
+        writer = csv.DictWriter(csv_file, fieldnames=CSV_COLUMNS)
+        writer.writeheader()
+        writer.writerows([valid_record, duplicate_record, invalid_record])
+
+
+def run_pipeline_batch(
+    monkeypatch,
+    input_path: Path,
+    output_path: Path,
+    batch_id: str,
+    salt: str,
+) -> None:
+    monkeypatch.setenv("SPARK_LOCAL_IP", "127.0.0.1")
+    monkeypatch.setattr(
+        sys,
+        "argv",
+        [
+            "run_pipeline.py",
+            "--input",
+            str(input_path),
+            "--output",
+            str(output_path),
+            "--batch-id",
+            batch_id,
+            "--salt",
+            salt,
+        ],
+    )
+    run_pipeline.main()
+
+
+def test_pipeline_creates_and_validates_all_lakehouse_layers(
+    tmp_path,
+    monkeypatch,
+):
+    input_path = tmp_path / "encounters.csv"
+    output_path = tmp_path / "lake"
+    batch_id = "ci-integration-001"
+    salt = "ci-integration-test-salt"
+    write_test_input(input_path)
+
+    run_pipeline_batch(
+        monkeypatch,
+        input_path,
+        output_path,
+        batch_id,
+        salt,
+    )
+
+    bronze_path = output_path / "bronze" / batch_id
+    silver_path = output_path / "silver"
+    gold_path = output_path / "gold"
+    quarantine_path = output_path / "quarantine"
+
+    assert bronze_path.is_dir()
+    assert silver_path.is_dir()
+    assert gold_path.is_dir()
+    assert quarantine_path.is_dir()
+
+    manifest = json.loads(
+        (output_path / "processed_batches.json").read_text(encoding="utf-8")
+    )
+    assert manifest == [batch_id]
+
+    quality_report = json.loads(
+        (output_path / "dq_quality_report.json").read_text(encoding="utf-8")
+    )
+    assert quality_report["total_rules"] == 12
+    failed_rules = {
+        rule["rule"]: rule["failed_records"]
+        for rule in quality_report["rules"]
+    }
+    assert failed_rules["DQ05_invalid_age"] == 1
+    assert all(
+        failed_rules[rule] == 0
+        for rule in failed_rules
+        if rule != "DQ05_invalid_age"
+    )
+
+    spark = (
+        SparkSession.builder
+        .appName("EpiScopePipelineIntegrationAssertions")
+        .master("local[2]")
+        .config("spark.ui.enabled", "false")
+        .getOrCreate()
+    )
+    try:
+        bronze = spark.read.parquet(str(bronze_path))
+        silver = spark.read.parquet(str(silver_path))
+        gold = spark.read.parquet(str(gold_path))
+        quarantine = spark.read.parquet(str(quarantine_path))
+
+        assert bronze.count() == 3
+        assert silver.count() == 1
+        assert gold.count() == 1
+        assert quarantine.count() == 1
+
+        silver_row = silver.first()
+        expected_hash = hashlib.sha256(
+            ("patient-001" + salt).encode()
+        ).hexdigest()
+        assert silver_row["patient_hash"] == expected_hash
+        assert "patient_id" not in silver.columns
+        assert "age" not in silver.columns
+        assert silver_row["age_band"] == "15-49"
+
+        quarantine_row = quarantine.first()
+        assert quarantine_row["encounter_id"] == "ENC000000000002"
+        assert "DQ05_invalid_age" in quarantine_row["quarantine_reason"]
+    finally:
+        spark.stop()
+
+
+def test_pipeline_refuses_to_process_the_same_batch_twice(
+    tmp_path,
+    monkeypatch,
+):
+    output_path = tmp_path / "lake"
+    output_path.mkdir()
+    manifest = output_path / "processed_batches.json"
+    manifest.write_text(
+        json.dumps(["already-processed"]),
+        encoding="utf-8",
+    )
+
+    monkeypatch.setattr(
+        sys,
+        "argv",
+        [
+            "run_pipeline.py",
+            "--input",
+            str(tmp_path / "unused.csv"),
+            "--output",
+            str(output_path),
+            "--batch-id",
+            "already-processed",
+        ],
+    )
+
+    with pytest.raises(SystemExit, match="already processed"):
+        run_pipeline.main()
