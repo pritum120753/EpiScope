@@ -166,3 +166,13 @@ GitHub Actions runs the test suite on pushes and pull requests to `main`. The CI
 - [IEEE final report](docs/EpiScope_IEEE_Final_Report.pdf)
 - [Presentation](docs/EpiScope_Presentation.pptx)
 - [AI usage disclosure](AI_USAGE.md)
+
+## Contributing and project policies
+
+- [Contributing guide](CONTRIBUTING.md)
+- [Code of Conduct](CODE_OF_CONDUCT.md)
+- [Security policy](SECURITY.md)
+- [Changelog](CHANGELOG.md)
+- [AI usage disclosure](AI_USAGE.md)
+
+Please follow these policies when proposing changes or reporting issues.
