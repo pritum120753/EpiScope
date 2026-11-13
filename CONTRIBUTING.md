@@ -20,8 +20,7 @@ python -m venv .venv
 # macOS / Linux
 source .venv/bin/activate
 
-python -m pip install -r requirements.txt
-python -m pip install -r requirements-web.txt
+python -m pip install -r requirements-dev.txt
 ```
 
 ## Run checks
