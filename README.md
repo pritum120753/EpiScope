@@ -97,6 +97,12 @@ source .venv/bin/activate
 pip install -r requirements.txt
 ```
 
+### Environment configuration
+
+See [`.env.example`](.env.example) for the environment variables recognized by the pipeline and API.
+
+The application does not automatically load a local `.env` file. Set variables in your shell or hosting provider's environment settings. Do not commit real secret values. The pipeline currently has a demo fallback for `EPISCOPE_HASH_SALT`; replace it with a unique high-entropy value before processing any approved non-demo dataset. EpiScope's current repository and hosted artifacts remain a synthetic academic prototype.
+
 ### Generate a small synthetic dataset
 
 ```bash
@@ -166,3 +172,13 @@ GitHub Actions runs the test suite on pushes and pull requests to `main`. The CI
 - [IEEE final report](docs/EpiScope_IEEE_Final_Report.pdf)
 - [Presentation](docs/EpiScope_Presentation.pptx)
 - [AI usage disclosure](AI_USAGE.md)
+
+## Contributing and project policies
+
+- [Contributing guide](CONTRIBUTING.md)
+- [Code of Conduct](CODE_OF_CONDUCT.md)
+- [Security policy](SECURITY.md)
+- [Changelog](CHANGELOG.md)
+- [AI usage disclosure](AI_USAGE.md)
+
+Please follow these policies when proposing changes or reporting issues.

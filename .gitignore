@@ -9,3 +9,8 @@ data/*
 !data/geo/
 data/geo/*
 !data/geo/bangladesh_districts_simplified.geojson
+
+# Local environment files and secrets
+.env
+.env.*
+!.env.example
