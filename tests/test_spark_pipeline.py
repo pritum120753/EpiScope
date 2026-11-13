@@ -268,3 +268,27 @@ def test_pipeline_rejects_unsafe_batch_id_before_creating_output(
         run_pipeline.main()
 
     assert not output_path.exists()
+
+
+
+def test_pipeline_rejects_example_placeholder_salt(tmp_path, monkeypatch):
+    monkeypatch.setenv(
+        "EPISCOPE_HASH_SALT",
+        "replace-with-a-long-random-secret",
+    )
+    monkeypatch.setattr(
+        sys,
+        "argv",
+        [
+            "run_pipeline.py",
+            "--input",
+            str(tmp_path / "unused.csv"),
+            "--output",
+            str(tmp_path / "lake"),
+            "--batch-id",
+            "placeholder-check",
+        ],
+    )
+
+    with pytest.raises(SystemExit, match="EPISCOPE_HASH_SALT"):
+        run_pipeline.main()
