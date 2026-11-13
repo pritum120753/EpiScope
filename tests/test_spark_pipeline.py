@@ -1,4 +1,5 @@
 import csv
+import hashlib
 import json
 import sys
 from pathlib import Path
@@ -155,7 +156,7 @@ def test_pipeline_creates_and_validates_all_lakehouse_layers(
         assert quarantine.count() == 1
 
         silver_row = silver.first()
-        expected_hash = __import__("hashlib").sha256(
+        expected_hash = hashlib.sha256(
             ("patient-001" + salt).encode()
         ).hexdigest()
         assert silver_row["patient_hash"] == expected_hash
