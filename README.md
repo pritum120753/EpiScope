@@ -166,3 +166,19 @@ GitHub Actions runs the test suite on pushes and pull requests to `main`. The CI
 - [IEEE final report](docs/EpiScope_IEEE_Final_Report.pdf)
 - [Presentation](docs/EpiScope_Presentation.pptx)
 - [AI usage disclosure](AI_USAGE.md)
+
+## Project governance and contributing
+
+- [Contributing guidelines](CONTRIBUTING.md)
+- [Code of Conduct](CODE_OF_CONDUCT.md)
+- [Security policy and vulnerability reporting](SECURITY.md)
+- [Changelog](CHANGELOG.md)
+- [AI usage disclosure](AI_USAGE.md)
+- [Pull request template](.github/PULL_REQUEST_TEMPLATE.md)
+
+Bug reports and feature proposals can be submitted using the repository's GitHub issue templates. Please use synthetic or non-sensitive examples only.
+
+## License
+
+No license file is currently included. Until the project maintainers select and add a license, do not assume that the source code or project materials are available for redistribution, modification, or commercial reuse. Contact the repository owner for permission.
+
