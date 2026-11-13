@@ -27,6 +27,9 @@ jobs:
       - name: Install development and test dependencies
         run: python -m pip install -r requirements-dev.txt
 
+      - name: Lint Python code
+        run: python -m ruff check app.py analytics generator pipeline tests
+
       - name: Compile Python sources
         run: python -m compileall -q app.py analytics generator pipeline tests
 
