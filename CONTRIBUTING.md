@@ -16,7 +16,7 @@ The project uses Python 3.10 or 3.11. The Spark pipeline requires Java 11 or 17.
 ```bash
 python -m venv .venv
 # Windows PowerShell
-.venv\\Scripts\\Activate.ps1
+.venv\Scripts\Activate.ps1
 # macOS / Linux
 source .venv/bin/activate
 
