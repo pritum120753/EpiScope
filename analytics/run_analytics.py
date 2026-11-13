@@ -16,6 +16,11 @@ def main():
 
     parser.add_argument("--gold", required=True)
     parser.add_argument("--output", required=True)
+    parser.add_argument(
+        "--master",
+        default=os.environ.get("SPARK_MASTER", "local[*]"),
+        help="Spark master URL (also configurable with SPARK_MASTER)",
+    )
     parser.add_argument("--budget", type=int, default=10000)
     parser.add_argument("--equity-floor", type=float, default=0.05)
 
@@ -26,7 +31,7 @@ def main():
     spark = (
         SparkSession.builder
         .appName("EpiScopeAnalytics")
-        .master("local[*]")
+        .master(args.master)
         .config("spark.hadoop.fs.defaultFS", "file:///")
         .config("spark.sql.shuffle.partitions", "8")
         .config("spark.sql.adaptive.enabled", "true")
