@@ -136,10 +136,12 @@ def main():
                 )
         }
 
+        # Treat SQL NULL results as failed checks so invalid rows are
+        # consistently routed to quarantine instead of disappearing.
         valid = F.lit(True)
 
         for rule_condition in dq_rules.values():
-            valid = valid & rule_condition
+            valid = valid & F.coalesce(rule_condition, F.lit(False))
 
                 # Report and save individual DQ rule results
         dq_results = []
