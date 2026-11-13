@@ -1,0 +1,83 @@
+import csv
+import sys
+
+import pytest
+
+from generator import generate
+
+
+EXPECTED_COLUMNS = [
+    "encounter_id",
+    "patient_id",
+    "district",
+    "facility_id",
+    "disease",
+    "icd10",
+    "onset_date",
+    "report_date",
+    "age",
+    "sex",
+    "lab_confirmed",
+    "admitted",
+    "outcome",
+    "batch_id",
+]
+
+
+def run_generator(monkeypatch, output_path, *extra_args):
+    monkeypatch.setattr(
+        sys,
+        "argv",
+        [
+            "generate.py",
+            "--output",
+            str(output_path),
+            "--rows",
+            "25",
+            "--chunk-size",
+            "7",
+            "--seed",
+            "4345",
+            *extra_args,
+        ],
+    )
+    generate.main()
+
+
+def test_generator_writes_expected_schema_and_row_count(tmp_path, monkeypatch):
+    output_path = tmp_path / "encounters.csv"
+
+    run_generator(monkeypatch, output_path)
+
+    with output_path.open(newline="", encoding="utf-8") as csv_file:
+        reader = csv.DictReader(csv_file)
+        rows = list(reader)
+
+    assert reader.fieldnames == EXPECTED_COLUMNS
+    assert len(rows) == 25
+    assert all(row["batch_id"] == "seed_4345" for row in rows)
+    assert all(row["encounter_id"].startswith("ENC") for row in rows)
+
+
+def test_generator_output_is_deterministic_for_same_seed(tmp_path, monkeypatch):
+    first_output = tmp_path / "first.csv"
+    second_output = tmp_path / "second.csv"
+
+    run_generator(monkeypatch, first_output)
+    run_generator(monkeypatch, second_output)
+
+    assert first_output.read_bytes() == second_output.read_bytes()
+
+
+def test_generator_rejects_nonpositive_row_count(tmp_path, monkeypatch):
+    output_path = tmp_path / "invalid.csv"
+    monkeypatch.setattr(
+        sys,
+        "argv",
+        ["generate.py", "--output", str(output_path), "--rows", "0"],
+    )
+
+    with pytest.raises(SystemExit, match="rows must be positive"):
+        generate.main()
+
+    assert not output_path.exists()
