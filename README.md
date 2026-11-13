@@ -157,7 +157,7 @@ Runtime depends on hardware. See `docs/benchmark_results.md` for the recorded lo
 Run the local test suite with:
 
 ```bash
-pip install -r requirements.txt
+pip install -r requirements-dev.txt
 pytest -q
 ```
 
