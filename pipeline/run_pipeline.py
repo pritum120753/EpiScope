@@ -184,7 +184,7 @@ def main():
         ]
         dq_counts = df.agg(*dq_count_expressions).first().asDict()
 
-        for rule_name, rule_condition in dq_rules.items():
+        for rule_name in dq_rules:
             failed_count = int(dq_counts.get(rule_name) or 0)
             status = "PASS" if failed_count == 0 else "FAIL"
 
