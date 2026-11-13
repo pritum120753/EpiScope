@@ -56,11 +56,22 @@ def write_test_input(path: Path) -> None:
         "patient_id": "patient-invalid",
         "age": "130",
     }
+    missing_facility_record = {
+        **valid_record,
+        "encounter_id": "ENC000000000003",
+        "patient_id": "patient-missing-facility",
+        "facility_id": "",
+    }
 
     with path.open("w", newline="", encoding="utf-8") as csv_file:
         writer = csv.DictWriter(csv_file, fieldnames=CSV_COLUMNS)
         writer.writeheader()
-        writer.writerows([valid_record, duplicate_record, invalid_record])
+        writer.writerows([
+            valid_record,
+            duplicate_record,
+            invalid_record,
+            missing_facility_record,
+        ])
 
 
 def run_pipeline_batch(
@@ -130,11 +141,12 @@ def test_pipeline_creates_and_validates_all_lakehouse_layers(
         rule["rule"]: rule["failed_records"]
         for rule in quality_report["rules"]
     }
+    assert failed_rules["DQ04_missing_facility_id"] == 1
     assert failed_rules["DQ05_invalid_age"] == 1
     assert all(
         failed_rules[rule] == 0
         for rule in failed_rules
-        if rule != "DQ05_invalid_age"
+        if rule not in {"DQ04_missing_facility_id", "DQ05_invalid_age"}
     )
 
     spark = (
@@ -150,10 +162,10 @@ def test_pipeline_creates_and_validates_all_lakehouse_layers(
         gold = spark.read.parquet(str(gold_path))
         quarantine = spark.read.parquet(str(quarantine_path))
 
-        assert bronze.count() == 3
+        assert bronze.count() == 4
         assert silver.count() == 1
         assert gold.count() == 1
-        assert quarantine.count() == 1
+        assert quarantine.count() == 2
 
         silver_row = silver.first()
         expected_hash = hashlib.sha256(
@@ -164,9 +176,20 @@ def test_pipeline_creates_and_validates_all_lakehouse_layers(
         assert "age" not in silver.columns
         assert silver_row["age_band"] == "15-49"
 
-        quarantine_row = quarantine.first()
-        assert quarantine_row["encounter_id"] == "ENC000000000002"
-        assert "DQ05_invalid_age" in quarantine_row["quarantine_reason"]
+        quarantine_rows = {
+            row["encounter_id"]: row
+            for row in quarantine.collect()
+        }
+        assert set(quarantine_rows) == {
+            "ENC000000000002",
+            "ENC000000000003",
+        }
+        assert "DQ05_invalid_age" in quarantine_rows[
+            "ENC000000000002"
+        ]["quarantine_reason"]
+        assert "DQ04_missing_facility_id" in quarantine_rows[
+            "ENC000000000003"
+        ]["quarantine_reason"]
     finally:
         spark.stop()
 
