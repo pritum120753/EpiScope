@@ -36,7 +36,7 @@ For changes to the FastAPI application, run it locally and verify the health and
 
 ```bash
 uvicorn app:app --reload
-``
+```
 
 Then check `/health`, `/api/v1/status`, and the relevant API route. Changes to Spark processing should also be tested with a small synthetic input before attempting a large-scale run.
 
