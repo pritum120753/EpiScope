@@ -81,3 +81,64 @@ def test_generator_rejects_nonpositive_row_count(tmp_path, monkeypatch):
         generate.main()
 
     assert not output_path.exists()
+
+
+
+def test_generator_rejects_nonpositive_scale(tmp_path, monkeypatch):
+    output_path = tmp_path / "invalid-scale.csv"
+    monkeypatch.setattr(
+        sys,
+        "argv",
+        ["generate.py", "--output", str(output_path), "--scale", "-0.5"],
+    )
+
+    with pytest.raises(SystemExit, match="scale must be a finite positive number"):
+        generate.main()
+
+    assert not output_path.exists()
+
+
+def test_generator_rejects_nonpositive_chunk_size(tmp_path, monkeypatch):
+    output_path = tmp_path / "invalid-chunk.csv"
+    monkeypatch.setattr(
+        sys,
+        "argv",
+        [
+            "generate.py",
+            "--output",
+            str(output_path),
+            "--rows",
+            "10",
+            "--chunk-size",
+            "0",
+        ],
+    )
+
+    with pytest.raises(SystemExit, match="chunk-size must be positive"):
+        generate.main()
+
+    assert not output_path.exists()
+
+
+def test_generator_rejects_reversed_date_range(tmp_path, monkeypatch):
+    output_path = tmp_path / "invalid-dates.csv"
+    monkeypatch.setattr(
+        sys,
+        "argv",
+        [
+            "generate.py",
+            "--output",
+            str(output_path),
+            "--rows",
+            "10",
+            "--start",
+            "2025-12-31",
+            "--end",
+            "2025-01-01",
+        ],
+    )
+
+    with pytest.raises(SystemExit, match="end must be on or after"):
+        generate.main()
+
+    assert not output_path.exists()
