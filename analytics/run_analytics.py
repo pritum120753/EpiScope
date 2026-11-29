@@ -6,7 +6,6 @@ forecast baseline and illustrative resource allocation.
 import argparse
 import json
 import os
-from collections import defaultdict
 
 from pyspark.sql import SparkSession, functions as F, Window
 
