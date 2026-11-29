@@ -171,12 +171,13 @@ GitHub Actions runs the test suite on pushes and pull requests to `main`. The CI
 - [Requirement traceability](docs/requirement-traceability.md)
 - [Benchmark results](docs/benchmark_results.md)
 - [Experiment log](docs/experiment-log.md)
+- [IEEE-format academic final report](docs/EpiScope_IEEE_Final_Report.pdf)
 
 ## License and third-party materials
 
-Original EpiScope source code authored by the project team is released under the [MIT License](LICENSE). The MIT grant does not relicense third-party packages or datasets. Bangladesh ADM2 district-boundary attribution and its separate CC BY 3.0 IGO terms are documented in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) and the visible dashboard map credit. The academic PDF/PPTX course deliverables have been removed from the current source tree because redistribution rights were not documented.
+Original EpiScope source code authored by the project team is released under the [MIT License](LICENSE). The MIT grant does not relicense third-party packages or datasets. Bangladesh ADM2 district-boundary attribution and its separate CC BY 3.0 IGO terms are documented in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) and the visible dashboard map credit. The [IEEE-format academic final report](docs/EpiScope_IEEE_Final_Report.pdf) is retained in `docs/` as a project document. It is **not** covered by the MIT source-code license; reuse of any third-party figures, datasets, quotations or other embedded material remains subject to the original rights and terms. The PowerPoint presentation remains excluded pending separate redistribution review.
 
-**Public-release caveat:** the removed PDF/PPTX files remain in older branch and commit history until the documented all-refs history purge is completed. Do not make this repository public before that purge and the full-history security scan pass.
+**Public-release caveat:** the PDF is intentionally retained. The PowerPoint presentation remains in older branch and commit history until the documented all-refs history purge is completed. Do not make this repository public before the presentation purge, full-history security scan, and human review of the report's embedded materials are complete.
 
 ## Data attribution
 
