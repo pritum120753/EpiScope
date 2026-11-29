@@ -34,14 +34,33 @@ The repository copy's 64-feature count and ADM2 attribute schema align with the 
 
 The dashboard loads D3.js v7 from the official CDN at `https://d3js.org/d3.v7.min.js`; D3.js is not vendored into this repository. D3 has its own upstream license and notices. See the [D3 repository license](https://github.com/d3/d3/blob/main/LICENSE). Users who bundle or redistribute D3 should follow D3's license terms.
 
-## Academic report and presentation (removed from current tree)
+## Academic report (retained; separate rights review)
 
-The following course deliverables have been removed from the current source tree because the repository did not contain evidence clearing every embedded image, figure, course material, or other third-party component for public redistribution:
+The IEEE-format course report is retained at `docs/EpiScope_IEEE_Final_Report.pdf`. It is **not** included in the root MIT source-code license. The report remains subject to the report authors' and any third-party rights holders' terms.
 
-- `docs/EpiScope_IEEE_Final_Report.pdf`
-- `docs/EpiScope_Presentation.pptx`
+### Findings from visual review of the six-page report
 
-They are not covered by the MIT license and must not be re-added to a public release unless all required rights and attributions are documented. **Important:** the same binaries remain reachable through older Git commits and multiple existing branches. The all-refs history purge in [HISTORY_PURGE_REQUIRED.md](docs/HISTORY_PURGE_REQUIRED.md) is mandatory before repository visibility can safely change to Public.
+- Figure 2 (page 4) contains a Bangladesh ADM2 district-boundary map. The matching geoBoundaries metadata record is `BGD-ADM2-16705992`, boundary year 2020, with 64 administrative units; its underlying sources are Bangladesh Bureau of Statistics (BBS) and OCHA ROAP. The metadata states CC BY 3.0 IGO. The original PDF lacked a clear attribution beside this map. A separate revised review copy has been prepared with an in-caption attribution, a license URL, and a bibliography entry; the revised binary still needs to be copied into the repository before the repository's report is considered updated.
+- Figures 1 and 3-6 appear to be the project's own architecture/dashboard outputs, including charts derived from synthetic EpiScope data. The named authors must confirm that they created these figures and have permission to redistribute them.
+- The report describes an EARS-style alert baseline but its original bibliography omitted the EARS source. The revised review copy adds the Hutwagner et al. (2003) reference. This is a scholarly attribution fix, not a grant of copyright permission.
+- The remaining bibliography entries cite Apache Spark, D3, Farrington et al., Page, and Apache Parquet. The visual review did not identify copied third-party photographs or logos.
+
+**Outstanding before public redistribution:** obtain written consent from all report co-authors; confirm Premier University/course rules do not reserve or restrict redistribution; verify all diagrams/charts are author-created or separately cleared; and confirm the displayed third-author name ("Sajid Bin Kamal") matches the project copyright holder listed in `LICENSE` ("Mohammad Sajid Bin Kamal"). This review is a source-and-attribution check, not a legal opinion or proof that all rights have been cleared.
+
+### Bangladesh district-map source
+
+- Dataset: geoBoundaries gbOpen Bangladesh ADM2, boundary ID `BGD-ADM2-16705992`
+- Underlying sources: Bangladesh Bureau of Statistics (BBS) and OCHA ROAP
+- Boundary year represented: 2020; 64 administrative units
+- License stated in the specific metadata record: CC BY 3.0 IGO
+- Metadata: https://www.geoboundaries.org/api/current/gbOpen/BGD/ADM2/
+- License: https://creativecommons.org/licenses/by/3.0/igo/
+
+CC BY 3.0 IGO permits redistribution and adaptation when its attribution conditions are followed, including credit, a link to the license, and an indication of changes. See the license deed.
+
+## Academic presentation (excluded; history purge required)
+
+`docs/EpiScope_Presentation.pptx` is excluded from the current main tree because public redistribution rights for all embedded material have not been documented. It remains reachable from older Git history and branch references. The all-refs history purge in [HISTORY_PURGE_REQUIRED.md](docs/HISTORY_PURGE_REQUIRED.md) is required before the repository can safely remain Public.
 
 ## Synthetic analytics artifacts
 
