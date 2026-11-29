@@ -14,3 +14,7 @@ data/geo/*
 .env
 .env.*
 !.env.example
+
+# Course deliverables excluded from the public source distribution until all reuse rights are cleared.
+docs/EpiScope_IEEE_Final_Report.pdf
+docs/EpiScope_Presentation.pptx
