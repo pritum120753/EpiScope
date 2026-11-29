@@ -1,0 +1,43 @@
+name: Full Git History Secret Scan
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+  schedule:
+    - cron: "17 4 * * 1"
+
+permissions:
+  contents: read
+
+jobs:
+  gitleaks:
+    name: Scan all reachable branches and commit history
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out full repository history and refs
+        uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+
+      - name: Download and verify Gitleaks
+        shell: bash
+        run: |
+          set -euo pipefail
+          version="8.30.1"
+          asset="gitleaks_${version}_linux_x64.tar.gz"
+          base="https://github.com/gitleaks/gitleaks/releases/download/v${version}"
+          curl --fail --silent --show-error --location "${base}/${asset}" --output "${asset}"
+          curl --fail --silent --show-error --location "${base}/gitleaks_${version}_checksums.txt" --output checksums.txt
+          grep "  ${asset}$" checksums.txt | sha256sum --check -
+          tar -xzf "${asset}" gitleaks
+          sudo install -m 0755 gitleaks /usr/local/bin/gitleaks
+          gitleaks version
+
+      - name: Scan every commit reachable from fetched branches and tags
+        run: gitleaks git --redact --verbose --log-opts="--all"
+
+      - name: Scan the current working tree
+        run: gitleaks dir --redact --verbose .

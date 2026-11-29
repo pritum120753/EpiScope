@@ -4,20 +4,25 @@
 
 EpiScope is an academic prototype that uses synthetic encounter data. It is not an official public-health service, clinical tool, or validated operational decision system.
 
-The project-authored source code is licensed under MIT. The MIT license is deliberately scoped to source code; see [THIRD_PARTY_NOTICES.md](../THIRD_PARTY_NOTICES.md) for exclusions and unresolved third-party materials.
+The project-authored source code is licensed under MIT. Third-party data and libraries retain their own terms; see [THIRD_PARTY_NOTICES.md](../THIRD_PARTY_NOTICES.md).
 
-## Required before making the repository public
+## Verified and completed in the current release-preparation branch
 
-- [ ] **GeoJSON provenance:** identify the source, version, download location, modifications, license, and required attribution for both copies of the district boundary file. If this cannot be verified, replace it with clearly licensed data or remove it from the repository and deployed site.
-- [ ] **Academic deliverables:** confirm all authors' rights to the PDF and PPTX and clear any embedded third-party images/figures/course material; otherwise remove them from the public release.
-- [ ] **History and secret review:** review the entire Git history, including deleted files, for credentials, API keys, private URLs, real patient data, or confidential material. Current `.gitignore` rules do not remove previously committed content.
-- [ ] **Maintainer sign-off:** confirm the named collaborators agree to the public release and the scoped MIT license. Preserve correct attribution.
-- [ ] **Public visibility:** after the checks above, the repository owner must change repository visibility to Public in GitHub Settings → General → Danger Zone → Change visibility. The connected GitHub actions available to this workspace can read and edit repository files and pull requests, but do not expose a repository-visibility setting action.
-- [ ] **Post-publication verification:** confirm the public repository page, LICENSE detection, CI, deployment, README links, and issue/PR templates after the visibility change.
+- [x] **GeoJSON source record and attribution:** the two repository copies contain 64 district features and the `ADM2_EN` / `ADM2_PCODE` attributes. These align with the official geoBoundaries gbOpen BGD ADM2 metadata: boundary ID `BGD-ADM2-16705992`, underlying sources BBS/OCHA ROAP, boundary year 2020, and CC BY 3.0 IGO. The data credit has been added to the notices and dashboard. A byte-for-byte checksum comparison to the upstream file was not possible in this environment, so no exact geometry identity is claimed.
+- [x] **Course deliverables removed from current tree:** `docs/EpiScope_IEEE_Final_Report.pdf` and `docs/EpiScope_Presentation.pptx` are deleted in this branch because public redistribution rights for embedded third-party material were not evidenced.
+- [x] **Full-history secret scan:** Gitleaks 8.30.1 ran against all fetched refs using `gitleaks git --log-opts="--all"` after a full-history checkout. On commit `b2aba4ba6b13d9541ac290b3ab641ff70d75f9dd`, it scanned 155 commits (about 1.90 MB) and the current working tree (about 1.23 MB); both scans reported `no leaks found`. This checks secret-like patterns, not all PHI/PII.
+- [x] **Current branch-tip inventory reviewed:** 20 existing branch tips were inspected. No raw CSV, Parquet, Excel, database, or credential-file artifacts were found by filename extension at those tips. Both course deliverables were present at all 20 branch tips before this cleanup change. This filename inventory is not a substitute for scanning file contents or every historical blob for personal/health data.
+
+## Mandatory blockers before changing repository visibility to Public
+
+- [ ] **Rewrite all Git history and refs:** remove both course deliverables from every branch and tag history. The current repository has 20 branches, and all 20 branch tips contained the PDF and PPTX before this change. Deleting them from the current branch alone does not remove historical copies. Follow [HISTORY_PURGE_REQUIRED.md](HISTORY_PURGE_REQUIRED.md). The main branch is protected, and this connected GitHub workflow cannot safely force-push or rewrite all refs.
+- [x] **Full-history secret scan:** the run above reported no leaks across the fetched history and current tree. Re-run it after the all-refs history rewrite and before public visibility; also rotate any credentials known to have been exposed in the past.
+- [ ] **Personal/health-data review:** Gitleaks detects secrets, not all patient or personal information. Review any historical datasets, binary documents, logs, screenshots, and attachments for PHI/PII. Do not rely on filename checks alone.
+- [ ] **Contributor sign-off:** the collaborators should confirm their consent to public release and attribution. The MIT license is already in the current main branch, but the owner should preserve a record of consent.
 
 ## CI evidence
 
-The allocation helper change in PR #29 previously passed the repository CI checks: Ruff, Python compileall, and 36 pytest tests; the Cloudflare Pages check also passed. This is evidence for that branch snapshot only, not a full Spark-scale integration or performance validation. Rerun checks after any release changes and do not report a check as passing unless GitHub Actions shows it passed for the final commit.
+PR #29 and its merge commit passed Ruff, Python compileall, and 36 pytest tests. The Cloudflare Pages check passed on the earlier PR snapshot. This is not a full Spark-scale integration or performance validation. This release-cleanup PR must pass its own checks and the new Gitleaks scan before the release review is complete.
 
 ## Scientific and engineering scope
 
@@ -25,7 +30,7 @@ The requirement matrix in [requirement-traceability.md](requirement-traceability
 
 ## Claude for Open Source application
 
-Anthropic's published program currently provides six months of Claude Ultra to approved applicants. It lists Maintainer/Contributor criteria (for example, 500 dependent repositories, 100 dependent packages, 200,000 monthly package downloads, 100 merged PRs into repositories the applicant does not own, 20 unique external merged-PR contributors, or an OpenSSF criticality score of at least 0.4). It also allows a discretionary Ecosystem Impact application.
+Anthropic's published program provides six months of Claude Ultra to approved applicants. It lists Maintainer/Contributor criteria (for example, 500 dependent repositories, 100 dependent packages, 200,000 monthly package downloads, 100 merged PRs into repositories the applicant does not own, 20 unique external merged-PR contributors, or an OpenSSF criticality score of at least 0.4). It also allows a discretionary Ecosystem Impact application.
 
 All applicants must also have a GitHub account in good standing at least two years old, public open-source activity in the previous 90 days, and maintain or contribute to an OSI-approved-licensed project. Meeting criteria does not guarantee approval. Review the current [official program page](https://claude.com/contact-sales/claude-for-oss) and [terms](https://www.anthropic.com/claude-for-oss-terms) at the time of application.
 

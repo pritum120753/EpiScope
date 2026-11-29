@@ -171,14 +171,16 @@ GitHub Actions runs the test suite on pushes and pull requests to `main`. The CI
 - [Requirement traceability](docs/requirement-traceability.md)
 - [Benchmark results](docs/benchmark_results.md)
 - [Experiment log](docs/experiment-log.md)
-- [IEEE final report](docs/EpiScope_IEEE_Final_Report.pdf)
-- [Presentation](docs/EpiScope_Presentation.pptx)
 
 ## License and third-party materials
 
-Original EpiScope source code authored by the project team is released under the [MIT License](LICENSE). The MIT grant applies to project source code only; it does not automatically relicense third-party packages, geographic boundary data, generated data artifacts, or academic report/presentation files. Review [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) before reusing or redistributing those materials.
+Original EpiScope source code authored by the project team is released under the [MIT License](LICENSE). The MIT grant does not relicense third-party packages or datasets. Bangladesh ADM2 district-boundary attribution and its separate CC BY 3.0 IGO terms are documented in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) and the visible dashboard map credit. The academic PDF/PPTX course deliverables have been removed from the current source tree because redistribution rights were not documented.
 
-**Release caveat:** the district-boundary GeoJSON currently has no verified source or license record in this repository. The GeoJSON and the academic PDF/PPTX are not covered by the MIT grant unless their rights and attribution are separately documented. Resolve this before treating the entire repository as a fully cleared public asset collection.
+**Public-release caveat:** the removed PDF/PPTX files remain in older branch and commit history until the documented all-refs history purge is completed. Do not make this repository public before that purge and the full-history security scan pass.
+
+## Data attribution
+
+Bangladesh district boundaries are represented by a 64-feature simplified ADM2 GeoJSON using `ADM2_EN` and `ADM2_PCODE`. Source metadata: geoBoundaries gbOpen Bangladesh ADM2, boundary ID `BGD-ADM2-16705992`, underlying sources Bangladesh Bureau of Statistics (BBS) and OCHA ROAP, represented year 2020, CC BY 3.0 IGO. See [third-party notices](THIRD_PARTY_NOTICES.md) for the attribution and source links. The repository copy is not claimed to be byte-for-byte identical to the current upstream download.
 
 ## Contributing and project policies
 
