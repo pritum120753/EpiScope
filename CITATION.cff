@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use EpiScope in research, teaching, or software evaluation, please cite this project."
+title: "EpiScope: A Big Data Disease Surveillance, Forecasting and Response-Planning Academic Prototype for Bangladesh"
+type: software
+authors:
+  - family-names: Shill
+    given-names: Pritum Kumar
+    affiliation: Department of CSE, Premier University
+  - family-names: Das Joy
+    given-names: Rajesh
+    affiliation: Department of CSE, Premier University
+  - family-names: Bin Kamal
+    given-names: Mohammad Sajid
+    affiliation: Department of CSE, Premier University
+repository-code: "https://github.com/pritum120753/EpiScope"
+license: MIT
+version: "0.1.0"
+keywords:
+  - Bangladesh
+  - disease surveillance
+  - synthetic data
+  - Apache Spark
+  - public health
+abstract: >-
+  EpiScope is an academic prototype demonstrating a synthetic-data batch
+  pipeline, district-level disease analytics, illustrative outbreak alerts,
+  baseline forecasting, resource-allocation scenarios, and an interactive
+  dashboard for Bangladesh. It is not validated for clinical or operational
+  public-health decisions.
