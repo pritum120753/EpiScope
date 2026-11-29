@@ -3,6 +3,7 @@
 import argparse
 import csv
 import hashlib
+import math
 import os
 import random
 from datetime import date, timedelta
@@ -55,18 +56,32 @@ def main():
     parser.add_argument("--id-offset", type=int, default=0)
     args = parser.parse_args()
 
-    row_count = (
-        args.rows
-        if args.rows is not None
-        else max(1000, int(25_000_000 * args.scale))
-    )
+    if args.rows is None:
+        if not math.isfinite(args.scale) or args.scale <= 0:
+            parser.error("--scale must be a finite positive number")
+        row_count = max(1000, int(25_000_000 * args.scale))
+    else:
+        row_count = args.rows
+
     if row_count < 1:
-        raise SystemExit("rows must be positive")
+        parser.error("--rows must be positive")
+    if args.chunk_size < 1:
+        parser.error("--chunk-size must be positive")
+    if args.seed < 0:
+        parser.error("--seed must be zero or greater")
+    if args.id_offset < 0:
+        parser.error("--id-offset must be zero or greater")
+
+    try:
+        start = date.fromisoformat(args.start)
+        end = date.fromisoformat(args.end)
+    except ValueError as exc:
+        parser.error(f"--start and --end must be valid ISO dates: {exc}")
+    if end < start:
+        parser.error("--end must be on or after --start")
 
     random.seed(args.seed)
     rng = np.random.default_rng(args.seed)
-    start = date.fromisoformat(args.start)
-    end = date.fromisoformat(args.end)
     span = (end - start).days
 
     os.makedirs(os.path.dirname(args.output) or ".", exist_ok=True)

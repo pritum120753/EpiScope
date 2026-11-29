@@ -107,7 +107,7 @@ def test_pipeline_creates_and_validates_all_lakehouse_layers(
     input_path = tmp_path / "encounters.csv"
     output_path = tmp_path / "lake"
     batch_id = "ci-integration-001"
-    salt = "ci-integration-test-salt"
+    salt = "ci-integration-test-salt-with-32chars"
     write_test_input(input_path)
 
     run_pipeline_batch(
@@ -197,6 +197,7 @@ def test_pipeline_creates_and_validates_all_lakehouse_layers(
 def test_pipeline_refuses_to_process_the_same_batch_twice(
     tmp_path,
     monkeypatch,
+    capsys,
 ):
     output_path = tmp_path / "lake"
     output_path.mkdir()
@@ -222,3 +223,80 @@ def test_pipeline_refuses_to_process_the_same_batch_twice(
 
     with pytest.raises(SystemExit, match="already processed"):
         run_pipeline.main()
+
+
+
+def test_pipeline_requires_a_strong_hash_salt(tmp_path, monkeypatch, capsys):
+    monkeypatch.delenv("EPISCOPE_HASH_SALT", raising=False)
+    monkeypatch.setattr(
+        sys,
+        "argv",
+        [
+            "run_pipeline.py",
+            "--input",
+            str(tmp_path / "unused.csv"),
+            "--output",
+            str(tmp_path / "lake"),
+            "--batch-id",
+            "salt-check",
+        ],
+    )
+
+    with pytest.raises(SystemExit):
+        run_pipeline.main()
+
+    assert "EPISCOPE_HASH_SALT" in capsys.readouterr().err
+
+
+def test_pipeline_rejects_unsafe_batch_id_before_creating_output(
+    tmp_path,
+    monkeypatch,
+    capsys,
+):
+    output_path = tmp_path / "lake"
+    monkeypatch.setattr(
+        sys,
+        "argv",
+        [
+            "run_pipeline.py",
+            "--input",
+            str(tmp_path / "unused.csv"),
+            "--output",
+            str(output_path),
+            "--batch-id",
+            "../outside",
+        ],
+    )
+
+    with pytest.raises(SystemExit):
+        run_pipeline.main()
+
+    assert "safe letters" in capsys.readouterr().err
+
+    assert not output_path.exists()
+
+
+
+def test_pipeline_rejects_example_placeholder_salt(tmp_path, monkeypatch, capsys):
+    monkeypatch.setenv(
+        "EPISCOPE_HASH_SALT",
+        "replace-with-a-long-random-secret",
+    )
+    monkeypatch.setattr(
+        sys,
+        "argv",
+        [
+            "run_pipeline.py",
+            "--input",
+            str(tmp_path / "unused.csv"),
+            "--output",
+            str(tmp_path / "lake"),
+            "--batch-id",
+            "placeholder-check",
+        ],
+    )
+
+    with pytest.raises(SystemExit):
+        run_pipeline.main()
+
+    assert "EPISCOPE_HASH_SALT" in capsys.readouterr().err

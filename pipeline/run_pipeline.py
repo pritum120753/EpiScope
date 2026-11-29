@@ -4,6 +4,7 @@
 import argparse
 import os
 import json
+import re
 
 from pyspark.sql import SparkSession, functions as F
 
@@ -14,11 +15,21 @@ def main():
     parser.add_argument("--output", required=True)
     parser.add_argument("--batch-id", default="batch_demo")
     parser.add_argument(
+        "--master",
+        default=os.environ.get("SPARK_MASTER", "local[2]"),
+        help="Spark master URL (also configurable with SPARK_MASTER)",
+    )
+    parser.add_argument(
         "--salt",
-        default=os.environ.get("EPISCOPE_HASH_SALT", "change-this-demo-salt")
+        default=os.environ.get("EPISCOPE_HASH_SALT")
     )
     args = parser.parse_args()
-        # Track processed batches to prevent duplicate processing
+
+    # Batch IDs become directory names; reject traversal and ambiguous paths.
+    if not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9._-]{0,127}", args.batch_id):
+        parser.error("--batch-id must be 1-128 safe letters, numbers, dots, underscores, or hyphens")
+
+    # Track processed batches to prevent duplicate processing.
     os.makedirs(args.output, exist_ok=True)
 
     manifest_path = os.path.join(
@@ -36,10 +47,22 @@ def main():
             f"Batch '{args.batch_id}' already processed. Skipping."
         )
 
+    if (
+        not args.salt
+        or len(args.salt) < 32
+        or args.salt in {"replace-with-a-long-random-secret", "change-this-demo-salt"}
+    ):
+        parser.error(
+            "Set EPISCOPE_HASH_SALT to a unique secret of at least 32 characters "
+            "or pass --salt; the insecure demo fallback has been removed."
+        )
+    if not os.path.isfile(args.input):
+        parser.error(f"Input file does not exist or is not a file: {args.input}")
+
     spark = (
     SparkSession.builder
     .appName("EpiScopePipeline")
-    .master("local[2]")
+    .master(args.master)
     .config("spark.hadoop.fs.defaultFS", "file:///")
     .config("spark.driver.memory", "1g")
     .config("spark.executor.memory", "1g")
@@ -148,11 +171,21 @@ def main():
 
         print("\n========== DQ Rule Results ==========")
 
-        for rule_name, rule_condition in dq_rules.items():
-            failed_count = df.filter(
-                ~F.coalesce(rule_condition, F.lit(False))
-            ).count()
+        # Evaluate every rule count in one aggregate pass instead of
+        # launching one full Spark scan per rule.
+        dq_count_expressions = [
+            F.sum(
+                F.when(
+                    ~F.coalesce(rule_condition, F.lit(False)),
+                    F.lit(1),
+                ).otherwise(F.lit(0))
+            ).alias(rule_name)
+            for rule_name, rule_condition in dq_rules.items()
+        ]
+        dq_counts = df.agg(*dq_count_expressions).first().asDict()
 
+        for rule_name in dq_rules:
+            failed_count = int(dq_counts.get(rule_name) or 0)
             status = "PASS" if failed_count == 0 else "FAIL"
 
             dq_results.append({

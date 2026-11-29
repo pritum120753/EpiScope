@@ -101,7 +101,7 @@ pip install -r requirements.txt
 
 See [`.env.example`](.env.example) for the environment variables recognized by the pipeline and API.
 
-The application does not automatically load a local `.env` file. Set variables in your shell or hosting provider's environment settings. Do not commit real secret values. The pipeline currently has a demo fallback for `EPISCOPE_HASH_SALT`; replace it with a unique high-entropy value before processing any approved non-demo dataset. EpiScope's current repository and hosted artifacts remain a synthetic academic prototype.
+The application does not automatically load a local `.env` file. Set variables in your shell or hosting provider's environment settings. Do not commit real secret values. The batch pipeline requires `EPISCOPE_HASH_SALT` (at least 32 characters) or an explicit `--salt` value; there is no built-in fallback. Generate a unique high-entropy secret and keep it outside Git. For Windows PowerShell, set it for the current session with `$env:EPISCOPE_HASH_SALT = "your-generated-secret-of-32-or-more-characters"`; on macOS/Linux, use `export EPISCOPE_HASH_SALT=...`. EpiScope's current repository and hosted artifacts remain a synthetic academic prototype.
 
 ### Generate a small synthetic dataset
 
@@ -115,6 +115,8 @@ python generator/generate.py --output data/raw/encounters.csv --rows 100000 --se
 python pipeline/run_pipeline.py --input data/raw/encounters.csv --output data/lake --batch-id demo-001
 python analytics/run_analytics.py --gold data/lake/gold --output data/analytics-local
 ```
+
+Both Spark commands accept `--master` to select a Spark deployment target. You can also set `SPARK_MASTER` in the shell or hosting environment; the defaults remain local mode for reproducible development. For example, use `--master 'local[*]'` to use all local CPU cores, or provide your cluster's Spark master URL when running in an appropriately configured environment.
 
 The pipeline writes local batch outputs. The API deployment does not automatically execute these commands. Publish reviewed analytics artifacts through the deployment process when updating the hosted demo.
 

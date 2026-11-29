@@ -69,7 +69,7 @@ def test_generator_output_is_deterministic_for_same_seed(tmp_path, monkeypatch):
     assert first_output.read_bytes() == second_output.read_bytes()
 
 
-def test_generator_rejects_nonpositive_row_count(tmp_path, monkeypatch):
+def test_generator_rejects_nonpositive_row_count(tmp_path, monkeypatch, capsys):
     output_path = tmp_path / "invalid.csv"
     monkeypatch.setattr(
         sys,
@@ -77,7 +77,75 @@ def test_generator_rejects_nonpositive_row_count(tmp_path, monkeypatch):
         ["generate.py", "--output", str(output_path), "--rows", "0"],
     )
 
-    with pytest.raises(SystemExit, match="rows must be positive"):
+    with pytest.raises(SystemExit):
         generate.main()
+
+    assert "rows must be positive" in capsys.readouterr().err
+    assert not output_path.exists()
+
+
+
+def test_generator_rejects_nonpositive_scale(tmp_path, monkeypatch, capsys):
+    output_path = tmp_path / "invalid-scale.csv"
+    monkeypatch.setattr(
+        sys,
+        "argv",
+        ["generate.py", "--output", str(output_path), "--scale", "-0.5"],
+    )
+
+    with pytest.raises(SystemExit):
+        generate.main()
+
+    assert "scale must be a finite positive number" in capsys.readouterr().err
+
+    assert not output_path.exists()
+
+
+def test_generator_rejects_nonpositive_chunk_size(tmp_path, monkeypatch, capsys):
+    output_path = tmp_path / "invalid-chunk.csv"
+    monkeypatch.setattr(
+        sys,
+        "argv",
+        [
+            "generate.py",
+            "--output",
+            str(output_path),
+            "--rows",
+            "10",
+            "--chunk-size",
+            "0",
+        ],
+    )
+
+    with pytest.raises(SystemExit):
+        generate.main()
+
+    assert "chunk-size must be positive" in capsys.readouterr().err
+
+    assert not output_path.exists()
+
+
+def test_generator_rejects_reversed_date_range(tmp_path, monkeypatch, capsys):
+    output_path = tmp_path / "invalid-dates.csv"
+    monkeypatch.setattr(
+        sys,
+        "argv",
+        [
+            "generate.py",
+            "--output",
+            str(output_path),
+            "--rows",
+            "10",
+            "--start",
+            "2025-12-31",
+            "--end",
+            "2025-01-01",
+        ],
+    )
+
+    with pytest.raises(SystemExit):
+        generate.main()
+
+    assert "end must be on or after" in capsys.readouterr().err
 
     assert not output_path.exists()
