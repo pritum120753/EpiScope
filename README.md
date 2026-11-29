@@ -81,7 +81,7 @@ The data-generation, Spark processing and analytics stages are batch workflows. 
 
 ### Requirements
 
-- Python 3.10 or 3.11 (CI uses Python 3.11)
+- Python 3.11.18 (pinned in `.python-version` and used by CI and Render)
 - Java 11 or 17 for Apache Spark
 - Dependencies from `requirements.txt`
 
