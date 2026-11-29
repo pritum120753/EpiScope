@@ -6,6 +6,10 @@ This project uses version tags for releases. The entries below describe reposito
 
 ## [Unreleased]
 
+### Added
+- MIT licensing for project-authored source code, with explicit third-party asset boundaries.
+- Open-source release checklist and third-party notices.
+
 ### Planned
 
 - Improve automated API, pipeline, and analytics test coverage.

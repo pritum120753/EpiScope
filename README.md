@@ -174,6 +174,12 @@ GitHub Actions runs the test suite on pushes and pull requests to `main`. The CI
 - [IEEE final report](docs/EpiScope_IEEE_Final_Report.pdf)
 - [Presentation](docs/EpiScope_Presentation.pptx)
 
+## License and third-party materials
+
+Original EpiScope source code authored by the project team is released under the [MIT License](LICENSE). The MIT grant applies to project source code only; it does not automatically relicense third-party packages, geographic boundary data, generated data artifacts, or academic report/presentation files. Review [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) before reusing or redistributing those materials.
+
+**Release caveat:** the district-boundary GeoJSON currently has no verified source or license record in this repository. The GeoJSON and the academic PDF/PPTX are not covered by the MIT grant unless their rights and attribution are separately documented. Resolve this before treating the entire repository as a fully cleared public asset collection.
+
 ## Contributing and project policies
 
 - [Contributing guide](CONTRIBUTING.md)

@@ -11,7 +11,7 @@ Thank you for your interest in improving EpiScope. Contributions should keep the
 
 ## Development environment
 
-The project uses Python 3.10 or 3.11. The Spark pipeline requires Java 11 or 17.
+Use the Python version pinned in `.python-version` (currently Python 3.11.18). The Spark pipeline requires Java 11 or 17.
 
 ```bash
 python -m venv .venv
