@@ -10,6 +10,8 @@ from collections import defaultdict
 
 from pyspark.sql import SparkSession, functions as F, Window
 
+from analytics.allocation import allocate_budget
+
 
 def main():
     parser = argparse.ArgumentParser()
@@ -26,6 +28,8 @@ def main():
 
     args = parser.parse_args()
 
+    # Validate allocation controls before starting an expensive Spark job.
+    allocate_budget([], args.budget, args.equity_floor)
     os.makedirs(args.output, exist_ok=True)
 
     spark = (
@@ -414,72 +418,8 @@ def main():
         spark.stop()
 
     
-    # Illustrative district-wise resource allocation
-    by_district = defaultdict(int)
-
-    for row in latest_data:
-        district = row["district"]
-        cases = int(row["cases"] or 0)
-        by_district[district] += max(cases, 0)
-
-    if by_district:
-        districts = sorted(by_district.keys())
-        n = len(districts)
-
-        if args.budget < 0:
-            raise ValueError("Budget cannot be negative.")
-
-        if not 0 <= args.equity_floor <= 1:
-            raise ValueError("Equity floor must be between 0 and 1.")
-
-        total_cases = sum(by_district.values())
-
-        # Use equal weights if no positive cases are available
-        if total_cases == 0:
-            weights = {d: 1 for d in districts}
-            total_cases = n
-        else:
-            weights = by_district
-
-        # Reserve the equity portion and distribute it equally
-        equity_pool = int(args.budget * args.equity_floor)
-        base = equity_pool // n
-        extra = equity_pool % n
-
-        allocation = {
-            district: base + (1 if i < extra else 0)
-            for i, district in enumerate(districts)
-        }
-
-        # Distribute the remaining budget proportionally
-        remaining_budget = args.budget - equity_pool
-
-        raw_shares = {
-            district: remaining_budget * weights[district] / total_cases
-            for district in districts
-        }
-
-        for district in districts:
-            allocation[district] += int(raw_shares[district])
-
-        # Distribute rounding remainder using largest remainder method
-        remainder = args.budget - sum(allocation.values())
-
-        ranked = sorted(
-            districts,
-            key=lambda d: (
-                raw_shares[d] - int(raw_shares[d]),
-                d
-            ),
-            reverse=True
-        )
-
-        for district in ranked[:remainder]:
-            allocation[district] += 1
-
-    else:
-        allocation = {}
-
+    # Illustrative district-wise allocation, isolated for unit testing.
+    allocation = allocate_budget(latest_data, args.budget, args.equity_floor)
 
     allocation_result = {
         "budget": args.budget,
