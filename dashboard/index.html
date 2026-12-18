@@ -109,16 +109,17 @@ th{font-weight:bold}
 
 <header>
 <h1>EpiScope</h1>
-<div>Bangladesh disease surveillance • Synthetic academic prototype</div>
+<button id="langToggle" type="button" style="float:right;background:#1d4e79;color:#fff;border:1px solid #cbd8e4;border-radius:6px;padding:6px 14px;cursor:pointer">বাংলা</button>
+<div data-i18n="subtitle">Bangladesh disease surveillance • Synthetic academic prototype</div>
 <div class="muted" style="color:#cbd8e4">
-Data freshness: local demo snapshot | No patient-level records displayed
+<span data-i18n="freshness">Data freshness: local demo snapshot | No patient-level records displayed</span>
 </div>
 </header>
 
 <main>
 
 <section class="card map-card">
-<h2>Bangladesh District Choropleth Map</h2>
+<h2 data-i18n="map_title">Bangladesh District Choropleth Map</h2>
 <svg id="districtMap" viewBox="0 0 600 480" role="img" aria-label="Bangladesh district case map"></svg>
 <div id="mapSummary" class="muted">Loading district map...</div>
 <div class="muted">District shading represents latest synthetic case counts aggregated across diseases.</div>
@@ -126,23 +127,23 @@ Data freshness: local demo snapshot | No patient-level records displayed
 </section>
 
 <section class="card">
-<h2>District Case Ranking</h2>
+<h2 data-i18n="ranking_title">District Case Ranking</h2>
 <svg id="ranking" viewBox="0 0 600 330"></svg>
 <div class="muted">
-District-wise total cases across all diseases.
+<span data-i18n="ranking_note">District-wise total cases across all diseases.</span>
 </div>
 </section>
 
 <section class="card">
-    <h2>Weekly Disease Trend</h2>
+    <h2 data-i18n="trend_title">Weekly Disease Trend</h2>
     <svg id="trend" viewBox="0 0 760 360" preserveAspectRatio="xMidYMid meet"></svg>
     <div class="muted">
-        Historical weekly disease cases from synthetic data (2021–2025).
+        <span data-i18n="trend_note">Historical weekly disease cases from synthetic data (2021–2025).</span>
     </div>
 </section>
 
 <section class="card">
-<h2>Seasonal Preparedness Heatmap</h2>
+<h2 data-i18n="heatmap_title">Seasonal Preparedness Heatmap</h2>
 <svg id="heat" viewBox="0 0 600 260"></svg>
 <div class="muted">
 Schematic seasonal preparedness windows; not observed incidence data.
@@ -150,7 +151,7 @@ Schematic seasonal preparedness windows; not observed incidence data.
 </section>
 
 <section class="card">
-<h2>Resource Allocation</h2>
+<h2 data-i18n="allocation_title">Resource Allocation</h2>
 <svg id="allocationChart" viewBox="0 0 600 330"></svg>
 <div id="allocationSummary" class="muted">Loading allocation data...</div>
 <div class="muted">
@@ -159,15 +160,15 @@ Illustrative allocation units. Real stock conversion assumptions are required be
 </section>
 
 <section class="card wide">
-<h2>Early Warning Table</h2>
+<h2 data-i18n="alerts_title">Early Warning Table</h2>
 <table>
 <thead>
 <tr>
-<th>District</th>
-<th>Disease</th>
-<th>Cases</th>
-<th>Alert Score</th>
-<th>Status</th>
+<th data-i18n="th_district">District</th>
+<th data-i18n="th_disease">Disease</th>
+<th data-i18n="th_cases">Cases</th>
+<th data-i18n="th_score">Alert Score</th>
+<th data-i18n="th_status">Status</th>
 </tr>
 </thead>
 <tbody id="alerts">
@@ -538,6 +539,59 @@ d3.json("https://episcope-63hk.onrender.com/api/v1/allocation")
  .text("Could not load allocation.json. Run analytics first.");
 });
 
+</script>
+
+<script>
+// English / Bangla toggle. District and disease names stay as data values.
+const I18N = {
+  en: {
+    subtitle: "Bangladesh disease surveillance \u2022 Synthetic academic prototype",
+    freshness: "Data freshness: local demo snapshot | No patient-level records displayed",
+    map_title: "Bangladesh District Choropleth Map",
+    ranking_title: "District Case Ranking",
+    trend_title: "Weekly Disease Trend",
+    heatmap_title: "Seasonal Preparedness Heatmap",
+    allocation_title: "Resource Allocation",
+    alerts_title: "Early Warning Table",
+    th_district: "District", th_disease: "Disease", th_cases: "Cases",
+    th_score: "Alert Score", th_status: "Status",
+    ranking_note: "District-wise total cases across all diseases.",
+    trend_note: "Historical weekly disease cases from synthetic data (2021\u20132025).",
+    toggle: "\u09ac\u09be\u0982\u09b2\u09be"
+  },
+  bn: {
+    subtitle: "\u09ac\u09be\u0982\u09b2\u09be\u09a6\u09c7\u09b6\u09c7 \u09b0\u09cb\u0997 \u09a8\u099c\u09b0\u09a6\u09be\u09b0\u09bf \u2022 \u09b8\u09bf\u09a8\u09cd\u09a5\u09c7\u099f\u09bf\u0995 \u098f\u0995\u09be\u09a1\u09c7\u09ae\u09bf\u0995 \u09aa\u09cd\u09b0\u09cb\u099f\u09cb\u099f\u09be\u0987\u09aa",
+    freshness: "\u09a1\u09c7\u099f\u09be: \u09b2\u09cb\u0995\u09be\u09b2 \u09a1\u09c7\u09ae\u09cb \u09b8\u09cd\u09a8\u09cd\u09af\u09be\u09aa\u09b6\u099f | \u09b0\u09cb\u0997\u09c0\u09b0 \u09ac\u09cd\u09af\u0995\u09cd\u09a4\u09bf\u0997\u09a4 \u09a4\u09a5\u09cd\u09af \u09a6\u09c7\u0996\u09be\u09a8\u09cb \u09b9\u09af\u09bc \u09a8\u09be",
+    map_title: "\u09ac\u09be\u0982\u09b2\u09be\u09a6\u09c7\u09b6\u09c7\u09b0 \u099c\u09c7\u09b2\u09be \u09ae\u09cd\u09af\u09be\u09aa",
+    ranking_title: "\u099c\u09c7\u09b2\u09be \u0985\u09a8\u09c1\u09af\u09be\u09af\u09bc\u09c0 \u09b0\u09cb\u0997\u09c0\u09b0 \u09b8\u0982\u0996\u09cd\u09af\u09be",
+    trend_title: "\u09b8\u09be\u09aa\u09cd\u09a4\u09be\u09b9\u09bf\u0995 \u09b0\u09cb\u0997\u09c7\u09b0 \u09a7\u09be\u09b0\u09be",
+    heatmap_title: "\u09ae\u09cc\u09b8\u09c1\u09ae\u09bf \u09aa\u09cd\u09b0\u09b8\u09cd\u09a4\u09c1\u09a4\u09bf\u09b0 \u09b9\u09bf\u099f\u09ae\u09cd\u09af\u09be\u09aa",
+    allocation_title: "\u09b8\u09ae\u09cd\u09aa\u09a6 \u09ac\u09a3\u09cd\u099f\u09a8",
+    alerts_title: "\u0986\u0997\u09be\u09ae \u09b8\u09a4\u09b0\u09cd\u0995\u09a4\u09be",
+    th_district: "\u099c\u09c7\u09b2\u09be", th_disease: "\u09b0\u09cb\u0997",
+    th_cases: "\u09b0\u09cb\u0997\u09c0", th_score: "\u09b8\u09a4\u09b0\u09cd\u0995\u09a4\u09be \u09b8\u09cd\u0995\u09cb\u09b0",
+    th_status: "\u0985\u09ac\u09b8\u09cd\u09a5\u09be",
+    ranking_note: "\u09b8\u09ac \u09b0\u09cb\u0997 \u09ae\u09bf\u09b2\u09bf\u09af\u09bc\u09c7 \u099c\u09c7\u09b2\u09be\u09ad\u09bf\u09a4\u09cd\u09a4\u09bf\u0995 \u09ae\u09cb\u099f \u09b0\u09cb\u0997\u09c0\u09b0 \u09b8\u0982\u0996\u09cd\u09af\u09be\u0964",
+    trend_note: "\u09b8\u09bf\u09a8\u09cd\u09a5\u09c7\u099f\u09bf\u0995 \u09a1\u09c7\u099f\u09be \u09a5\u09c7\u0995\u09c7 \u09b8\u09be\u09aa\u09cd\u09a4\u09be\u09b9\u09bf\u0995 \u09b0\u09cb\u0997\u09c7\u09b0 \u09a7\u09be\u09b0\u09be (\u09e8\u09e6\u09e8\u09e7\u2013\u09e8\u09e6\u09e8\u09eb)\u0964",
+    toggle: "English"
+  }
+};
+function applyLang(lang) {
+  document.documentElement.lang = lang === "bn" ? "bn" : "en";
+  document.querySelectorAll("[data-i18n]").forEach(el => {
+    const key = el.getAttribute("data-i18n");
+    if (I18N[lang][key]) el.textContent = I18N[lang][key];
+  });
+  document.getElementById("langToggle").textContent = I18N[lang].toggle;
+  try { localStorage.setItem("episcope-lang", lang); } catch (e) {}
+}
+let currentLang = "en";
+try { currentLang = localStorage.getItem("episcope-lang") || "en"; } catch (e) {}
+applyLang(currentLang === "bn" ? "bn" : "en");
+document.getElementById("langToggle").addEventListener("click", () => {
+  currentLang = currentLang === "bn" ? "en" : "bn";
+  applyLang(currentLang);
+});
 </script>
 </body>
 </html>
