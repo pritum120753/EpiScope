@@ -4,4 +4,4 @@
 
 # Required by FastAPI/Starlette TestClient.
 httpx==0.29.0
-ruff==0.17.6
+ruff==0.17.7
