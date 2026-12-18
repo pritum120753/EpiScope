@@ -1,0 +1,7 @@
+district,disease,week_start,cases,deaths
+Dhaka,DENGUE,2026-06-01,10,0
+Dhaka,DENGUE,2026-06-08,12,0
+Dhaka,DENGUE,2026-06-15,11,1
+Dhaka,DENGUE,2026-06-22,10,0
+Dhaka,DENGUE,2026-06-29,80,2
+Chattogram,DENGUE,2026-06-01,5,0

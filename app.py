@@ -2,7 +2,7 @@ from pathlib import Path
 import json
 import os
 
-from fastapi import FastAPI, HTTPException
+from fastapi import FastAPI, File, Header, HTTPException, UploadFile
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import JSONResponse
 
@@ -22,7 +22,7 @@ app.add_middleware(
     CORSMiddleware,
     allow_origins=[origin.strip() for origin in allowed_origins if origin.strip()],
     allow_credentials=False,
-    allow_methods=["GET"],
+    allow_methods=["GET", "POST"],
     allow_headers=["*"],
 )
 
@@ -84,3 +84,43 @@ def allocation():
     if not isinstance(data, dict):
         raise HTTPException(status_code=500, detail="allocation.json must contain a JSON object.")
     return JSONResponse(content=data)
+
+
+# --- Pilot ingest (partner aggregate data) ---
+# Fail-closed: the endpoint stays disabled until PILOT_API_KEY is configured,
+# so the public synthetic demo can never accept uploads by accident.
+MAX_UPLOAD_BYTES = 5 * 1024 * 1024
+
+
+@app.post("/api/v1/pilot/validate")
+async def pilot_validate(
+    file: UploadFile = File(...),
+    x_pilot_key: str | None = Header(default=None),
+):
+    expected_key = os.getenv("PILOT_API_KEY")
+    if not expected_key:
+        raise HTTPException(
+            status_code=503,
+            detail="Pilot ingest is not enabled on this deployment.",
+        )
+    if x_pilot_key != expected_key:
+        raise HTTPException(status_code=401, detail="Invalid pilot API key.")
+    raw = await file.read()
+    if len(raw) > MAX_UPLOAD_BYTES:
+        raise HTTPException(status_code=413, detail="Upload exceeds 5 MB limit.")
+    try:
+        text = raw.decode("utf-8-sig")
+    except UnicodeDecodeError as exc:
+        raise HTTPException(status_code=422, detail="CSV must be UTF-8 encoded.") from exc
+
+    from pilot.ingest import PilotDataError, parse_and_validate, summarise
+
+    try:
+        result = parse_and_validate(text)
+    except PilotDataError as exc:
+        raise HTTPException(status_code=422, detail=str(exc)) from exc
+    return {
+        "summary": summarise(result),
+        "quarantined": result["quarantined"][:100],
+        "data_notice": "Pilot validation only; uploaded data is not stored.",
+    }
