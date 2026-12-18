@@ -4,7 +4,7 @@ import os
 
 from fastapi import FastAPI, File, Header, HTTPException, UploadFile
 from fastapi.middleware.cors import CORSMiddleware
-from fastapi.responses import JSONResponse
+from fastapi.responses import JSONResponse, Response
 
 ROOT = Path(__file__).resolve().parent
 ANALYTICS_DIR = ROOT / "data" / "analytics"
@@ -92,11 +92,7 @@ def allocation():
 MAX_UPLOAD_BYTES = 5 * 1024 * 1024
 
 
-@app.post("/api/v1/pilot/validate")
-async def pilot_validate(
-    file: UploadFile = File(...),
-    x_pilot_key: str | None = Header(default=None),
-):
+async def _read_pilot_csv(file: UploadFile, x_pilot_key: str | None) -> dict:
     expected_key = os.getenv("PILOT_API_KEY")
     if not expected_key:
         raise HTTPException(
@@ -113,14 +109,46 @@ async def pilot_validate(
     except UnicodeDecodeError as exc:
         raise HTTPException(status_code=422, detail="CSV must be UTF-8 encoded.") from exc
 
-    from pilot.ingest import PilotDataError, parse_and_validate, summarise
+    from pilot.ingest import PilotDataError, parse_and_validate
 
     try:
-        result = parse_and_validate(text)
+        return parse_and_validate(text)
     except PilotDataError as exc:
         raise HTTPException(status_code=422, detail=str(exc)) from exc
+
+
+@app.post("/api/v1/pilot/validate")
+async def pilot_validate(
+    file: UploadFile = File(...),
+    x_pilot_key: str | None = Header(default=None),
+):
+    from pilot.ingest import summarise
+
+    result = await _read_pilot_csv(file, x_pilot_key)
     return {
         "summary": summarise(result),
         "quarantined": result["quarantined"][:100],
         "data_notice": "Pilot validation only; uploaded data is not stored.",
     }
+
+
+@app.post("/api/v1/pilot/report")
+async def pilot_report(
+    file: UploadFile = File(...),
+    x_pilot_key: str | None = Header(default=None),
+):
+    from pilot.report import build_weekly_report_pdf
+
+    result = await _read_pilot_csv(file, x_pilot_key)
+    if not result["accepted"]:
+        raise HTTPException(
+            status_code=422, detail="No valid rows to report on."
+        )
+    pdf_bytes = build_weekly_report_pdf(result)
+    return Response(
+        content=pdf_bytes,
+        media_type="application/pdf",
+        headers={
+            "Content-Disposition": 'attachment; filename="episcope-weekly-report.pdf"'
+        },
+    )

@@ -83,3 +83,25 @@ def test_pilot_endpoint_validates_and_backtests(client, monkeypatch):
     assert body["summary"]["accepted_rows"] == 6
     assert body["summary"]["total_cases"] == 128
     assert len(body["summary"]["alerts"]) == 1
+
+
+def test_pilot_report_returns_pdf(client, monkeypatch):
+    monkeypatch.setenv("PILOT_API_KEY", "test-key")
+    response = client.post(
+        "/api/v1/pilot/report",
+        files={"file": ("pilot.csv", GOOD_CSV, "text/csv")},
+        headers={"X-Pilot-Key": "test-key"},
+    )
+    assert response.status_code == 200
+    assert response.headers["content-type"] == "application/pdf"
+    assert response.content.startswith(b"%PDF")
+    assert len(response.content) > 1000
+
+
+def test_pilot_report_requires_key(client, monkeypatch):
+    monkeypatch.setenv("PILOT_API_KEY", "test-key")
+    response = client.post(
+        "/api/v1/pilot/report",
+        files={"file": ("pilot.csv", GOOD_CSV, "text/csv")},
+    )
+    assert response.status_code == 401
