@@ -247,8 +247,16 @@ async def pilot_upload(
     stored = store_upload(
         user["org_id"], user["user_id"], file.filename or "upload.csv", result
     )
+    from pilot.alerts import deliver_alerts
+    from pilot.ingest import backtest_alerts
+    from pilot.store import list_case_rows
+
+    deliveries = deliver_alerts(
+        user["org_id"], backtest_alerts(list_case_rows(user["org_id"]))
+    )
     return {**stored, "summary": summarise(result),
-            "quarantined": result["quarantined"][:100]}
+            "quarantined": result["quarantined"][:100],
+            "alert_deliveries": deliveries}
 
 
 @app.get("/api/v1/pilot/data")
@@ -268,3 +276,33 @@ async def pilot_audit(x_api_key: str | None = Header(default=None)):
     from pilot.store import list_audit
 
     return {"org_name": user["org_name"], "audit": list_audit(user["org_id"])}
+
+
+
+@app.post("/api/v1/pilot/subscriptions", status_code=201)
+async def pilot_add_subscription(
+    payload: dict,
+    x_api_key: str | None = Header(default=None),
+):
+    user = _require_user(x_api_key, roles={"admin"})
+    from pilot.alerts import add_subscription
+
+    try:
+        return add_subscription(
+            user["org_id"],
+            str(payload.get("channel", "")).strip(),
+            str(payload.get("target", "")).strip(),
+            user["user_id"],
+        )
+    except ValueError as exc:
+        raise HTTPException(status_code=422, detail=str(exc)) from exc
+
+
+@app.get("/api/v1/pilot/subscriptions")
+async def pilot_list_subscriptions(
+    x_api_key: str | None = Header(default=None),
+):
+    user = _require_user(x_api_key, roles={"admin"})
+    from pilot.alerts import list_subscriptions
+
+    return {"subscriptions": list_subscriptions(user["org_id"])}
